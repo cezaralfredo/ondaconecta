@@ -14,7 +14,10 @@ import path from 'path'
 const HOST = 'ondaconecta.com.br'
 const KEY = '1a0c66547d41c2a29b2e9149c1e4a5f1'
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`
-const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow'
+const INDEXNOW_ENDPOINTS = [
+  'https://api.indexnow.org/indexnow',
+  'https://yandex.com/indexnow'
+]
 
 const BLOG_DIR = path.resolve('src/content/blog')
 
@@ -47,48 +50,41 @@ export async function submitToIndexNow(urls) {
     urlList: cleanUrls
   }
 
-  console.log(`\n🚀 Enviando ${cleanUrls.length} URL(s) para o protocolo IndexNow (${INDEXNOW_ENDPOINT})...`)
+  console.log(`\n🚀 Enviando ${cleanUrls.length} URL(s) para a malha do protocolo IndexNow...`)
   console.log(`📡 Chave de Validação: ${KEY}`)
   console.log(`📍 Localização da Chave: ${KEY_LOCATION}`)
 
-  try {
-    const res = await fetch(INDEXNOW_ENDPOINT, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json; charset=utf-8'
-      },
-      body: JSON.stringify(payload)
-    })
-
-    const status = res.status
-    let responseText = ''
+  for (const endpoint of INDEXNOW_ENDPOINTS) {
     try {
-      responseText = await res.text()
-    } catch (_) {}
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json; charset=utf-8'
+        },
+        body: JSON.stringify(payload)
+      })
 
-    if (status === 200) {
-      console.log(`✅ SUCESSO (HTTP 200): URLs indexadas e processadas com êxito!`)
-      return { success: true, status }
-    } else if (status === 202) {
-      console.log(`✅ SUCESSO (HTTP 202): URLs aceitas pelo IndexNow. Validação da chave em andamento.`)
-      return { success: true, status }
-    } else if (status === 400) {
-      console.error(`❌ ERRO (HTTP 400): Formato inválido na requisição do IndexNow.`, responseText)
-      return { success: false, status, responseText }
-    } else if (status === 403) {
-      console.error(`❌ ERRO (HTTP 403): Chave inválida ou arquivo .txt não encontrado em ${KEY_LOCATION}.`, responseText)
-      return { success: false, status, responseText }
-    } else if (status === 422) {
-      console.error(`❌ ERRO (HTTP 422): URLs não correspondem ao host configurado.`, responseText)
-      return { success: false, status, responseText }
-    } else {
-      console.log(`ℹ️ Resposta IndexNow: HTTP ${status}`, responseText || '(Sem corpo de resposta)')
-      return { success: status < 400, status, responseText }
+      const status = res.status
+      let responseText = ''
+      try {
+        responseText = await res.text()
+      } catch (_) {}
+
+      if (status === 200) {
+        console.log(`✅ SUCESSO (${endpoint} -> HTTP 200): URLs indexadas e processadas com êxito!`)
+        return { success: true, status, endpoint }
+      } else if (status === 202) {
+        console.log(`✅ SUCESSO (${endpoint} -> HTTP 202): URLs aceitas pela malha IndexNow!`)
+        return { success: true, status, endpoint }
+      } else {
+        console.warn(`⚠️ Aviso em ${endpoint} (HTTP ${status}): tentando nó alternativo da malha IndexNow...`)
+      }
+    } catch (err) {
+      console.warn(`⚠️ Erro de conexão com ${endpoint}: ${err.message}`)
     }
-  } catch (err) {
-    console.error(`❌ Erro de conexão com o endpoint do IndexNow:`, err.message)
-    return { success: false, error: err.message }
   }
+
+  return { success: false, reason: 'all_endpoints_failed' }
 }
 
 /**
