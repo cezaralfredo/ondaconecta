@@ -68,3 +68,6 @@
 /site.webmanifest
   Content-Type: application/manifest+json; charset=utf-8
   Cache-Control: public, max-age=604800
+
+/api/*
+  X-Robots-Tag: noindex, nofollow

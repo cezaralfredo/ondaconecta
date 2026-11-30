@@ -5,9 +5,10 @@
 User-agent: *
 Allow: /
 
-# Disallow admin and private areas
+# Disallow admin, private, and internal API endpoints
 Disallow: /admin/
 Disallow: /private/
+Disallow: /api/
 
 # Disallow search query parameters
 Disallow: /search?
