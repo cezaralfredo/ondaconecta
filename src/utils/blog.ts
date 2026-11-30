@@ -33,10 +33,18 @@ export function getRelatedPosts(
 
   const normalizedCurrent = normalizeCategory(currentCategory)
 
-  // First try to get posts from same category
-  const sameCategoryPosts = langFilteredPosts.filter(
-    post => normalizeCategory(post.data.category) === normalizedCurrent && post.id !== currentSlug
+  // First try to get posts from same category, rotated deterministically around currentSlug so every post in the category receives inbound links
+  const sameCategoryAll = langFilteredPosts.filter(
+    post => normalizeCategory(post.data.category) === normalizedCurrent
   )
+  const currentIdx = sameCategoryAll.findIndex(post => post.id === currentSlug)
+  const sameCategoryPosts =
+    currentIdx === -1
+      ? sameCategoryAll.filter(post => post.id !== currentSlug)
+      : [
+          ...sameCategoryAll.slice(currentIdx + 1),
+          ...sameCategoryAll.slice(0, currentIdx)
+        ]
 
   // If we have enough posts from same category, use them
   if (sameCategoryPosts.length >= limit) {

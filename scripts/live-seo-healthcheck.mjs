@@ -54,13 +54,16 @@ async function main() {
     console.log('OK sitemap-0.xml includes https://ondaconecta.com.br/categorias')
   }
 
-  // 2. Canonical 301 redirects (www, trailing slash, consolidated sample)
+  // 2. Canonical 301 redirects (www, trailing slash, consolidated sample, legacy -en/-es suffixes)
   const redirectChecks = [
     ['https://www.ondaconecta.com.br/', 'https://ondaconecta.com.br/'],
     [`${BASE}/en/`, `${BASE}/en`],
     [`${BASE}/quem-somos/`, `${BASE}/quem-somos`],
     [`${BASE}/blog/slow-travel-turismo-experiencia-2026/`, `${BASE}/blog/slow-travel-turismo-experiencia-2026`],
-    [`${BASE}/blog/modelos-pequenos-ia-slm-edge-ai-empresas`, `${BASE}/blog/small-language-models-slm-npu-ia-offline-empresas-brasil`]
+    [`${BASE}/blog/modelos-pequenos-ia-slm-edge-ai-empresas`, `${BASE}/blog/small-language-models-slm-npu-ia-offline-empresas-brasil`],
+    [`${BASE}/blog/agentes-autonomos-compras-futuro-consumo-2026-en`, `${BASE}/en/blog/agentes-autonomos-compras-futuro-consumo-2026`],
+    [`${BASE}/blog/criptografia-pos-quantica-seguranca-ciberseguranca-2026-es`, `${BASE}/es/blog/criptografia-pos-quantica-seguranca-ciberseguranca-2026`],
+    [`${BASE}/es/blog/litio-verde-jequitinhonha-minerais-criticos-esg-brasil-es`, `${BASE}/es/blog/litio-verde-jequitinhonha-minerais-criticos-esg-brasil`]
   ]
 
   for (const [fromUrl, expectedLoc] of redirectChecks) {
