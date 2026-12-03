@@ -159,7 +159,7 @@ export default defineConfig({
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'weekly'
           item.priority = 0.6
-          item.lastmod = new Date('2026-11-10T08:00:00-03:00')
+          item.lastmod = new Date('2026-12-03T09:00:00-03:00')
         }
 
         return item

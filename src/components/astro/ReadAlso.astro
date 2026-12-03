@@ -5,6 +5,7 @@
  */
 import { getCollection } from 'astro:content'
 import { ArrowRight, BookOpen } from 'lucide-react'
+import { getCategoryLabel } from '@/consts'
 
 interface Props {
   slug?: string
@@ -35,13 +36,24 @@ let postImage = ''
 
 if (slug) {
   const allPosts = await getCollection('blog')
-  const found = allPosts.find(p => p.id === slug || p.data.slug === slug)
+  const rawMatch = allPosts.find(p => p.id === slug || p.data.slug === slug)
+  const baseSlug = rawMatch
+    ? (rawMatch.data.translationOf || rawMatch.data.slug?.replace(/-(en|es)$/, '') || rawMatch.id.replace(/-(en|es)$/, ''))
+    : slug.replace(/-(en|es)$/, '')
+
+  const localizedCandidate = isEn
+    ? allPosts.find(p => p.id === `${baseSlug}-en` || (p.data.translationOf === baseSlug && p.data.lang === 'en'))
+    : isEs
+      ? allPosts.find(p => p.id === `${baseSlug}-es` || (p.data.translationOf === baseSlug && p.data.lang === 'es'))
+      : allPosts.find(p => p.id === baseSlug)
+
+  const found = localizedCandidate || rawMatch
   if (found) {
     const cleanFoundSlug = found.data.translationOf || found.data.slug?.replace(/-(en|es)$/, '') || found.id.replace(/-(en|es)$/, '')
     postTitle = postTitle || found.data.title
     postUrl = postUrl || (isEn ? `/en/blog/${cleanFoundSlug}` : isEs ? `/es/blog/${cleanFoundSlug}` : `/blog/${cleanFoundSlug}`)
     postReadTime = postReadTime || found.data.readTime
-    postCategory = postCategory || found.data.category
+    postCategory = postCategory || getCategoryLabel(found.data.category, isEn ? 'en' : isEs ? 'es' : 'pt')
     postImage = found.data.imageUrl || ''
   }
 }

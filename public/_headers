@@ -56,14 +56,17 @@
 /rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex, follow
 
 /en/rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex, follow
 
 /es/rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex, follow
 
 /site.webmanifest
   Content-Type: application/manifest+json; charset=utf-8

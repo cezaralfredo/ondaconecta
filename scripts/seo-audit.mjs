@@ -166,15 +166,22 @@ function auditMdxAndHistory() {
       }
     }
 
+    const postLang = data.lang || 'pt'
+
     // Check ReadAlso & internal /blog/ links
     for (const m of body.matchAll(/<ReadAlso\s+slug="([^"]+)"/g)) {
       const target = m[1]
       if (!slugSet.has(target)) {
         errors.push(`[${file}] Broken <ReadAlso slug="${target}" />`)
+      } else if (postLang === 'en' && !target.endsWith('-en')) {
+        errors.push(`[${file}] EN article <ReadAlso> must reference an -en slug, got "${target}"`)
+      } else if (postLang === 'es' && !target.endsWith('-es')) {
+        errors.push(`[${file}] ES article <ReadAlso> must reference an -es slug, got "${target}"`)
+      } else if (postLang === 'pt' && /-(en|es)$/.test(target)) {
+        errors.push(`[${file}] PT article <ReadAlso> must reference a PT slug, got "${target}"`)
       }
     }
 
-    const postLang = data.lang || 'pt'
     if (data.slug && data.slug !== fileSlug) {
       errors.push(`[${file}] Frontmatter slug "${data.slug}" must match filename "${fileSlug}"`)
     }

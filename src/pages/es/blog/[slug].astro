@@ -14,6 +14,7 @@ import {
 import DynamicToc from '@/components/astro/DynamicToc.astro'
 import { AuthorMetadata } from '@/components/AuthorAvatar'
 import { getRelatedPosts, getPostNavigation, calculateReadTime, parsePubDate, extractFaqFromContent, resolveEditorialAuthor } from '@/utils/blog'
+import { getCategoryLabel } from '@/consts'
 import { ChevronLeftIcon, ChevronRightIcon } from 'lucide-react'
 
 import Blog from '@/components/blocks/blog-related-post/blog-related-post'
@@ -64,6 +65,7 @@ const enVersion = publishedPosts.find(p => p.id === `${baseSlug}-en` || (p.data.
 const esVersion = publishedPosts.find(p => p.id === `${baseSlug}-es` || (p.data.translationOf === baseSlug && p.data.lang === 'es'))
 
 // Map relatedPosts to BlogPost type for the Blog component
+const localizedCategory = getCategoryLabel(entry.data.category, currentLang)
 const formattedRelatedPosts = relatedPosts.map(post => ({
   id: post.data.id,
   slug: post.data.translationOf || post.id.replace(/-es$/, ''),
@@ -74,7 +76,7 @@ const formattedRelatedPosts = relatedPosts.map(post => ({
   pubDate: post.data.pubDate,
   author: post.data.author,
   avatarUrl: post.data.avatarUrl || '',
-  category: post.data.category,
+  category: getCategoryLabel(post.data.category, currentLang),
   readTime: post.data.readTime || calculateReadTime(post.body),
   featured: post.data.featured || false
 }))
@@ -110,8 +112,8 @@ const breadcrumbSchema = {
     {
       '@type': 'ListItem',
       position: 2,
-      name: entry.data.category,
-      item: `${siteUrl}/es?category=${encodeURIComponent(entry.data.category)}#categories`
+      name: localizedCategory,
+      item: `${siteUrl}/es/categorias?category=${encodeURIComponent(entry.data.category)}`
     },
     {
       '@type': 'ListItem',
@@ -148,7 +150,7 @@ const schemaGraph: any[] = [
     dateModified: isoPublishedDate,
     inLanguage: 'es-ES',
     mainEntityOfPage: postUrl,
-    articleSection: entry.data.category,
+    articleSection: localizedCategory,
     wordCount: wordCount,
     author: [
       {
@@ -237,7 +239,7 @@ const schema = {
                   </BreadcrumbItem>
                   <BreadcrumbSeparator />
                   <BreadcrumbItem>
-                    <BreadcrumbPage>{entry.data.category}</BreadcrumbPage>
+                    <BreadcrumbPage>{localizedCategory}</BreadcrumbPage>
                   </BreadcrumbItem>
                 </BreadcrumbList>
               </Breadcrumb>

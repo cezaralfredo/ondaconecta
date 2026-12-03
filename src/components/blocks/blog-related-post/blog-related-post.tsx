@@ -28,7 +28,7 @@ const BlogRelatedPost: React.FC<RelatedPostsProps> = ({ relatedPosts, lang = 'pt
 
   const labels: Record<
     string,
-    { badge: string; title: string; subtitle: string; minRead: string; prev: string; next: string }
+    { badge: string; title: string; subtitle: string; minRead: string; prev: string; next: string; readCta: string }
   > = {
     pt: {
       badge: 'Carrossel Editorial',
@@ -36,7 +36,8 @@ const BlogRelatedPost: React.FC<RelatedPostsProps> = ({ relatedPosts, lang = 'pt
       subtitle: 'Navegue pelas análises e acontecimentos mais relevantes selecionados para você.',
       minRead: 'min de leitura',
       prev: 'Ver matérias anteriores',
-      next: 'Ver próximas matérias'
+      next: 'Ver próximas matérias',
+      readCta: 'Ler análise'
     },
     en: {
       badge: 'Editorial Carousel',
@@ -44,7 +45,8 @@ const BlogRelatedPost: React.FC<RelatedPostsProps> = ({ relatedPosts, lang = 'pt
       subtitle: 'Browse through the most relevant analyses and global insights curated for you.',
       minRead: 'min read',
       prev: 'Previous articles',
-      next: 'Next articles'
+      next: 'Next articles',
+      readCta: 'Read analysis'
     },
     es: {
       badge: 'Carrusel Editorial',
@@ -52,7 +54,8 @@ const BlogRelatedPost: React.FC<RelatedPostsProps> = ({ relatedPosts, lang = 'pt
       subtitle: 'Explore los análisis y acontecimientos más relevantes seleccionados para usted.',
       minRead: 'min de lectura',
       prev: 'Artículos anteriores',
-      next: 'Próximos artículos'
+      next: 'Próximos artículos',
+      readCta: 'Leer análisis'
     }
   }
 
@@ -247,7 +250,7 @@ const BlogRelatedPost: React.FC<RelatedPostsProps> = ({ relatedPosts, lang = 'pt
                           {post.author || 'Redação Onda Conecta'}
                         </span>
                         <span className='inline-flex items-center gap-1 font-semibold text-primary group-hover:translate-x-0.5 transition-transform'>
-                          Ler análise
+                          {currentLabels.readCta}
                           <ArrowRightIcon className='size-3.5 -rotate-45' />
                         </span>
                       </div>
