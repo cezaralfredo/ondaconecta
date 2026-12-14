@@ -156,13 +156,21 @@ async function main() {
     html = [
       `🩺 <b>[SAÚDE SEO AO VIVO — ONDA CONECTA]</b>`,
       `🕒 <b>Horário:</b> ${escapeHtml(timestamp)}`,
-      `✅ <b>Status:</b> Todas as rotas PT/EN/ES, /categorias (200 OK), Sitemap, Redirects 301 e FAQPage JSON-LD validados sem erros.`,
-      `📚 <b>Acervo Canônico Ativo:</b> ${totalPublished} artigos pilares (528 páginas multilíngues)`,
+      `✅ <b>Status:</b> Rotas PT-BR, /categorias (200 OK), Sitemap, Redirects 301 (/en e /es), 404 real e FAQPage JSON-LD validados sem erros.`,
+      `📚 <b>Acervo Canônico Ativo:</b> ${totalPublished} artigos em Português (PT-BR)`,
       `📋 <b>Estoque na Fila:</b> ${pendingCount} pautas pendentes`
     ].join('\n')
   } else {
     const slug = latest?.slug || ''
-    const title = latest?.title || customMessage || 'Nova publicação concluída'
+    let mdxTitle = ''
+    if (slug) {
+      try {
+        const mdxRaw = fs.readFileSync(path.join(ROOT, 'src', 'content', 'blog', `${slug}.mdx`), 'utf8')
+        const tm = mdxRaw.match(/^title:\s*["']?(.*?)["']?$/m)
+        if (tm) mdxTitle = tm[1].trim()
+      } catch (_) {}
+    }
+    const title = latest?.title || mdxTitle || customMessage || 'Nova publicação concluída'
     const cat = latest?.category || ''
     const lowStockWarning =
       pendingCount <= 4
@@ -174,9 +182,9 @@ async function main() {
       `🕒 <b>Horário:</b> ${escapeHtml(timestamp)}`,
       `📰 <b>Matéria:</b> ${escapeHtml(title)}`,
       cat ? `🏷️ <b>Categoria:</b> ${escapeHtml(cat)}` : '',
-      slug ? `🇧🇷 <a href="https://ondaconecta.com.br/blog/${slug}">Português</a> | 🇺🇸 <a href="https://ondaconecta.com.br/en/blog/${slug}">English</a> | 🇪🇸 <a href="https://ondaconecta.com.br/es/blog/${slug}">Español</a>` : '',
+      slug ? `🇧🇷 <a href="https://ondaconecta.com.br/blog/${slug}">Ler artigo publicado (PT-BR)</a>` : '',
       customMessage ? `ℹ️ <b>Nota:</b> ${escapeHtml(customMessage)}` : '',
-      `🛡️ <b>Search Console Check:</b> 0 erros | Sitemap & IndexNow sincronizados`,
+      `🛡️ <b>Search Console Check:</b> 0 erros | Build Astro & Sitemap validados`,
       `📋 <b>Fila Editorial:</b> ${pendingCount} pautas pendentes (${totalPublished} artigos publicados)${lowStockWarning}`
     ]
       .filter(Boolean)

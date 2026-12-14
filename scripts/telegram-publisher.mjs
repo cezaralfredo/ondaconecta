@@ -10,6 +10,7 @@
 
 import fs from 'fs'
 import path from 'path'
+import sharp from 'sharp'
 
 function loadEnv() {
   const envPath = path.resolve('.env')
@@ -99,19 +100,37 @@ export async function postArticleToTelegram(article) {
 
   try {
     const endpoint = `https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify({
-        chat_id: CHAT_ID,
-        photo: fullImageUrl,
-        caption: caption,
-        parse_mode: 'HTML',
-        reply_markup: replyMarkup
+    const localImgPath =
+      article.imageUrl && !article.imageUrl.startsWith('http')
+        ? path.resolve('public', article.imageUrl.replace(/^\//, ''))
+        : ''
+
+    let res
+    if (localImgPath && fs.existsSync(localImgPath)) {
+      // Converte WebP local para JPEG em memória e envia via multipart (não depende do deploy remoto nem de suporte WebP no sendPhoto)
+      const jpegBuffer = await sharp(localImgPath).jpeg({ quality: 88 }).toBuffer()
+      const form = new FormData()
+      form.append('chat_id', CHAT_ID)
+      form.append('photo', new Blob([jpegBuffer], { type: 'image/jpeg' }), `${cleanSlug || 'cover'}.jpg`)
+      form.append('caption', caption)
+      form.append('parse_mode', 'HTML')
+      form.append('reply_markup', JSON.stringify(replyMarkup))
+      res = await fetch(endpoint, { method: 'POST', body: form })
+    } else {
+      res = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          chat_id: CHAT_ID,
+          photo: fullImageUrl,
+          caption: caption,
+          parse_mode: 'HTML',
+          reply_markup: replyMarkup
+        })
       })
-    })
+    }
 
     const data = await res.json()
 
