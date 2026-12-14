@@ -8,9 +8,9 @@ interface HeroSectionProps {
 }
 
 const HeroSection = ({
-  title = 'Tendências, atualidades, zoom e buzz!',
-  subtitle = 'Seu filtro de leitura: artigos aprofundados, notícias verificadas e análises rigorosas sobre tecnologia, negócios, inovação e futuro.',
-  badgeText = 'Radar de Tendências & Inteligência de Mercado'
+  title = 'Tecnologia, IA e rotina explicadas sem enrolação',
+  subtitle = 'Guias práticos, tutoriais passo a passo e matérias diretas ao ponto para você usar inteligência artificial, proteger seus dados e organizar trabalho e negócios no Brasil.',
+  badgeText = 'Guias Práticos & Tecnologia no Dia a Dia'
 }: HeroSectionProps) => {
   return (
     <section
@@ -62,27 +62,32 @@ const HeroSection = ({
             {subtitle}
           </p>
 
-          {/* Micro-pills das Verticais Editoriais */}
+          {/* Micro-pills das 4 Verticais Editoriais */}
           <div className='mt-8 flex flex-wrap items-center justify-center gap-2 text-xs text-muted-foreground'>
-            <span className='inline-flex items-center gap-1.5 rounded-md border border-primary/30 bg-primary/10 px-3 py-1 font-medium text-primary backdrop-blur-sm'>
-              <span className='h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500' />
-              Radar em Tempo Real
-            </span>
-            <span className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm'>
-              Inovação & IA
-            </span>
-            <span className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm'>
-              Mercados & Negócios
-            </span>
-            <span className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm'>
-              Saúde & Bem-estar
-            </span>
-            <span className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm'>
-              Estilo de Vida & Viagens
-            </span>
-            <span className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm'>
-              Sustentabilidade
-            </span>
+            <a
+              href='/categorias?category=IA%20na%20Pr%C3%A1tica'
+              className='rounded-md border border-primary/30 bg-primary/10 px-3 py-1 font-medium text-primary backdrop-blur-sm hover:bg-primary/20 transition-colors'
+            >
+              IA na Prática
+            </a>
+            <a
+              href='/categorias?category=Tecnologia%20%26%20Dia%20a%20Dia'
+              className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm hover:border-primary/40 hover:text-foreground transition-colors'
+            >
+              Tecnologia & Dia a Dia
+            </a>
+            <a
+              href='/categorias?category=Carreira%20%26%20Neg%C3%B3cios'
+              className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm hover:border-primary/40 hover:text-foreground transition-colors'
+            >
+              Carreira & Negócios
+            </a>
+            <a
+              href='/categorias?category=Vida%20Conectada'
+              className='rounded-md border border-border/40 bg-background/70 px-3 py-1 backdrop-blur-sm hover:border-primary/40 hover:text-foreground transition-colors'
+            >
+              Vida Conectada
+            </a>
           </div>
         </div>
       </div>

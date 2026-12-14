@@ -1,128 +1,45 @@
 ---
 name: onda-publisher
-description: Publica automaticamente novos artigos e notícias no blog da Onda Conecta, validando o frontmatter do Astro, calculando IDs sequenciais, tempo de leitura e gerando o commit e push no Git para deploy contínuo.
+description: Publica novos artigos em PT-BR no Onda Conecta, validando frontmatter, links internos, ausência de caixas ASCII/jargões, build estático do Astro e deploy contínuo via Git para Cloudflare Workers.
 ---
 
-# Onda Conecta — Skill de Publicação Automática (onda-publisher)
+# Onda Conecta — Skill de Publicação (onda-publisher)
 
-Esta skill é responsável por receber um artigo redigido, formatá-lo segundo os padrões estritos do Astro e do ecossistema Onda Conecta, salvá-lo no local correto e disparar o deploy via Git.
+Esta skill valida, salva e publica artigos **exclusivamente em Português do Brasil (PT-BR)** no repositório do Onda Conecta, acionando o deploy automático para o **Cloudflare Workers Static Assets** via GitHub Actions.
 
 ---
 
-## 1. Regras do Schema de Conteúdo (Astro Content Collection)
+## 1. Regras do Arquivo MDX (PT-BR Único)
 
-Todo artigo deve ser salvo em formato MDX em:
-`src/content/blog/<slug>.mdx`
+- Salve apenas um arquivo por artigo: `src/content/blog/<slug>.mdx`.
+- **Não gere** arquivos `-en.mdx` nem `-es.mdx`.
+- `category` deve ser estritamente uma das **4 categorias oficiais**:
+  - `IA na Prática`
+  - `Tecnologia & Dia a Dia`
+  - `Carreira & Negócios`
+  - `Vida Conectada`
+- `author` deve ser `Bernardo Neto` ou `Cezar Alfredo`.
+- `imageUrl` deve apontar para uma capa WebP 16:9 (1200×675) existente em `public/images/blog-post/<slug>.webp`.
+- `readTime` calculado como `Math.max(1, Math.ceil(palavras / 200))`.
 
-O frontmatter **deve** conter obrigatoriamente os seguintes campos validados pelo `src/content.config.ts`:
-
-```yaml
 ---
-id: <número sequencial incremental>
-slug: '<slug-amigavel-separado-por-hifens>'
-lang: 'pt' # ou 'en' ou 'es'
-translationOf: '<slug-do-artigo-principal>' # para 'en' e 'es'
-title: '<Título chamativo e otimizado para SEO>'
-description: '<Metadescrição atraente de 120 a 160 caracteres>'
-imageUrl: '<Caminho da imagem em /images/blog-post/... ou URL externa>'
-imageAlt: '<Texto alternativo descritivo para acessibilidade e SEO>'
-pubDate: '<Data por extenso ou legível, ex: 10 de Março de 2026>'
-author: '<Cezar Alfredo ou Bernardo Neto>' # Autoria nominal E-E-A-T (evitar genérico "Redação Onda Conecta")
-avatarUrl: '/images/avatars/1.webp'
-category: '<Categoria Válida>'
-readTime: <tempo estimado em minutos, ex: 5>
-featured: false # ou true se for manchete principal
+
+## 2. Portão de Qualidade Obrigatório (Zero-Error Policy)
+
+Antes de qualquer commit/push:
+1. Atualize `scripts/published-history.json` com o novo artigo (`id`, `slug`, `category`, `publishedAt`, `sources`).
+2. Execute `npm run seo:audit` (valida categorias, mínimo de 800 palavras, autoria nominal, links internos `/blog/<slug>` sem quebrados, ausência de caixas ASCII, ausência de `"E-E-A-T"` visível e ausência de links de fonte apontando apenas para homepages).
+3. Execute `npm run build` e `npm run seo:audit:dist`.
+4. Se qualquer comando retornar erro, interrompa e corrija antes de commitar.
+
 ---
+
+## 3. Commit e Deploy Contínuo
+
+```bash
+git add src/content/blog/<slug>.mdx public/images/blog-post/<slug>.webp scripts/published-history.json
+git commit -m "feat(blog): publicar <slug>"
+git push origin main
 ```
 
-### Categorias Padronizadas (9 Categorias Oficiais Ativas):
-
-- `Inovação & IA` (inclui inteligência artificial, automação e tendências tecnológicas)
-- `Mercado & Negócios`
-- `Finanças Pessoais`
-- `Saúde & Bem-estar`
-- `Estética & Beleza`
-- `Estilo de Vida & Viagens`
-- `Tendências`
-- `Sustentabilidade`
-- `Comportamento`
-
----
-
-## 2. Regras de Blindagem Técnica e Engenharia
-
-Para evitar quebras no build do Astro e inconsistências em produção, a skill aplica as seguintes regras obrigatórias:
-
-### A. Sanitização e Escape Seguro de Strings no YAML:
-- Campos como `title`, `description` e `imageAlt` frequentemente possuem aspas simples (`'`), aspas duplas (`"`) ou dois-pontos (`:`).
-- **Regra:** Sempre use aspas duplas delimitando os valores textuais no frontmatter, escapando aspas internas com `\"`.
-  ```yaml
-  title: "IA em 2026: O que muda nos investimentos e no mercado de trabalho?"
-  description: "Entenda o impacto prático dos agentes autônomos e como proteger seus rendimentos."
-  ```
-
-### B. Cálculo Dinâmico Real de Tempo de Leitura (`readTime`):
-- O `readTime` nunca deve ser um valor arbitrário.
-- **Fórmula:** Conte o total de palavras do corpo do artigo (excluindo o frontmatter) e divida pela média de leitura humana (200 palavras por minuto):
-  $$\text{readTime} = \max(1, \text{Math.ceil}(\text{palavras} / 200))$$
-
-### C. Formatação Nativa de Datas (`pubDate`):
-Cada versão idiomática deve receber a data formatada de acordo com os padrões locais da sua região:
-- **Português (`pt`):** Formato extenso brasileiro (ex: `"10 de Março de 2026"`).
-- **Inglês (`en`):** Formato nativo norte-americano (ex: `"March 10, 2026"`).
-- **Espanhol (`es`):** Formato nativo hispânico (ex: `"10 de Marzo de 2026"`).
-
-### D. Gestão Equilibrada da Flag `featured`:
-- O artigo original em português recebe `featured: true` apenas se for a principal matéria da categoria na semana (ou com `urgency_score >= 8`).
-- As versões em inglês e espanhol acompanham o mesmo valor da flag da versão principal.
-
-### E. Validação Prévia de Ranqueamento, Google Search Console e GEO (Compliance Audit Check):
-Antes de gerar o build e comitar, a skill deve verificar os 6 pilares de conformidade com os motores de busca e IAs (automatizados via `node scripts/seo-audit.mjs`):
-1. **Auditoria de Categoria Canônica nos 3 Idiomas:** Certificar-se de que o campo `category` no frontmatter YAML dos 3 arquivos (`.mdx`, `-en.mdx` e `-es.mdx`) usa **estritamente uma das 9 categorias canônicas em português** (`Inovação & IA`, `Mercado & Negócios`, `Finanças Pessoais`, `Saúde & Bem-estar`, `Estética & Beleza`, `Estilo de Vida & Viagens`, `Tendências`, `Sustentabilidade`, `Comportamento`). Nunca gravar nomes traduzidos no frontmatter (a interface traduz automaticamente os rótulos para EN e ES via `getCategoryLabel`).
-2. **Checagem Anti-Thin Content & Autoria Nominal E-E-A-T:** Validar se cada artigo (PT, EN e ES) tem no mínimo **800 palavras** no corpo do texto e se o campo `author` está assinado nominalmente por `Bernardo Neto` ou `Cezar Alfredo` (nunca `"Redação Onda Conecta"`).
-3. **Checagem de Links Internos Canônicos (`200 OK` Direto, Zero `301`):**
-   - Links Markdown no corpo de artigos PT devem usar `/blog/<baseSlug>` (sem barra final).
-   - Links Markdown no corpo de artigos EN devem usar `/en/blog/<baseSlug>` (nunca `/blog/<baseSlug>-en` nem `/en/blog/<baseSlug>-en`).
-   - Links Markdown no corpo de artigos ES devem usar `/es/blog/<baseSlug>` (nunca `/blog/<baseSlug>-es` nem `/es/blog/<baseSlug>-es`).
-   - Nenhum link interno ou `<ReadAlso>` pode apontar para slugs antigos consolidados via `301` em `scripts/published-history.json`.
-4. **Checagem Estrutural GEO/AEO (Key Takeaways & FAQ Limpa):**
-   - Confirmar a presença do bloco "Em Poucas Linhas" / "Key Takeaways" / "En Pocas Líneas" na introdução.
-   - Confirmar a presença da seção `## Perguntas Frequentes` (ou `## Frequently Asked Questions` em EN, `## Preguntas Frecuentes` em ES) com perguntas terminadas em `?` (`### [Pergunta]?`) e separador `---` antes de `### 🔗 Fontes & Referências Consultadas:`, garantindo schema `FAQPage` 100% puro no Google Search Console.
-5. **Validação de Imagem & Acessibilidade (Google Imagens & Discover):**
-   - Confirmar se a capa existe fisicamente em `public/images/blog-post/<slug>.webp` (proporção 16:9, mín. 1200px) e se o frontmatter possui `imageAlt` descritivo em cada idioma.
-6. **Segurança de Links Comerciais:** Se o artigo contiver links externos de afiliados ou parceiros de e-commerce, verificar se possuem obrigatoriamente `rel="nofollow sponsored noopener noreferrer"` e a nota de transparência editorial.
-
----
-
-## 3. Passo a Passo de Execução da Publicação Multilíngue
-
-Quando o usuário ou o orquestrador disparar a publicação:
-
-1. **Obter o Próximo ID Sequencial:**
-   - Liste os arquivos existentes em `src/content/blog/`.
-   - Identifique o maior número de `id` nos frontmatters existentes.
-   - Atribua `maior_id + 1` para o artigo em português, `maior_id + 2` para o inglês e `maior_id + 3` para o espanhol.
-
-2. **Gerar e Salvar os Arquivos MDX:**
-   - `src/content/blog/<slug>.mdx` (Português, `lang: 'pt'`)
-   - `src/content/blog/<slug>-en.mdx` (Inglês, `lang: 'en'`, `translationOf: '<slug>'`)
-   - `src/content/blog/<slug>-es.mdx` (Espanhol, `lang: 'es'`, `translationOf: '<slug>'`)
-
-3. **Garantir a Capa Otimizada:**
-   - Confirme a existência do arquivo de capa compartilhado em `public/images/blog-post/<slug>.webp`.
-
-4. **Validação SEO & Build Local (Zero-Error Policy):**
-   - Execute `npm run seo:audit` (obrigatório) para validar links internos, `<ReadAlso>`, anti-canibalização, autoria nominal, mínimo de 800 palavras e existência de capa `.webp`.
-   - Quando `astro` estiver disponível localmente, execute também `npm run build && npm run seo:audit:dist`.
-   - Se qualquer auditoria retornar código de saída diferente de 0, **interrompa o fluxo imediatamente**, corrija o problema e nunca commite conteúdo fora do padrão. O GitHub Actions executará novamente `seo:audit` e `seo:audit:dist` antes de liberar o deploy em produção.
-
-5. **Deploy Contínuo via Git:**
-   - Execute com segurança:
-     ```bash
-     git add src/content/blog/<slug>* public/images/ scripts/published-history.json
-     git commit -m "feat(blog): publicar <slug> em pt/en/es"
-     git push origin main
-     ```
-   - O pipeline de CI/CD (GitHub Actions) iniciará automaticamente o deploy em produção e notificará os motores de busca (Bing/Yandex) via **IndexNow**.
-   - Opcionalmente, pode-se disparar a notificação imediata das novas URLs via terminal: `npm run indexnow`.
-
+O push na branch `main` dispara automaticamente `.github/workflows/deploy.yml`, que roda `seo:audit`, `build`, `seo:audit:dist` e `npx cf deploy ./dist --force`.

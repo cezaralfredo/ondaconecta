@@ -23,9 +23,9 @@ const allBlogPosts = postsToShow
   }))
   .sort((a, b) => b.id - a.id)
 
-const pageTitle = 'Categorias & Tendências | Onda Conecta'
-const pageDescription = 'Explore artigos aprofundados, tendências de mercado, inteligência de negócios, tecnologia, saúde e sustentabilidade classificados por categorias.'
-const pageKeywords = 'categorias onda conecta, tendências, tecnologia, ia, finanças pessoais, mercado, sustentabilidade, estilo de vida, bem-estar'
+const pageTitle = 'Categorias | Onda Conecta'
+const pageDescription = 'Explore guias práticos e matérias organizadas por editoria: IA na Prática, Tecnologia & Dia a Dia, Carreira & Negócios e Vida Conectada.'
+const pageKeywords = 'categorias onda conecta, ia na prática, tecnologia no dia a dia, carreira e negócios, vida conectada, guias práticos'
 
 const schema = {
   '@context': 'https://schema.org',
@@ -42,12 +42,6 @@ const schema = {
   description={pageDescription}
   keywords={pageKeywords}
   schema={schema}
-  alternateLinks={{
-    pt: '/categorias',
-    en: '/en/categories',
-    es: '/es/categorias',
-    default: '/categorias'
-  }}
 >
   <div class='border-b bg-muted/20 py-4'>
     <div class='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>

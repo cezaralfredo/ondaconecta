@@ -151,15 +151,21 @@ export function resolveEditorialAuthor(rawAuthor: string | undefined, category: 
     /^(Reda[çc][ãa]o|Redaci[oó]n|Onda Conecta Editorial Team)/i.test(normalized)
 
   if (!isGeneric) {
-    return { name: normalized, jobTitle: 'Editor & Especialista' }
+    if (normalized === 'Bernardo Neto') {
+      return { name: 'Bernardo Neto', jobTitle: 'Editor de Tecnologia & IA' }
+    }
+    if (normalized === 'Cezar Alfredo') {
+      return { name: 'Cezar Alfredo', jobTitle: 'Editor-Chefe & Estrategista Digital' }
+    }
+    return { name: normalized, jobTitle: 'Editor' }
   }
 
   const canonicalCat = normalizeCategory(category)
-  const techCategories = new Set(['Inovação & IA', 'Sustentabilidade', 'Saúde & Bem-estar', 'Estética & Beleza'])
+  const techCategories = new Set(['IA na Prática', 'Tecnologia & Dia a Dia'])
   if (techCategories.has(canonicalCat)) {
-    return { name: 'Bernardo Neto', jobTitle: 'Tech Lead & Editor Técnico' }
+    return { name: 'Bernardo Neto', jobTitle: 'Editor de Tecnologia & IA' }
   }
-  return { name: 'Cezar Alfredo', jobTitle: 'Estrategista Digital & Editor-Chefe' }
+  return { name: 'Cezar Alfredo', jobTitle: 'Editor-Chefe & Estrategista Digital' }
 }
 
 /**

@@ -12,20 +12,22 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://ondaconecta.com.br/$1 [L,R=301]
 
-  # 0b. Redirecionamento 301 imediato de diretórios índice /blog sem index.html (evita loop infinito DirectorySlash <-> THE_REQUEST)
+  # 0b. Redirecionamento 301 imediato de diretórios índice /blog sem index.html
   RewriteRule ^blog/?$ https://ondaconecta.com.br/categorias [R=301,L]
-  RewriteRule ^en/blog/?$ https://ondaconecta.com.br/en/categories [R=301,L]
-  RewriteRule ^es/blog/?$ https://ondaconecta.com.br/es/categorias [R=301,L]
-  RewriteRule ^us/blog/?$ https://ondaconecta.com.br/en/categories [R=301,L]
+  RewriteRule ^en/blog/?$ https://ondaconecta.com.br/categorias [R=301,L]
+  RewriteRule ^es/blog/?$ https://ondaconecta.com.br/categorias [R=301,L]
+  RewriteRule ^us/blog/?$ https://ondaconecta.com.br/categorias [R=301,L]
 
   # 1. Normalização de Trailing Slash para URLs sem barra (alinhado com Astro trailingSlash: 'never')
   # Usa THE_REQUEST para redirecionar requisições externas com / final mesmo em diretórios estáticos do Astro sem causar loop
   RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)/+(?:\?[^\s]*)?\s [NC]
   RewriteRule ^ https://ondaconecta.com.br/%1 [R=301,L]
 
-  # 2. Redirecionamento 301 definitivo de /us para /en
-  RewriteRule ^us/(.*)$ https://ondaconecta.com.br/en/$1 [R=301,L]
-  RewriteRule ^us/?$ https://ondaconecta.com.br/en [R=301,L]
+  # 2. Redirecionamento 301 definitivo de rotas multilíngues /en, /es, /us -> PT-BR
+  RewriteRule ^(en|es|us)/?$ https://ondaconecta.com.br/ [R=301,L]
+  RewriteRule ^(en|es|us)/(categories|categorias)/?$ https://ondaconecta.com.br/categorias [R=301,L]
+  RewriteRule ^(en|es|us)/(tools|herramientas|ferramentas)/?$ https://ondaconecta.com.br/ferramentas [R=301,L]
+  RewriteRule ^(en|es)/rss\.xml$ https://ondaconecta.com.br/rss.xml [R=301,L]
 
   # 3. Redirecionamento 301 definitivo de rotas institucionais legadas
   RewriteRule ^about/?$ /quem-somos [R=301,L]
@@ -68,17 +70,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^(en/|es/)?blog/agentes-ia-open-finance-pagamentos-autonomos-2026/?$ https://ondaconecta.com.br/$1blog/open-finance-investimentos-inteligencia-artificial-rebalanceamento-brasil [R=301,L]
   RewriteRule ^(en/|es/)?blog/open-investment-carteiras-automatizadas-dividendos/?$ https://ondaconecta.com.br/$1blog/open-finance-investimentos-inteligencia-artificial-rebalanceamento-brasil [R=301,L]
 
-  # 5. Redirecionamento 301 para rotas de categorias e ferramentas multilíngues
-  # IMPORTANTE: /categorias e /ferramentas são as rotas canônicas oficiais em Português (PT-BR) e NUNCA devem ser redirecionadas
-  RewriteRule ^categories/?$ /en/categories [R=301,L]
-  RewriteRule ^tools/?$ /en/tools [R=301,L]
-  RewriteRule ^herramientas/?$ /es/herramientas [R=301,L]
-  RewriteRule ^en/categorias/?$ /en/categories [R=301,L]
-  RewriteRule ^es/categories/?$ /es/categorias [R=301,L]
-  RewriteRule ^en/ferramentas/?$ /en/tools [R=301,L]
-  RewriteRule ^es/ferramentas/?$ /es/herramientas [R=301,L]
-  RewriteRule ^en/herramientas/?$ /en/tools [R=301,L]
-  RewriteRule ^es/tools/?$ /es/herramientas [R=301,L]
+  # 5. Redirecionamento 301 para aliases legados de categorias e ferramentas -> PT-BR
+  RewriteRule ^categories/?$ /categorias [R=301,L]
+  RewriteRule ^tools/?$ /ferramentas [R=301,L]
+  RewriteRule ^herramientas/?$ /ferramentas [R=301,L]
 
   # 5. Resolução de URLs limpas geradas pelo Astro no DirectAdmin / Apache
   RewriteCond %{REQUEST_FILENAME} !-f

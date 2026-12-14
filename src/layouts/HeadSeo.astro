@@ -43,38 +43,8 @@ const canonicalURL = canonical
   ? new URL(canonical.replace(/\/$/, '') || '/', Astro.site)
   : new URL(rawPath, Astro.site)
 
-// Páginas institucionais que só existem em Português (não possuem versão /en nem /es)
-const isPtOnlyStaticPage = [
-  '/quem-somos',
-  '/contato',
-  '/termos-de-uso',
-  '/privacidade',
-  '/404',
-  '/servicos-ia'
-].includes(rawPath)
-
-// Configuração de Hreflang: se alternateLinks for false ou página pt-only, não emite hreflang enganoso
-let hreflangPt: URL | null = null
-let hreflangEn: URL | null = null
-let hreflangEs: URL | null = null
-let hreflangDefault: URL | null = null
-
-if (alternateLinks !== false && !isPtOnlyStaticPage) {
-  if (alternateLinks) {
-    if (alternateLinks.pt) hreflangPt = new URL(alternateLinks.pt, Astro.site)
-    if (alternateLinks.en) hreflangEn = new URL(alternateLinks.en, Astro.site)
-    if (alternateLinks.es) hreflangEs = new URL(alternateLinks.es, Astro.site)
-    if (alternateLinks.default) hreflangDefault = new URL(alternateLinks.default, Astro.site)
-  } else {
-    // Páginas com suporte nativo a múltiplos idiomas (Home, rotas do blog, etc.)
-    const baseCleanPath = rawPath.replace(/^\/(en|es)/, '') || '/'
-    const cleanPathNoSlash = baseCleanPath === '/' ? '' : baseCleanPath
-    hreflangPt = new URL(baseCleanPath, Astro.site)
-    hreflangEn = new URL(`/en${cleanPathNoSlash}`, Astro.site)
-    hreflangEs = new URL(`/es${cleanPathNoSlash}`, Astro.site)
-    hreflangDefault = hreflangPt
-  }
-}
+// Portal 100% em Português do Brasil (PT-BR)
+const currentLocaleCode = 'pt-BR'
 
 // Use site metadata defaults if not provided
 const finalTitle = title ? (title.includes('Onda Conecta') ? title : `${title} | Onda Conecta`) : SITE_METADATA.title.default
@@ -87,9 +57,7 @@ const finalAuthor = author || SITE_METADATA.authors[0].name
 // Robots meta tag
 const robotsContent = `${noindex || !SITE_METADATA.robots.index ? 'noindex' : 'index'}, ${nofollow || !SITE_METADATA.robots.follow ? 'nofollow' : 'follow'}, max-image-preview:large, max-snippet:-1, max-video-preview:-1`
 
-const currentLocaleCode = Astro.currentLocale === 'en' ? 'en-US' : Astro.currentLocale === 'es' ? 'es-ES' : 'pt-BR'
-
-// Default schema.org structured data com padrão rigoroso E-E-A-T do Google
+// Default schema.org structured data
 const defaultSchema = {
   '@context': 'https://schema.org',
   '@type': 'NewsMediaOrganization',
@@ -142,12 +110,8 @@ const schemaData = schema || defaultSchema
 <meta name='creator' content={SITE_METADATA.creator} />
 <meta name='publisher' content={SITE_METADATA.publisher} />
 
-<!-- Canonical & Hreflang Tags para SEO Multilíngue -->
+<!-- Canonical URL -->
 <link rel='canonical' href={canonicalURL} />
-{hreflangPt && <link rel='alternate' hreflang='pt-BR' href={hreflangPt} />}
-{hreflangEn && <link rel='alternate' hreflang='en' href={hreflangEn} />}
-{hreflangEs && <link rel='alternate' hreflang='es' href={hreflangEs} />}
-{hreflangDefault && <link rel='alternate' hreflang='x-default' href={hreflangDefault} />}
 
 <!-- Robots Meta Tags -->
 <meta name='robots' content={robotsContent} />
@@ -183,8 +147,8 @@ const schemaData = schema || defaultSchema
 }
 
 <!-- Language and Locale -->
-<meta property='og:locale' content={Astro.currentLocale === 'en' ? 'en_US' : Astro.currentLocale === 'es' ? 'es_ES' : 'pt_BR'} />
-<meta http-equiv='content-language' content={Astro.currentLocale || 'pt-BR'} />
+<meta property='og:locale' content='pt_BR' />
+<meta http-equiv='content-language' content='pt-BR' />
 
 <!-- Favicon and Icons -->
 <link rel='icon' type='image/webp' href='/favicon/favicon.webp' />
@@ -239,18 +203,6 @@ const schemaData = schema || defaultSchema
   rel='preload'
   as='style'
   href='https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap'
-/>
-
-<link
-  rel='preload'
-  as='style'
-  href='https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap'
-/>
-
-<link
-  rel='preload'
-  as='style'
-  href='https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap'
 />
 
 <link

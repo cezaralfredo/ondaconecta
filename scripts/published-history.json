@@ -1,467 +1,8 @@
 [
   {
-    "id": 9,
-    "slug": "tesouro-ipca-selic-investimentos-2026",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-09-10T21:07:00-03:00",
-    "sources": [
-      "Anbima",
-      "InfoMoney",
-      "Valor Investe"
-    ],
-    "title": "Selic a 14% e Tesouro IPCA+: Como Blindar seu Patrimônio em 2026"
-  },
-  {
-    "id": 12,
-    "slug": "bootstrapping-startups-mercado-2026",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-11T08:00:00-03:00",
-    "sources": [
-      "Times Brasil | CNBC",
-      "Startups.com.br",
-      "Brazil Journal"
-    ],
-    "title": "Juros Altos e a Virada do Bootstrapping: O Novo Jogo das Startups em 2026"
-  },
-  {
-    "id": 15,
-    "slug": "slow-travel-turismo-experiencia-2026",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-09-11T18:00:00-03:00",
-    "sources": [
-      "Mercado e Eventos",
-      "Panrotas",
-      "ALL Accor"
-    ],
-    "title": "Slow Travel e Turismo de Experiência: Como as Viagens Estão Mudando em 2026"
-  },
-  {
-    "id": 18,
-    "slug": "agentes-autonomos-compras-futuro-consumo-2026",
-    "category": "Comportamento",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-09-12T08:00:00-03:00",
-    "sources": [
-      "Midiamax",
-      "Brazil Economy",
-      "TecMundo"
-    ],
-    "title": "Agentes de IA que Compram Sozinhos: O Futuro do Consumo em 2026"
-  },
-  {
-    "id": 21,
-    "slug": "zillennials-desconexao-digital-consumo-2026",
-    "category": "Comportamento",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-09-12T18:00:00-03:00",
-    "sources": [
-      "Estadão",
-      "VEJA",
-      "Terra"
-    ],
-    "title": "Zillennials e a Desconexão Digital: Os Novos Hábitos de Consumo em 2026"
-  },
-  {
-    "id": 24,
-    "slug": "bebidas-funcionais-mocktails-tendencias-2026",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-12-03T09:30:00-03:00",
-    "sources": [
-      "Folha Vitória",
-      "InfoMoney",
-      "Panrotas / HSMAI"
-    ],
-    "title": "Bebidas Funcionais e Mocktails: O Novo Brinde do Consumo em 2026"
-  },
-  {
-    "id": 27,
-    "slug": "turismo-bem-estar-experiencias-hotelaria-2026",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-13T18:00:00-03:00",
-    "sources": [
-      "VEJA RIO",
-      "Panrotas",
-      "Catraca Livre"
-    ],
-    "title": "Turismo de Bem-Estar e Hotelaria Regenerativa: As Viagens em 2026"
-  },
-  {
-    "id": 30,
-    "slug": "longevidade-saude-metabolica-exames-2026",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-14T09:48:00-03:00",
-    "sources": [
-      "VivaBem UOL",
-      "Portal Drauzio Varella",
-      "Conselho Federal de Biomedicina"
-    ],
-    "title": "Da Expectativa à Autonomia: Como a Medicina Molecular Redefine a Longevidade"
-  },
-  {
-    "id": 33,
-    "slug": "exossomos-peptideos-skin-biohacking-2026",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-14T14:00:00-03:00",
-    "sources": [
-      "Vogue Brasil Beleza",
-      "Marie Claire",
-      "Business of Fashion"
-    ],
-    "title": "Adeus aos Preenchimentos Exagerados? A Revolução dos Exossomos e Peptídeos na Pele"
-  },
-  {
-    "id": 36,
-    "slug": "mercado-carbono-esg-transicao-energetica-2026",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-14T18:00:00-03:00",
-    "sources": [
-      "Reset UOL",
-      "Exame ESG",
-      "Comissão de Valores Mobiliários (CVM)"
-    ],
-    "title": "Do Discurso à Auditoria: Como as Regras Globais de Carbono Afetam as Empresas Brasileiras"
-  },
-  {
-    "id": 39,
-    "slug": "agentes-ia-open-finance-pagamentos-autonomos-2026",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-15T08:00:00-03:00",
-    "sources": [
-      "TecMundo",
-      "Época Negócios",
-      "Banco Central do Brasil"
-    ],
-    "title": "Quando a IA Passa o Pix: A Chegada dos Agentes Autônomos ao Open Finance",
-    "consolidatedInto": "open-finance-investimentos-inteligencia-artificial-rebalanceamento-brasil"
-  },
-  {
-    "id": 42,
-    "slug": "revolucao-analogica-jovens-consumo-desacelerado-2026",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-15T18:00:00-03:00",
-    "sources": [
-      "Meio & Mensagem",
-      "Fast Company Brasil",
-      "WGSN"
-    ],
-    "title": "A Revolução do Analógico: Por Que as Novas Gerações Abraçam o Consumo Lento"
-  },
-  {
-    "id": 43,
-    "slug": "planejamento-financeiro-inteligente-riqueza-2026",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-16T14:15:00-03:00",
-    "sources": [
-      "InfoMoney",
-      "E-Investidor Estadão",
-      "Valor Investe"
-    ],
-    "title": "Da Planilha ao Patrimônio: Como o Planejamento Integrado Redefine a Riqueza Pessoal"
-  },
-  {
-    "id": 46,
-    "slug": "beleza-metabolica-posbioticos-skin-minimalism-2026",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-16T18:00:00-03:00",
-    "sources": [
-      "Mintel Beauty",
-      "Forbes Brasil",
-      "Vogue Brasil"
-    ],
-    "title": "O Fim do Skincare de 10 Passos? A Ascensão da Beleza Metabólica e dos Pós-Bióticos"
-  },
-  {
-    "id": 49,
-    "slug": "criptografia-pos-quantica-seguranca-ciberseguranca-2026",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-09-17T08:00:00-03:00",
-    "sources": [
-      "NIST",
-      "ITI (Instituto Nacional de Tecnologia da Informação)",
-      "CryptoID"
-    ],
-    "title": "Ameaça Silenciosa: Por Que as Empresas Correm Rumo à Criptografia Pós-Quântica"
-  },
-  {
-    "id": 52,
-    "slug": "redata-data-centers-verdes-ia-energia-limpa-2026",
-    "category": "Sustentabilidade",
-    "focus": "Nacional com impacto Global (50/50)",
-    "publishedAt": "2026-09-17T18:00:00-03:00",
-    "sources": [
-      "Ministério da Fazenda / Gov.br",
-      "Exame ESG",
-      "Canal Solar"
-    ],
-    "title": "Capital da IA Verde? Como o Redata Transforma o Brasil no Hub dos Data Centers",
-    "consolidatedInto": "data-centers-verdes-clusters-ia-energia-limpa-brasil"
-  },
-  {
-    "id": 55,
-    "slug": "ma-startups-inteligencia-artificial-mercado-2026",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-18T08:00:00-03:00",
-    "sources": [
-      "Startups.com.br",
-      "Brazil Journal",
-      "Distrito"
-    ],
-    "title": "A Nova Moeda do M&A: Como Dados Proprietários e IA Redefinem as Startups"
-  },
-  {
-    "id": 58,
-    "slug": "hushpitality-astroturismo-luxo-silencioso-viagens-2026",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-18T18:00:00-03:00",
-    "sources": [
-      "Panrotas",
-      "Viagem e Turismo (Abril)",
-      "BeFly Travel"
-    ],
-    "title": "A Arte de Silenciar o Mundo: Por Que o Hushpitality Virou o Novo Luxo",
-    "consolidatedInto": "astroturismo-noctourism-parques-ceu-escuro-hotelaria-estelar-brasil"
-  },
-  {
-    "id": 61,
-    "slug": "cloreto-de-magnesio-pa-beneficios-saude-sono-2026",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-18T11:15:00-03:00",
-    "sources": [
-      "National Institutes of Health (NIH)",
-      "Harvard Health Publishing",
-      "Anvisa"
-    ],
-    "title": "Cloreto de Magnésio P.A.: O Guia Completo para Sono, Músculos e Vitalidade"
-  },
-  {
-    "id": 64,
-    "slug": "small-language-models-edge-ai-empresas-2026",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-19T08:00:00-03:00",
-    "sources": [
-      "Computer Weekly",
-      "MIT Technology Review",
-      "Startups.com.br"
-    ],
-    "title": "A Virada dos SLMs: Por Que Menos Nuvem Significa Mais Lucro e Privacidade",
-    "consolidatedInto": "small-language-models-slm-npu-ia-offline-empresas-brasil"
-  },
-  {
-    "id": 67,
-    "slug": "underconsumption-core-desconsumo-comportamento-2026",
-    "category": "Comportamento",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-19T18:00:00-03:00",
-    "sources": [
-      "The Guardian",
-      "WGSN",
-      "Sebrae"
-    ],
-    "title": "Menos Compras, Mais Significado: A Ascensão do Underconsumption Core"
-  },
-  {
-    "id": 70,
-    "slug": "cloreto-de-magnesio-disposicao-sono-liberdade-movimento",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-19T11:55:00-03:00",
-    "sources": [
-      "National Institutes of Health (NIH)",
-      "Harvard Health Publishing",
-      "Anvisa"
-    ],
-    "title": "Cloreto de Magnésio: O Segredo Mineral para Disposição e Noites Tranquilas",
-    "consolidatedInto": "cloreto-de-magnesio-pa-beneficios-saude-sono-2026"
-  },
-  {
-    "id": 73,
-    "slug": "unserious-microalegrias-fim-da-seriedade-consumo",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-20T08:00:00-03:00",
-    "sources": [
-      "WGSN",
-      "Fast Company Brasil",
-      "Meio & Mensagem",
-      "Sebrae"
-    ],
-    "title": "O Fim da Seriedade? Por Que o Movimento 'Unserious' e as Microalegrias Conquistaram o Consumo"
-  },
-  {
-    "id": 76,
-    "slug": "coolcationing-turismo-clima-fresco-viagens",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-20T18:00:00-03:00",
-    "sources": [
-      "PANROTAS",
-      "Condé Nast Traveler",
-      "The Guardian Travel",
-      "Embratur"
-    ],
-    "title": "Adeus Calor Extremo: Por Que o 'Coolcationing' e os Destinos de Serra Redefinem as Viagens de Luxo",
-    "consolidatedInto": "coolcationing-turismo-clima-ameno-fuga-calor-viagens-brasil"
-  },
-  {
-    "id": 79,
-    "slug": "eficiencia-operacional-startups-venture-capital",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-21T08:00:00-03:00",
-    "sources": [
-      "Distrito",
-      "Brazil Journal",
-      "InfoMoney",
-      "Exame"
-    ],
-    "title": "A Morte do Crescimento a Qualquer Custo: Por Que a Eficiência Operacional Virou a Nova Moeda do Venture Capital"
-  },
-  {
-    "id": 82,
-    "slug": "crononutricao-ritmo-circadiano-saude-metabolica",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-21T18:00:00-03:00",
-    "sources": [
-      "SBEM",
-      "Harvard Health Publishing",
-      "VivaBem UOL",
-      "Saúde Abril"
-    ],
-    "title": "O Fim da Contagem de Calorias? Como a Crononutrição e o Relógio Biológico Redefinem a Saúde Metabólica"
-  },
-  {
-    "id": 85,
-    "slug": "onu-controle-agentes-autonomos-ia-governanca",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-09-22T08:00:00-03:00",
-    "sources": [
-      "Olhar Digital",
-      "United Nations (ONU)",
-      "Hugging Face"
-    ],
-    "title": "Quando os Agentes Decidem Sozinhos: Por Que a ONU Quer um Órgão Global de IA"
-  },
-  {
-    "id": 88,
-    "slug": "concentracao-venture-capital-ia-startups",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-22T18:00:00-03:00",
-    "sources": [
-      "StartSe",
-      "PitchBook",
-      "Brazil Journal"
-    ],
-    "title": "9 em Cada 10 Dólares: A Concentração de Capital em IA e o Novo Jogo das Startups"
-  },
-  {
-    "id": 91,
-    "slug": "tokenizacao-rwa-drex-renda-fixa-investimentos",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-23T08:00:00-03:00",
-    "sources": [
-      "Banco Central do Brasil (BCB)",
-      "Anbima",
-      "Febraban",
-      "Exame"
-    ],
-    "title": "RWA e Drex: Como a Renda Fixa Tokenizada Transforma os Investimentos Pessoais"
-  },
-  {
-    "id": 94,
-    "slug": "pdrn-estetica-regenerativa-quiet-beauty-pele",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-23T18:00:00-03:00",
-    "sources": [
-      "Vogue Brasil Beleza",
-      "Marie Claire",
-      "The Aesthetic Guide",
-      "Sociedade Brasileira de Dermatologia (SBD)"
-    ],
-    "title": "O Fim dos Rostos Artificiais? O PDRN e a Revolução da Quiet Beauty na Pele",
-    "consolidatedInto": "pdrn-dna-salmao-biorregeneracao-celular-estetica-pele-brasil"
-  },
-  {
-    "id": 97,
-    "slug": "soberania-ia-chips-brasil-supercomputadores",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-12-03T09:30:00-03:00",
-    "sources": [
-      "Ministério da Ciência, Tecnologia e Inovação (MCTI)",
-      "BNDES",
-      "Canaltech & Olhar Digital",
-      "Centro de Tecnologia da Informação Renato Archer (CTI)"
-    ],
-    "title": "Além do Vale do Silício: Como o Brasil Constrói Sua Soberania em Chips e Supercomputadores de IA"
-  },
-  {
-    "id": 100,
-    "slug": "saf-combustivel-sustentavel-aviacao-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-24T18:00:00-03:00",
-    "sources": [
-      "Ministério de Portos e Aeroportos & ANAC",
-      "Agência Nacional do Petróleo (ANP)",
-      "IATA (International Air Transport Association)",
-      "Complexo do Pecém e Porto do Açu"
-    ],
-    "title": "O Fim do Querosene Fóssil? Como o Brasil Lidera a Corrida Global do Combustível Sustentável de Aviação"
-  },
-  {
-    "id": 103,
-    "slug": "venture-debt-credito-privado-startups-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-25T08:00:00-03:00",
-    "sources": [
-      "NeoFeed",
-      "Startups.com.br",
-      "Comissão de Valores Mobiliários (CVM)",
-      "InfoMoney"
-    ],
-    "title": "Crescer Sem Vender a Empresa: Como o Venture Debt Virou a Principal Arma das Startups Brasileiras"
-  },
-  {
-    "id": 106,
-    "slug": "set-jetting-turismo-filmes-series-viagens",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-25T18:00:00-03:00",
-    "sources": [
-      "Grupo Expedia",
-      "Panrotas",
-      "Mercado & Eventos",
-      "Embratur"
-    ],
-    "title": "Das Telas para as Malas: Como o Set-Jetting Redefine as Rotas de Viagem e o Turismo no Brasil"
-  },
-  {
     "id": 109,
     "slug": "shadow-ai-agentes-autonomos-empresas-seguranca",
-    "category": "Comportamento",
+    "category": "IA na Prática",
     "focus": "Nacional & Global (50/50)",
     "publishedAt": "2026-09-26T08:00:00-03:00",
     "sources": [
@@ -473,83 +14,9 @@
     "title": "71% Usam, Ninguém Vê: A Ascensão da Shadow AI e dos Agentes Invisíveis nas Empresas"
   },
   {
-    "id": 112,
-    "slug": "renascenca-terceiros-espacos-comunidade-desconexao",
-    "category": "Comportamento",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-26T18:00:00-03:00",
-    "sources": [
-      "WGSN",
-      "Meio & Mensagem",
-      "Sebrae",
-      "Project for Public Spaces"
-    ],
-    "title": "Nem Casa, Nem Trabalho: Por Que a Renascença dos Terceiros Espaços Conquistou o Brasil",
-    "consolidatedInto": "terceiros-lugares-third-places-cafes-oficinas-convivio-brasil"
-  },
-  {
-    "id": 115,
-    "slug": "economia-solo-lares-unipessoais-consumo-brasil",
-    "category": "Tendências",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-09-27T08:00:00-03:00",
-    "sources": [
-      "IBGE",
-      "Sebrae",
-      "Mercado & Consumo",
-      "Fast Company Brasil"
-    ],
-    "title": "15,6 Milhões Moram Sós: A Força da Economia Solo e a Virada do Consumo no Brasil"
-  },
-  {
-    "id": 118,
-    "slug": "turismo-do-sono-hoteis-circadianos-viagens",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-09-27T18:00:00-03:00",
-    "sources": [
-      "Associação Brasileira do Sono (ABS)",
-      "Hotelier News",
-      "Panrotas",
-      "Condé Nast Traveler"
-    ],
-    "title": "Dormir Virou o Novo Luxo: A Ascensão do Turismo do Sono e dos Hotéis Circadianos",
-    "consolidatedInto": "sleep-tourism-turismo-do-sono-hotelaria-bem-estar-brasil"
-  },
-  {
-    "id": 121,
-    "slug": "corporate-venture-capital-startups-investimentos-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Global Corporate Venturing (GCV)",
-      "ApexBrasil",
-      "ABVCAP",
-      "Brazil Journal",
-      "Startups.com.br"
-    ],
-    "title": "US$ 233 Bilhões em Jogo: Como o Corporate Venture Capital Salva Startups e Redefine os Investimentos no Brasil"
-  },
-  {
-    "id": 124,
-    "slug": "miocinas-forca-muscular-biomarcador-longevidade",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-28T18:00:00-03:00",
-    "sources": [
-      "JAMA Network Open",
-      "Nature Medicine",
-      "Sociedade Brasileira de Geriatria e Gerontologia (SBGG)",
-      "VivaBem / UOL Saúde",
-      "Saúde Abril"
-    ],
-    "title": "Músculo É Remédio: Como as Miocinas e a Força Física Viraram o Biomarcador Definitivo da Longevidade"
-  },
-  {
     "id": 127,
     "slug": "colaboradores-digitais-ia-equipes-hibridas-trabalho",
-    "category": "Comportamento",
+    "category": "Carreira & Negócios",
     "focus": "Nacional & Global (50/50)",
     "publishedAt": "2026-09-29T08:00:00-03:00",
     "sources": [
@@ -563,7 +30,7 @@
   {
     "id": 130,
     "slug": "fim-da-posse-digital-midias-fisicas-consumo-tatel",
-    "category": "Tendências",
+    "category": "Vida Conectada",
     "focus": "Nacional & Global (50/50)",
     "publishedAt": "2026-09-29T18:00:00-03:00",
     "sources": [
@@ -575,106 +42,9 @@
     "title": "O Fim da Posse Digital? Por Que a Fadiga do Streaming Fez Renascer as Mídias Físicas"
   },
   {
-    "id": 133,
-    "slug": "recorde-tesouro-direto-fuga-poupanca-reserva-emergencia",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-09-30T08:00:00-03:00",
-    "sources": [
-      "InfoMoney",
-      "Secretaria do Tesouro Nacional",
-      "B3",
-      "Banco Central do Brasil"
-    ],
-    "title": "R$ 15 Bilhões em Recorde: A Fuga da Poupança para o Tesouro Direto 24 Horas"
-  },
-  {
-    "id": 136,
-    "slug": "ectoina-barreira-cutanea-skincare-extremolitos",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-09-30T18:00:00-03:00",
-    "sources": [
-      "Allure Magazine",
-      "Vogue Brasil Beleza",
-      "Cosmetic Innovation",
-      "Cosmetics & Toiletries"
-    ],
-    "title": "O Fim do Ácido Hialurônico? Como a Ectoína Virou o Escudo Supremo da Barreira Cutânea",
-    "consolidatedInto": "peptideos-cobre-ghk-cu-ectoina-barreira-cutanea-brasil"
-  },
-  {
-    "id": 139,
-    "slug": "prisao-de-silicio-nvidia-contencao-agentes-ia",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-01T08:00:00-03:00",
-    "sources": [
-      "Nvidia Corporation",
-      "CISO Advisor Brasil",
-      "EY Insights & Strategy",
-      "Exame Inovação"
-    ],
-    "title": "A 'Prisão de Silício' da Nvidia: Por que Conter Agentes de IA Virou a Nova Obsessão Corporativa"
-  },
-  {
-    "id": 142,
-    "slug": "fim-do-esg-de-planilha-carbono-balanco-auditado",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-01T18:00:00-03:00",
-    "sources": [
-      "Comissão de Valores Mobiliários (CVM)",
-      "ISSB / IFRS Foundation",
-      "Capital Reset",
-      "European Commission Climate Action"
-    ],
-    "title": "O Fim do ESG de Planilha: Por que o Carbono Virou Linha de Balanço Auditada no Brasil"
-  },
-  {
-    "id": 145,
-    "slug": "crise-retornos-venture-capital-saidas-startups",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-02T08:00:00-03:00",
-    "sources": [
-      "InfoMoney",
-      "Brazil Journal",
-      "NeoFeed"
-    ],
-    "title": "US$ 510 Bilhões e Saídas Travadas: A Crise Silenciosa de Retornos no Venture Capital"
-  },
-  {
-    "id": 148,
-    "slug": "turismo-intencional-viagens-experiencia-bem-estar",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-02T18:00:00-03:00",
-    "sources": [
-      "Panrotas",
-      "Melhores Destinos",
-      "Viagem e Turismo (Abril)"
-    ],
-    "title": "Menos Roteiros Corridos, Mais Presença: O Avanço do Turismo Intencional"
-  },
-  {
-    "id": 151,
-    "slug": "nervo-vago-resiliencia-biologica-tonus-vagal",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-03T08:00:00-03:00",
-    "sources": [
-      "Nature Medicine",
-      "Sociedade Brasileira de Cardiologia (SBC)",
-      "Harvard Medical School",
-      "VivaBem UOL"
-    ],
-    "title": "Nervo Vago e Resiliência Biológica: A Nova Fronteira Anti-Estresse"
-  },
-  {
     "id": 154,
     "slug": "pix-por-aproximacao-superapps-financas-pessoais",
-    "category": "Finanças Pessoais",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Nacional & Global (50/50)",
     "publishedAt": "2026-10-03T18:00:00-03:00",
     "sources": [
@@ -686,218 +56,9 @@
     "title": "Pix por Aproximação: A Nova Fronteira Digital que Muda Seu Bolso"
   },
   {
-    "id": 157,
-    "slug": "funcoes-do-magnesio-no-corpo-beneficios-cloreto",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-03T19:30:00-03:00",
-    "sources": [
-      "National Institutes of Health (NIH)",
-      "Harvard T.H. Chan School of Public Health",
-      "Sociedade Brasileira de Endocrinologia e Metabologia (SBEM)",
-      "Anvisa"
-    ],
-    "title": "As Funções do Magnésio no Corpo: Por que o Cloreto É Essencial",
-    "consolidatedInto": "cloreto-de-magnesio-pa-beneficios-saude-sono-2026"
-  },
-  {
-    "id": 160,
-    "slug": "revolucao-agentes-autonomos-ia-empresas-governanca",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-04T08:00:00-03:00",
-    "sources": [
-      "Deloitte Insights Brasil",
-      "Gartner Research",
-      "Exame Inovação & Negócios"
-    ],
-    "title": "Além dos Chatbots: Por que os Agentes Autônomos de IA Redefinem a Governança das Empresas"
-  },
-  {
-    "id": 163,
-    "slug": "ciencia-sono-profundo-healthspan-longevidade-ativa",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-04T18:00:00-03:00",
-    "sources": [
-      "Ministério da Saúde / Vigitel Brasil",
-      "Nature Medicine",
-      "Sociedade Brasileira do Sono (ABS)"
-    ],
-    "title": "Além do Lifespan: Como a Ciência do Sono Profundo Redefine a Longevidade Saudável"
-  },
-  {
-    "id": 166,
-    "slug": "fusao-aquisicao-seletividade-capital-rentabilidade-2026",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-05T08:00:00-03:00",
-    "sources": [
-      "Brazil Journal",
-      "Pipeline Valor",
-      "InfoMoney",
-      "Global Innovation Index"
-    ],
-    "title": "Menos Volume, Mais Cheque Alto: A Nova Disciplina do M&A e Capital de Risco"
-  },
-  {
-    "id": 169,
-    "slug": "sindrome-ckm-medicina-preventiva-longevidade-biomarcadores",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-05T18:00:00-03:00",
-    "sources": [
-      "Ministério da Saúde",
-      "Global Burden of Disease",
-      "Nature Medicine",
-      "American Heart Association"
-    ],
-    "title": "Da Doença à Antecipação: Como o Conceito CKM Transforma a Medicina Preventiva"
-  },
-  {
-    "id": 172,
-    "slug": "modelos-pequenos-ia-slm-edge-ai-empresas",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-06T08:00:00-03:00",
-    "sources": [
-      "MIT Technology Review",
-      "InfoWorld",
-      "Gartner Research",
-      "TecMundo Inovação"
-    ],
-    "title": "Menos Nuvem, Mais Borda: A Virada dos Modelos Pequenos de IA nas Empresas",
-    "consolidatedInto": "small-language-models-slm-npu-ia-offline-empresas-brasil"
-  },
-  {
-    "id": 175,
-    "slug": "vida-sem-filtro-rejeicao-perfeicao-consumo-2026",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-06T18:00:00-03:00",
-    "sources": [
-      "Euromonitor International",
-      "WGSN Insider",
-      "Consumidor Moderno",
-      "Meio & Mensagem"
-    ],
-    "title": "Cansados da Perfeição? Como a 'Vida Sem Filtro' Redefine o Consumo e as Marcas"
-  },
-  {
-    "id": 178,
-    "slug": "open-investment-carteiras-automatizadas-dividendos",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-07T08:00:00-03:00",
-    "sources": [
-      "Banco Central do Brasil",
-      "InfoMoney",
-      "Valor Investe",
-      "E-Investidor Estadão"
-    ],
-    "title": "A Virada do Open Investment: Como Carteiras Automatizadas e Algoritmos Redefinem a Caça a Dividendos",
-    "consolidatedInto": "open-finance-investimentos-inteligencia-artificial-rebalanceamento-brasil"
-  },
-  {
-    "id": 181,
-    "slug": "neurocosmeticos-conexao-mente-pele-estresse-facial",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-07T18:00:00-03:00",
-    "sources": [
-      "Journal of Cosmetic Dermatology",
-      "Vogue Beleza",
-      "Allure",
-      "Sociedade Brasileira de Dermatologia (SBD)"
-    ],
-    "title": "Além dos Cremes Comuns: Como os Neurocosméticos Usam a Conexão Mente-Pele Contra o Estresse Facial"
-  },
-  {
-    "id": 184,
-    "slug": "embodied-ai-robotica-modelos-vla-industria-brasil",
-    "category": "Tendências",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-08T08:00:00-03:00",
-    "sources": [
-      "Gartner Research",
-      "MIT Technology Review",
-      "MIT CSAIL",
-      "TecMundo Inovação"
-    ],
-    "title": "Além dos Humanoides: Por que a Embodied AI nos Negócios Prioriza Robôs Polifuncionais"
-  },
-  {
-    "id": 187,
-    "slug": "regulamentacao-sbce-mercado-regulado-carbono-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-08T18:00:00-03:00",
-    "sources": [
-      "Ministério da Fazenda (SEMC)",
-      "Lei nº 15.042/2024",
-      "CNN Brasil Economia",
-      "Capital Reset"
-    ],
-    "title": "Adeus ESG de Fachada: Como a Regulamentação do SBCE Obriga 17 Setores a Auditar Emissões"
-  },
-  {
-    "id": 190,
-    "slug": "fidcs-financiamento-startups-credito-estruturado-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-09T08:00:00-03:00",
-    "sources": [
-      "NeoFeed",
-      "Brazil Journal",
-      "CVM",
-      "Startups.com.br"
-    ],
-    "title": "Adeus à Diluição Precoce: Como os FIDCs Redefinem o Financiamento de Startups no Brasil"
-  },
-  {
-    "id": 193,
-    "slug": "minas-gerais-conde-nast-traveler-melhores-destinos-2026",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-09T18:00:00-03:00",
-    "sources": [
-      "Condé Nast Traveler",
-      "Melhores Destinos",
-      "Embratur",
-      "Instituto Inhotim"
-    ],
-    "title": "Mais Alma, Menos Massa: Por que a Condé Nast Traveler Elegeu Minas Gerais Entre os Melhores do Mundo"
-  },
-  {
-    "id": 196,
-    "slug": "brasil-lidera-virada-ia-agentica-empresas",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-10T08:00:00-03:00",
-    "sources": [
-      "Deloitte Insights Brasil",
-      "MIT Technology Review Brasil",
-      "Exame Inovação"
-    ],
-    "title": "42% Contra 34%: Por Que o Brasil Lidera a Virada da IA Agêntica nas Empresas"
-  },
-  {
-    "id": 199,
-    "slug": "menos-ostentacao-mais-valor-real-microconquistas-consumo",
-    "category": "Comportamento",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-10T18:00:00-03:00",
-    "sources": [
-      "Consumidor Moderno",
-      "E-Commerce Brasil",
-      "WGSN Insider"
-    ],
-    "title": "Menos Ostentação, Mais Valor Real: A Era das Microconquistas no Consumo"
-  },
-  {
     "id": 202,
     "slug": "calm-tech-dispositivos-monotarefa-telas-e-ink-consumo",
-    "category": "Tendências",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-10-11T08:00:00-03:00",
     "sources": [
@@ -908,317 +69,9 @@
     "title": "A Virada da 'Calm Tech': Por Que Telas E-Ink e Dispositivos Monotarefa Viraram Febre"
   },
   {
-    "id": 205,
-    "slug": "testes-epigeneticos-idade-biologica-medicina-preventiva",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-11T14:00:00-03:00",
-    "sources": [
-      "Duke University",
-      "Columbia University",
-      "Nature Medicine",
-      "Anvisa"
-    ],
-    "title": "Idade Biológica no Laboratório: A Revolução dos Testes Epigenéticos no Brasil"
-  },
-  {
-    "id": 208,
-    "slug": "viagens-de-trem-panoramico-turismo-ferroviario-luxo-lento",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-11T18:00:00-03:00",
-    "sources": [
-      "Condé Nast Traveler",
-      "WTTC",
-      "Serra Verde Express",
-      "Glacier Express"
-    ],
-    "title": "O Charme dos Trilhos: Como as Viagens de Trem Panorâmico Viraram o Novo Luxo Lento"
-  },
-  {
-    "id": 211,
-    "slug": "mercado-secundario-startups-liquidez-family-offices-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-12T08:00:00-03:00",
-    "sources": [
-      "Brazil Journal",
-      "NeoFeed",
-      "Startups.com.br",
-      "B3"
-    ],
-    "title": "O Boom dos Secundários: Como a Venda de Participações em Startups Destrava Liquidez no Brasil"
-  },
-  {
-    "id": 214,
-    "slug": "debentures-incentivadas-fi-infra-renda-passiva-isencao-ir",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-12T18:00:00-03:00",
-    "sources": [
-      "Anbima",
-      "InfoMoney",
-      "Valor Investe",
-      "B3"
-    ],
-    "title": "IPCA+ 8% Sem Imposto de Renda: A Corrida Pelas Debêntures Incentivadas e FI-Infra"
-  },
-  {
-    "id": 217,
-    "slug": "psicobioticos-eixo-intestino-cerebro-saude-mental-ansiedade",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-12T20:00:00-03:00",
-    "sources": [
-      "Nature Mental Health",
-      "Harvard Medical School",
-      "Anvisa",
-      "WHO"
-    ],
-    "title": "Além dos Antidepressivos: Como os Psicobióticos e o Eixo Intestino-Cérebro Tratam a Ansiedade"
-  },
-  {
-    "id": 220,
-    "slug": "protocolos-a2a-comunicacao-agentes-ia-negocios",
-    "category": "Inovação & IA",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-13T08:00:00-03:00",
-    "sources": [
-      "MIT Technology Review",
-      "Wired",
-      "TecMundo",
-      "Brazil Journal"
-    ],
-    "title": "Quando Máquinas Negociam com Máquinas: A Ascensão dos Protocolos Agent-to-Agent (A2A) nos Negócios"
-  },
-  {
-    "id": 223,
-    "slug": "run-clubs-novo-happy-hour-socializacao-corrida-urbana",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-13T18:00:00-03:00",
-    "sources": [
-      "WGSN Consumer Trends",
-      "Fast Company",
-      "Consumidor Moderno",
-      "Strava Year in Sport"
-    ],
-    "title": "O Fim da Mesa de Bar? Como os Run Clubs Viraram o Novo Happy Hour e Espaço de Conexão Urbana"
-  },
-  {
-    "id": 226,
-    "slug": "variabilidade-frequencia-cardiaca-hrv-biomarcador-longevidade",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-13T14:15:00-03:00",
-    "sources": [
-      "Harvard Medical School",
-      "Nature Digital Medicine",
-      "Sociedade Brasileira de Cardiologia",
-      "VivaBem UOL"
-    ],
-    "title": "O Santo Graal da Recuperação: Por Que a Variabilidade da Frequência Cardíaca (HRV) Redefine a Saúde Preventiva"
-  },
-  {
-    "id": 229,
-    "slug": "contas-globais-renda-fixa-dolar-blindagem-patrimonial",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-14T08:00:00-03:00",
-    "sources": [
-      "Banco Central do Brasil",
-      "Anbima",
-      "SIPC",
-      "FDIC"
-    ],
-    "title": "Além do Dólar Turismo: Como as Contas Globais e a Renda Fixa em Dólar Blindam o Patrimônio"
-  },
-  {
-    "id": 232,
-    "slug": "estetica-regenerativa-quiet-beauty-bioestimuladores-anvisa",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-14T14:00:00-03:00",
-    "sources": [
-      "Anvisa",
-      "Sociedade Brasileira de Dermatologia",
-      "Harvard Health Publishing"
-    ],
-    "title": "Menos Volume, Mais Célula: A Virada da Estética Regenerativa e o Alerta da Anvisa"
-  },
-  {
-    "id": 235,
-    "slug": "turismo-farm-to-table-rotas-regenerativas-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-14T18:00:00-03:00",
-    "sources": [
-      "Embratur",
-      "Slow Food Brasil",
-      "Condé Nast Traveler"
-    ],
-    "title": "Do Campo Para a Mesa: A Força do Turismo Farm-to-Table e as Rotas Regenerativas no Brasil"
-  },
-  {
-    "id": 238,
-    "slug": "agri-deeptechs-biossolucoes-agro-inovacao-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-15T08:00:00-03:00",
-    "sources": [
-      "Embrapa",
-      "Brazil Journal",
-      "ABVCAP",
-      "Nature Biotechnology"
-    ],
-    "title": "Além das Commodities: Como as Agri-Deeptechs e Biossoluções Atraem Bilhões ao Brasil"
-  },
-  {
-    "id": 241,
-    "slug": "litio-verde-jequitinhonha-minerais-criticos-esg-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-15T14:00:00-03:00",
-    "sources": [
-      "Ministério de Minas e Energia (MME)",
-      "Exame ESG",
-      "BloombergNEF",
-      "European Commission Environment"
-    ],
-    "title": "O Ouro Branco Sustentável: Como o Lítio Verde do Jequitinhonha Conquista a Europa"
-  },
-  {
-    "id": 244,
-    "slug": "movimento-jomo-retiros-silencio-descompressao-digital",
-    "category": "Comportamento",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-15T18:00:00-03:00",
-    "sources": [
-      "Wired Magazine",
-      "Estadão Comportamento",
-      "Nature Human Behaviour",
-      "World Economic Forum"
-    ],
-    "title": "Menos Notificações, Mais Presença: A Ascensão do Movimento JOMO e o Luxo do Silêncio"
-  },
-  {
-    "id": 247,
-    "slug": "nova-lei-previdencia-privada-pgbl-vgbl-planejamento-ir",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-16T08:00:00-03:00",
-    "sources": [
-      "Receita Federal",
-      "Fenaprevi",
-      "Planalto",
-      "Valor Investe"
-    ],
-    "title": "12% a Menos no Imposto de Renda: A Corrida para o PGBL com a Nova Lei da Previdência"
-  },
-  {
-    "id": 250,
-    "slug": "espiculas-marinhas-microagulhamento-liquido-cica-reedle-skincare",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-16T14:00:00-03:00",
-    "sources": [
-      "Journal of Cosmetic Dermatology",
-      "SBD",
-      "Anvisa",
-      "Cosmetics & Toiletries"
-    ],
-    "title": "O Fim das Agulhas Clínicas? Por que as Espículas Marinhas e o Microagulhamento Líquido Viraram Febre"
-  },
-  {
-    "id": 253,
-    "slug": "test-time-compute-modelos-raciocinio-ia-empresas",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-16T18:00:00-03:00",
-    "sources": [
-      "MIT Technology Review",
-      "Nature Machine Intelligence",
-      "OpenAI Research",
-      "Brazil Journal"
-    ],
-    "title": "A Era do Raciocínio Deliberado: Por que o Test-Time Compute é a Nova Fronteira da IA"
-  },
-  {
-    "id": 256,
-    "slug": "urolitina-a-mitofagia-reciclagem-celular-longevidade",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-17T08:00:00-03:00",
-    "sources": [
-      "Nature Metabolism",
-      "Cell Metabolism",
-      "Sociedade Brasileira de Geriatria e Gerontologia (SBGG)",
-      "Anvisa"
-    ],
-    "title": "Além dos Antioxidantes: Como a Urolitina A e a Mitofagia Redefinem a Longevidade Celular"
-  },
-  {
-    "id": 259,
-    "slug": "terapia-de-contraste-social-wellness-clubs-sauna-gelo",
-    "category": "Tendências",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-17T14:00:00-03:00",
-    "sources": [
-      "WGSN Consumer Trends",
-      "Fast Company Brasil",
-      "Exame",
-      "American Journal of Medicine"
-    ],
-    "title": "O Fim do Happy Hour com Álcool? A Ascensão dos Social Wellness Clubs e da Terapia de Contraste"
-  },
-  {
-    "id": 262,
-    "slug": "astroturismo-dark-sky-parques-noturnos-chapada-veadeiros",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-17T18:00:00-03:00",
-    "sources": [
-      "DarkSky International",
-      "Condé Nast Traveler",
-      "Embratur",
-      "Ministério do Turismo"
-    ],
-    "title": "Mais Céu, Menos Tela: Como o Astroturismo e os Parques Dark Sky Redefinem o Ecoturismo de Luxo",
-    "consolidatedInto": "astroturismo-noctourism-parques-ceu-escuro-hotelaria-estelar-brasil"
-  },
-  {
-    "id": 265,
-    "slug": "search-funds-sucessao-empresarial-pmes-investimentos",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-18T08:00:00-03:00",
-    "sources": [
-      "Stanford Graduate School of Business",
-      "Insper",
-      "Brazil Journal",
-      "Bloomberg Línea"
-    ],
-    "title": "A Era dos Search Funds: Por que Jovens Executivos Compram Empresas Tradicionais em Vez de Criar Startups"
-  },
-  {
-    "id": 268,
-    "slug": "saf-combustivel-sustentavel-aviacao-etanol-descarbonizacao",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-18T14:00:00-03:00",
-    "sources": [
-      "Ministério de Minas e Energia (MME)",
-      "ICAO",
-      "UNICA",
-      "IATA"
-    ],
-    "title": "A Corrida do SAF: Por que as Aéreas Globais Apostam no Etanol Brasileiro para Descarbonizar os Céus",
-    "consolidatedInto": "saf-combustivel-sustentavel-aviacao-brasil"
-  },
-  {
     "id": 271,
     "slug": "chronoworking-cronotrabalho-ritmo-circadiano-produtividade",
-    "category": "Comportamento",
+    "category": "Carreira & Negócios",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-10-18T18:00:00-03:00",
     "sources": [
@@ -1230,125 +83,9 @@
     "title": "O Fim das 9 às 17h? Como o Chronoworking Adapta o Trabalho ao Relógio Biológico e Vence o Burnout"
   },
   {
-    "id": 274,
-    "slug": "teto-sfh-2-milhoes-fgts-financiamento-imobiliario-amortizacao",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-19T08:00:00-03:00",
-    "sources": [
-      "Conselho Curador do FGTS",
-      "Banco Central do Brasil / CMN",
-      "Caixa Econômica Federal",
-      "Abecip",
-      "Valor Investe"
-    ],
-    "title": "R$ 2,25 Milhões no SFH e FGTS Liberado: A Nova Matemática para Comprar ou Amortizar Imóveis"
-  },
-  {
-    "id": 277,
-    "slug": "glutationa-topica-melasma-hiperpigmentacao-skincare",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-19T14:00:00-03:00",
-    "sources": [
-      "Journal of Cosmetic Dermatology",
-      "American Academy of Dermatology (AAD)",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "British Journal of Dermatology"
-    ],
-    "title": "O Fim da Hidroquinona? Por que a Glutationa Tópica e os Inibidores Não Citotóxicos Redefinem o Tratamento do Melasma"
-  },
-  {
-    "id": 280,
-    "slug": "marco-legal-ia-brasil-pl-2338-governanca-empresas",
-    "category": "Inovação & IA",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-19T18:00:00-03:00",
-    "sources": [
-      "Senado Federal",
-      "Câmara dos Deputados",
-      "Autoridade Nacional de Proteção de Dados (ANPD)",
-      "FGV Direito Rio"
-    ],
-    "title": "Além do Algoritmo: Como o Marco Legal da IA (PL 2338) Transforma Empresas"
-  },
-  {
-    "id": 283,
-    "slug": "envelhecimento-orgaos-proteomica-medicina-preventiva",
-    "category": "Saúde & Bem-estar",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-20T08:00:00-03:00",
-    "sources": [
-      "Nature Medicine",
-      "Stanford Medicine",
-      "Hospital Israelita Albert Einstein",
-      "National Institutes of Health (NIH)"
-    ],
-    "title": "Nem Todo o Seu Corpo Tem a Mesma Idade: Como a Proteômica de Órgãos Transforma a Medicina Preventiva"
-  },
-  {
-    "id": 286,
-    "slug": "semana-de-4-dias-brasil-resultados-fgv-produtividade",
-    "category": "Comportamento",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-20T14:00:00-03:00",
-    "sources": [
-      "FGV EAESP",
-      "4 Day Week Global",
-      "Reconnect Happiness at Work",
-      "International Stress Management Association (Isma-BR)"
-    ],
-    "title": "Trabalhar Menos e Faturar Mais? Os Resultados Reais da Semana de 4 Dias no Brasil segundo a FGV",
-    "consolidatedInto": "semana-de-4-dias-trabalho-produtividade-burnout-empresas-brasil"
-  },
-  {
-    "id": 289,
-    "slug": "servico-invisivel-luxo-silencioso-hotelaria-boutique",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-20T18:00:00-03:00",
-    "sources": [
-      "Skift",
-      "Condé Nast Traveler",
-      "Hospitality Net",
-      "Associação Brasileira da Hotelaria de Luxo (BLTA)"
-    ],
-    "title": "Menos Excesso, Menos Ruído: Por Que o Serviço Invisível e o Luxo Silencioso Redefinem a Hotelaria de Alto Padrão"
-  },
-  {
-    "id": 292,
-    "slug": "short-de-debentures-credito-privado-b3-empresas",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-21T08:00:00-03:00",
-    "sources": [
-      "ANBIMA",
-      "Banco Central do Brasil (CMN)",
-      "B3",
-      "Brazil Journal",
-      "NeoFeed"
-    ],
-    "title": "A Venda a Descoberto Chegou ao Crédito: Como o Short de Debêntures Revoluciona as Empresas na B3"
-  },
-  {
-    "id": 295,
-    "slug": "cbam-taxa-carbono-fronteira-ue-exportacoes-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-21T14:00:00-03:00",
-    "sources": [
-      "Comissão Europeia",
-      "MDIC",
-      "Capital Reset",
-      "Exame ESG",
-      "Instituto Aço Brasil"
-    ],
-    "title": "A Fronteira Verde da Europa: Como o CBAM e a Taxa de Carbono Impactam as Exportações Brasileiras"
-  },
-  {
     "id": 298,
     "slug": "fadiga-do-algoritmo-microcomunidades-redes-sociais-brasil",
-    "category": "Comportamento",
+    "category": "Vida Conectada",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-10-21T18:00:00-03:00",
     "sources": [
@@ -1360,37 +97,9 @@
     "title": "O Fim do Feed Público? Como a Fadiga do Algoritmo Fez os Brasileiros Migrarem para Microcomunidades Fechadas"
   },
   {
-    "id": 301,
-    "slug": "ouro-reservas-mundiais-bancos-centrais-protecao-patrimonial",
-    "category": "Finanças Pessoais",
-    "focus": "Global com Impacto Nacional (50/50)",
-    "publishedAt": "2026-10-22T08:00:00-03:00",
-    "sources": [
-      "Banco Central Europeu (BCE)",
-      "World Gold Council (WGC)",
-      "Banco Central do Brasil (BCB)",
-      "Bloomberg News"
-    ],
-    "title": "27% das Reservas Globais: Por Que o Ouro Bateu os Títulos Americanos e Como Blindar seu Patrimônio"
-  },
-  {
-    "id": 304,
-    "slug": "peptideos-de-cobre-ghk-cu-colageno-skincare-regenerativo",
-    "category": "Estética & Beleza",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-10-22T14:00:00-03:00",
-    "sources": [
-      "NCBI (PubMed)",
-      "Journal of Cosmetic Dermatology",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "Vogue Brasil"
-    ],
-    "title": "A Revolução Azul do Colágeno: Como os Peptídeos de Cobre (GHK-Cu) Redefinem o Skincare Sem Irritação"
-  },
-  {
     "id": 307,
     "slug": "agentes-ia-computer-use-telas-navegadores-automacao-empresas",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Global com Impacto Nacional (50/50)",
     "publishedAt": "2026-10-22T18:00:00-03:00",
     "sources": [
@@ -1402,80 +111,9 @@
     "title": "Quando a IA Assume o Teclado: A Ascensão dos Agentes de Navegador e Telas nas Empresas"
   },
   {
-    "id": 310,
-    "slug": "vacina-dengue-butantan-dose-unica-nature-medicine-sus",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-23T08:00:00-03:00",
-    "sources": [
-      "Nature Medicine",
-      "Instituto Butantan",
-      "Anvisa",
-      "Ministério da Saúde"
-    ],
-    "title": "Dose Única e 80,5% de Proteção: Como a Vacina Brasileira do Butantan na Nature Medicine Revoluciona o Combate à Dengue"
-  },
-  {
-    "id": 313,
-    "slug": "silent-reading-parties-clubes-leitura-sem-celular-desconexao",
-    "category": "Tendências",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Silent Book Club Global",
-      "WGSN Lifestyle & Culture",
-      "Consumidor Moderno",
-      "The New York Times"
-    ],
-    "title": "O Fim da Rolagem Infinita? Por Que as Silent Reading Parties e os Encontros Sem Celular Viraram o Novo Luxo Urbano"
-  },
-  {
-    "id": 316,
-    "slug": "barcos-boutique-expedicoes-rio-negro-amazonia-turismo-regenerativo",
-    "category": "Sustentabilidade",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-23T18:00:00-03:00",
-    "sources": [
-      "Associação Brasileira de Ecoturismo (ABETA)",
-      "ICMBio",
-      "Viagem e Turismo (Abril)",
-      "Condé Nast Traveler"
-    ],
-    "title": "Navegar Sem Pressa: Como os Barcos Boutique e a Energia Solar Redefinem o Ecoturismo de Luxo no Rio Negro"
-  },
-  {
-    "id": 319,
-    "slug": "credito-privado-data-centers-infraestrutura-digital-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Global com Impacto Nacional (50/50)",
-    "publishedAt": "2026-10-24T08:00:00-03:00",
-    "sources": [
-      "Financial Times",
-      "Bloomberg News",
-      "S&P Global Market Intelligence",
-      "CFA Institute"
-    ],
-    "title": "A Virada do Crédito Privado: Como Fundos Globais Financiam a Corrida de Data Centers no Brasil"
-  },
-  {
-    "id": 322,
-    "slug": "combustivel-sustentavel-aviacao-saf-etanol-probioqav-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-24T14:00:00-03:00",
-    "sources": [
-      "Governo Federal do Brasil",
-      "Agência Nacional do Petróleo (ANP)",
-      "Agência Nacional de Aviação Civil (ANAC)",
-      "Organização da Aviação Civil Internacional (OACI/ICAO)"
-    ],
-    "title": "Do Campo para as Nuvens: Como o SAF de Etanol e o ProBioQAV Lideram a Aviação Verde",
-    "consolidatedInto": "saf-combustivel-sustentavel-aviacao-brasil"
-  },
-  {
     "id": 325,
     "slug": "micro-aposentadorias-pausas-sabaticas-geracao-z-millennials-carreira",
-    "category": "Comportamento",
+    "category": "Carreira & Negócios",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-10-24T18:00:00-03:00",
     "sources": [
@@ -1489,7 +127,7 @@
   {
     "id": 328,
     "slug": "agentes-de-codigo-engenharia-software-ia-startups",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Global com Impacto Nacional (50/50)",
     "publishedAt": "2026-10-25T08:00:00-03:00",
     "sources": [
@@ -1501,65 +139,9 @@
     "title": "A Virada do Desenvolvedor de IA: Como Agentes de Código Criam Unicórnios com Menos de 10 Pessoas"
   },
   {
-    "id": 331,
-    "slug": "terapia-de-luz-vermelha-fotobiomodulacao-longevidade-mitocondrias",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-25T14:00:00-03:00",
-    "sources": [
-      "Journal of Photochemistry and Photobiology",
-      "National Institutes of Health (NIH / PubMed)",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "Harvard Health Publishing"
-    ],
-    "title": "Muito Além da Estética: Por Que a Terapia de Luz Vermelha Virou o Novo Pilar de Longevidade Celular"
-  },
-  {
-    "id": 334,
-    "slug": "itcmd-progressivo-reforma-tributaria-holding-familiar-planejamento-sucessorio",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-25T18:00:00-03:00",
-    "sources": [
-      "Constituição Federal do Brasil (Reforma Tributária)",
-      "Colégio Notarial do Brasil (CNB)",
-      "Valor Econômico / Valor Investe",
-      "InfoMoney"
-    ],
-    "title": "ITCMD a 8% e Herança Mais Cara: O Guia Definitivo de Planejamento Sucessório com Holdings Familiares"
-  },
-  {
-    "id": 337,
-    "slug": "retinaldeido-retinal-retinol-skincare-antienvelhecimento-colageno",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-26T08:00:00-03:00",
-    "sources": [
-      "Journal of Cosmetic Dermatology",
-      "British Journal of Dermatology",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "Vogue Brasil Beleza"
-    ],
-    "title": "11 Vezes Mais Rápido que o Retinol: Por Que o Retinaldeído Virou a Escolha de Ouro dos Dermatologistas"
-  },
-  {
-    "id": 340,
-    "slug": "enoturismo-regenerativo-vinhos-mantiqueira-dupla-poda-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-26T14:00:00-03:00",
-    "sources": [
-      "EPAMIG",
-      "Embrapa Uva e Vinho",
-      "Decanter World Wine Awards",
-      "Viagem e Turismo (Abril)"
-    ],
-    "title": "A Colheita de Inverno: Como os Vinhos da Mantiqueira e a Dupla Poda Redefinem o Enoturismo no Brasil"
-  },
-  {
     "id": 343,
     "slug": "pix-automatico-banco-central-assinaturas-recorrencia-empresas",
-    "category": "Mercado & Negócios",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Nacional & Global (50/50)",
     "publishedAt": "2026-10-26T18:00:00-03:00",
     "sources": [
@@ -1571,66 +153,9 @@
     "title": "O Fim do Boleto e do Cartão Recorrente? Como o Pix Automático Redefine o Mercado de Assinaturas"
   },
   {
-    "id": 346,
-    "slug": "guardian-design-seguranca-urbana-moda-funcional",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-27T08:15:00-03:00",
-    "sources": [
-      "WGSN Consumer Trends",
-      "Fast Company Design",
-      "FashionUnited Global",
-      "Associação Brasileira do Vestuário (Abravest)"
-    ],
-    "title": "Menos Medo, Mais Estilo: A Ascensão do Guardian Design na Moda Urbana"
-  },
-  {
-    "id": 349,
-    "slug": "marco-legal-hidrogenio-verde-pecem-rehidro-investimentos",
-    "category": "Sustentabilidade",
-    "focus": "Nacional com impacto global (50/50)",
-    "publishedAt": "2026-10-27T14:00:00-03:00",
-    "sources": [
-      "Governo Federal do Brasil",
-      "Agência Nacional do Petróleo (ANP)",
-      "Complexo Industrial e Portuário do Pecém (CIPP)",
-      "Portal da Indústria / CNI"
-    ],
-    "title": "R$ 18,3 Bilhões e Rehidro: Como o Hidrogênio Verde Transforma o Brasil"
-  },
-  {
-    "id": 352,
-    "slug": "slow-dating-fadiga-aplicativos-jantares-offline-brasil",
-    "category": "Comportamento",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-27T18:00:00-03:00",
-    "sources": [
-      "Timeleft Global",
-      "WGSN Consumer Lifestyle & Culture",
-      "Fast Company",
-      "Conselho Federal de Psicologia (CFP)"
-    ],
-    "title": "O Fim dos Apps de Paquera? A Virada do Slow Dating e dos Jantares Offline"
-  },
-  {
-    "id": 355,
-    "slug": "terapia-celular-car-t-nacional-butantan-sus-cancer",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional com impacto global (50/50)",
-    "publishedAt": "2026-10-28T09:30:00-03:00",
-    "sources": [
-      "Instituto Butantan",
-      "Centro de Terapia Celular (CTC-USP)",
-      "Hemocentro de Ribeirão Preto",
-      "Anvisa",
-      "Ministério da Saúde"
-    ],
-    "title": "Do Milhão ao SUS: A Revolução da Terapia Celular CAR-T no Butantan"
-  },
-  {
     "id": 358,
     "slug": "busca-por-prompt-ia-futuro-do-ecommerce-consumo",
-    "category": "Tendências",
+    "category": "IA na Prática",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-10-28T14:00:00-03:00",
     "sources": [
@@ -1642,155 +167,9 @@
     "title": "O Fim da Palavra-Chave? Como a Busca por Prompt Transforma as Compras"
   },
   {
-    "id": 361,
-    "slug": "run-clubs-corrida-de-rua-socializacao-juventude-brasil",
-    "category": "Comportamento",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-28T18:00:00-03:00",
-    "sources": [
-      "WGSN Consumer Lifestyle",
-      "Forbes Brasil",
-      "Strava Metro & Year in Sport",
-      "Consumidor Moderno",
-      "Meio & Mensagem"
-    ],
-    "title": "O Fim da Balada? A Explosão dos Run Clubs como o Novo Centro Social"
-  },
-  {
-    "id": 364,
-    "slug": "dry-tripping-turismo-sem-alcool-hotelaria-bem-estar-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-28T19:00:00-03:00",
-    "sources": [
-      "Condé Nast Traveler",
-      "WGSN Travel & Hospitality",
-      "Melhores Destinos",
-      "ABIH (Associação Brasileira da Indústria de Hotéis)",
-      "CNN Brasil Lifestyle"
-    ],
-    "title": "O Fim das Férias com Ressaca? A Ascensão do 'Dry Tripping' no Brasil"
-  },
-  {
-    "id": 367,
-    "slug": "data-centers-ia-energia-limpa-brasil-topo-global",
-    "category": "Inovação & IA",
-    "focus": "Nacional com impacto global (50/50)",
-    "publishedAt": "2026-10-29T08:30:00-03:00",
-    "sources": [
-      "Ministério de Minas e Energia (MME)",
-      "Empresa de Pesquisa Energética (EPE)",
-      "International Energy Agency (IEA)",
-      "ABRADETI (Associação Brasileira de Data Centers)",
-      "BloombergNEF"
-    ],
-    "title": "A Meca dos Data Centers de IA: Como a Energia Limpa Colocou o Brasil no Topo Global",
-    "consolidatedInto": "data-centers-verdes-clusters-ia-energia-limpa-brasil"
-  },
-  {
-    "id": 370,
-    "slug": "alem-da-selic-ouro-dolar-blindagem-patrimonio-investimentos",
-    "category": "Finanças Pessoais",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-29T14:00:00-03:00",
-    "sources": [
-      "World Gold Council (WGC)",
-      "Banco Central do Brasil (BCB)",
-      "ANBIMA",
-      "Comissão de Valores Mobiliários (CVM)",
-      "Bloomberg Markets"
-    ],
-    "title": "Além da Selic: Por Que o Rali do Ouro e do Dólar Redefine a Blindagem de Patrimônio"
-  },
-  {
-    "id": 373,
-    "slug": "fim-do-crescimento-a-qualquer-custo-ma-lucro-startups-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-29T18:00:00-03:00",
-    "sources": [
-      "PwC Brasil",
-      "KPMG Brasil",
-      "Brazil Journal",
-      "Conselho Administrativo de Defesa Econômica (CADE)",
-      "B3 (Brasil, Bolsa, Balcão)"
-    ],
-    "title": "O Fim do Crescimento a Qualquer Custo: A Nova Era de M&A e Lucro Real no Brasil"
-  },
-  {
-    "id": 376,
-    "slug": "polinucleotideos-bioremodelacao-celular-estetica-sem-volume",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-30T08:30:00-03:00",
-    "sources": [
-      "Journal of Cosmetic Dermatology",
-      "British Association of Dermatologists (BAD)",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "IMCAS World Congress Paris"
-    ],
-    "title": "O Fim do Rosto Inflado? Como os Polinucleotídeos Redefinem a Estética Celular Sem Volume"
-  },
-  {
-    "id": 379,
-    "slug": "biometano-agroenergia-transicao-energetica-combustivel-futuro-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional com impacto global (50/50)",
-    "publishedAt": "2026-10-30T14:00:00-03:00",
-    "sources": [
-      "Associação Brasileira do Biogás (ABiogás)",
-      "Agência Nacional do Petróleo (ANP)",
-      "Empresa de Pesquisa Energética (EPE)",
-      "Ministério de Minas e Energia (MME)"
-    ],
-    "title": "Do Resíduo ao Megawatt: Como o Biometano Transforma o Agro no Novo Gigante da Energia Limpa no Brasil"
-  },
-  {
-    "id": 382,
-    "slug": "senoliticos-fisetina-celulas-senescentes-inflammaging-longevidade",
-    "category": "Saúde & Bem-estar",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-30T18:00:00-03:00",
-    "sources": [
-      "Mayo Clinic",
-      "Nature Aging",
-      "Scripps Research Institute",
-      "Sociedade Brasileira de Geriatria e Gerontologia (SBGG)"
-    ],
-    "title": "O Fim das Células Zumbis: Como os Senolíticos e a Fisetina Redefinem a Limpeza Celular e a Longevidade"
-  },
-  {
-    "id": 385,
-    "slug": "turismo-regenerativo-fazendas-cafe-mantiqueira-hotelaria-imersao",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-10-31T10:30:00-03:00",
-    "sources": [
-      "Specialty Coffee Association (SCA)",
-      "Associação Roteiros de Charme",
-      "Embrapa Café",
-      "Viagem e Turismo (Abril)"
-    ],
-    "title": "Do Café Commodity ao Turismo Regenerativo: Como as Fazendas da Mantiqueira Redefinem a Hotelaria no Brasil"
-  },
-  {
-    "id": 388,
-    "slug": "arquitetura-sensorial-conforto-acustico-casas-silenciosas-tendencia",
-    "category": "Tendências",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-10-31T14:00:00-03:00",
-    "sources": [
-      "WGSN Interiors & Lifestyle",
-      "Architectural Digest",
-      "Academia Brasileira de Neuroarquitetura (NeuroAU)",
-      "ProAcústica"
-    ],
-    "title": "O Fim das Casas Barulhentas? Como a Arquitetura Sensorial e a Acústica Viraram o Novo Luxo"
-  },
-  {
     "id": 391,
     "slug": "recommerce-garimpo-vintage-moda-circular-consumo-jovem-brasil",
-    "category": "Comportamento",
+    "category": "Vida Conectada",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-10-31T18:00:00-03:00",
     "sources": [
@@ -1804,7 +183,7 @@
   {
     "id": 394,
     "slug": "agentes-de-voz-ia-tempo-real-atendimento-fim-das-uras-brasil",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-01T09:30:00-03:00",
     "sources": [
@@ -1817,116 +196,9 @@
     "title": "O Fim do Digite 1 para Atendimento? Como os Agentes de Voz em Tempo Real Enterram as URAs no Brasil"
   },
   {
-    "id": 397,
-    "slug": "tesouro-renda-mais-educa-mais-aposentadoria-planejamento-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-01T14:00:00-03:00",
-    "sources": [
-      "Tesouro Nacional (Ministério da Fazenda)",
-      "B3 (Brasil, Bolsa, Balcão)",
-      "ANBIMA",
-      "InfoMoney & Valor Investe",
-      "Instituto Brasileiro de Geografia e Estatística (IBGE)"
-    ],
-    "title": "O Fim das Taxas Abusivas de Previdência? Como o Tesouro RendA+ e Educa+ Viraram a Espinha Dorsal da Aposentadoria no Brasil"
-  },
-  {
-    "id": 400,
-    "slug": "venture-debt-startups-credito-estruturado-nao-dilutivo-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-01T18:00:00-03:00",
-    "sources": [
-      "PitchBook Data",
-      "ANBIMA",
-      "Brazil Journal & Startups.com.br",
-      "B3 (Brasil, Bolsa, Balcão)",
-      "Harvard Business Review"
-    ],
-    "title": "O Fim da Diluição Precoce? Como o Venture Debt Virou a Alternativa Predileta das Startups no Brasil",
-    "consolidatedInto": "venture-debt-credito-privado-startups-brasil"
-  },
-  {
-    "id": 403,
-    "slug": "jambu-cacay-biotecnologia-dermocosmeticos-biodiversidade-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-02T09:30:00-03:00",
-    "sources": [
-      "Instituto de Química da Unicamp",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "Journal of Cosmetic Dermatology",
-      "Vogue Brasil Beleza",
-      "Revista Brasileira de Farmacognosia"
-    ],
-    "title": "O 'Botox e Retinol da Amazônia'? Como o Jambu e o Cacay Lideram a Biotecnologia de Alta Performance no Brasil"
-  },
-  {
-    "id": 406,
-    "slug": "litio-verde-vale-jequitinhonha-baterias-veiculos-eletricos-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-02T14:00:00-03:00",
-    "sources": [
-      "Agência Internacional de Energia (IEA)",
-      "Ministério de Minas e Energia (MME)",
-      "Exame ESG & Negócios",
-      "BloombergNEF",
-      "Agência Nacional de Mineração (ANM)"
-    ],
-    "title": "Do Jequitinhonha aos Carros Elétricos: Como o 'Lítio Verde' do Brasil Conquista a Corrida Global de Baterias"
-  },
-  {
-    "id": 409,
-    "slug": "farmacogenomica-testes-geneticos-antidepressivos-saude-mental-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-02T18:00:00-03:00",
-    "sources": [
-      "Associação Brasileira de Psiquiatria (ABP)",
-      "Sociedade Brasileira de Genética Médica e Genômica (SBGM)",
-      "The Lancet Psychiatry",
-      "Clinical Pharmacogenetics Implementation Consortium (CPIC)",
-      "Fleury Medicina e Saúde"
-    ],
-    "title": "O Fim da Tentativa e Erro? Como a Farmacogenômica Redefine o Tratamento da Depressão no Brasil"
-  },
-  {
-    "id": 412,
-    "slug": "sleep-tourism-turismo-do-sono-hotelaria-bem-estar-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-03T09:30:00-03:00",
-    "sources": [
-      "Global Wellness Institute (GWI)",
-      "Associação Brasileira do Sono (ABS)",
-      "Sleep Foundation",
-      "Condé Nast Traveler",
-      "ISMA-BR"
-    ],
-    "title": "O Fim das Férias Exaustivas? Como o 'Sleep Tourism' e a Hotelaria do Sono Viraram o Novo Mercado de Luxo no Brasil"
-  },
-  {
-    "id": 415,
-    "slug": "third-places-oficinas-manuais-atelies-socializacao-urbana-brasil",
-    "category": "Tendências",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-03T14:00:00-03:00",
-    "sources": [
-      "Consumidor Moderno",
-      "WGSN Brasil",
-      "Associação Brasileira de Empresas de Design (ABEDESIGN)",
-      "Casa Vogue Brasil",
-      "Estadão Cultura & Comportamento"
-    ],
-    "title": "O Fim da Mesa de Bar? Como as Oficinas Manuais e os 'Third Places' Criativos Viraram o Novo Ponto de Encontro Urbano no Brasil",
-    "consolidatedInto": "terceiros-lugares-third-places-cafes-oficinas-convivio-brasil"
-  },
-  {
     "id": 418,
     "slug": "loud-budgeting-transparencia-financeira-consumo-jovem-brasil",
-    "category": "Comportamento",
+    "category": "Vida Conectada",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -1939,115 +211,9 @@
     "title": "O Fim do 'Fingir que Dá Conta'? Como o 'Loud Budgeting' e a Transparência Financeira Redefinem o Consumo Jovem no Brasil"
   },
   {
-    "id": 421,
-    "slug": "supercomputador-santos-dumont-plano-brasileiro-ia-soberana",
-    "category": "Inovação & IA",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-04T09:30:00-03:00",
-    "sources": [
-      "Ministério da Ciência, Tecnologia e Inovação (MCTI)",
-      "Laboratório Nacional de Computação Científica (LNCC)",
-      "Finep",
-      "Sociedade Brasileira de Computação (SBC)",
-      "MIT Technology Review Brasil"
-    ],
-    "title": "O Fim da Dependência Estrangeira? Como o Supercomputador Santos Dumont e o Plano Brasileiro de IA Impulsionam Modelos Soberanos",
-    "consolidatedInto": "soberania-ia-chips-brasil-supercomputadores"
-  },
-  {
-    "id": 424,
-    "slug": "contas-globais-dolarizacao-digital-reserva-valor-investimentos-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-04T14:00:00-03:00",
-    "sources": [
-      "Banco Central do Brasil (Bacen)",
-      "ANBIMA",
-      "Receita Federal do Brasil",
-      "Bloomberg Línea Brasil",
-      "U.S. Securities and Exchange Commission (SEC)"
-    ],
-    "title": "O Fim do Spread Abusivo? Como as Contas Globais e a Dolarização Digital Viraram a Nova Reserva de Valor da Classe Média no Brasil"
-  },
-  {
-    "id": 427,
-    "slug": "fi-infra-fundos-infraestrutura-isentos-debentures-incentivadas-b3-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "B3 (Brasil, Bolsa, Balcão)",
-      "ANBIMA",
-      "Ministério dos Transportes",
-      "Agência Nacional de Águas e Saneamento Básico (ANA)",
-      "Valor Econômico / Exame Negócios"
-    ],
-    "title": "A Era de Ouro do FI-Infra: Como os Fundos de Infraestrutura Isentos Viraram o Maior Canal de Financiamento Privado na B3"
-  },
-  {
-    "id": 430,
-    "slug": "exossomos-biotecnologicos-regeneracao-celular-pele-cabelo-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "American Academy of Dermatology (AAD)",
-      "Journal of Cosmetic Dermatology",
-      "Anvisa",
-      "Vogue Brasil Beleza"
-    ],
-    "title": "O Fim dos Procedimentos Invasivos? Como os Exossomos Biotecnológicos Redefinem a Regeneração da Pele e dos Cabelos no Brasil"
-  },
-  {
-    "id": 433,
-    "slug": "aco-verde-descarbonizacao-siderurgia-biomassa-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-05T14:00:00-03:00",
-    "sources": [
-      "Instituto Aço Brasil",
-      "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)",
-      "Agência Internacional de Energia (IEA)",
-      "BloombergNEF",
-      "Exame ESG"
-    ],
-    "title": "Do Eucalipto Plantado à Indústria Global: Como o 'Aço Verde' do Brasil Lidera a Corrida da Descarbonização Pesada"
-  },
-  {
-    "id": 436,
-    "slug": "coolcationing-turismo-clima-ameno-fuga-calor-viagens-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-05T18:00:00-03:00",
-    "sources": [
-      "Condé Nast Traveler",
-      "Virtuoso Luxury Travel Network",
-      "Booking.com Travel Predictions",
-      "Melhores Destinos",
-      "Folha de S.Paulo Turismo"
-    ],
-    "title": "O Fim das Férias no Calor Escaldante? Como o 'Coolcationing' e o Turismo de Clima Ameno Redefinem as Viagens no Brasil"
-  },
-  {
-    "id": 439,
-    "slug": "microbioma-brasileiro-nutricao-precisao-saude-metabolica",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Hospital Israelita Albert Einstein",
-      "Faculdade de Medicina da USP (FMUSP)",
-      "Sociedade Brasileira de Gastroenterologia (SBG)",
-      "The Lancet Gastroenterology & Hepatology",
-      "Fiocruz"
-    ],
-    "title": "O Fim da Dieta Genérica? Como o Mapeamento do Microbioma Brasileiro Redefine a Nutrição e a Saúde Metabólica"
-  },
-  {
     "id": 442,
     "slug": "smart-rings-tecnologia-screen-free-biometria-bem-estar-brasil",
-    "category": "Tendências",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2062,7 +228,7 @@
   {
     "id": 445,
     "slug": "semana-de-4-dias-trabalho-produtividade-burnout-empresas-brasil",
-    "category": "Comportamento",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-06T18:00:00-03:00",
     "sources": [
@@ -2077,7 +243,7 @@
   {
     "id": 448,
     "slug": "agentic-commerce-agentes-ia-compras-autonomas-ecommerce-brasil",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-07T09:30:00-03:00",
     "sources": [
@@ -2091,112 +257,9 @@
     "title": "A Era do 'Agentic Commerce': Quando Agentes de IA Compram e Negociam Diretamente com Marcas no Brasil"
   },
   {
-    "id": 451,
-    "slug": "open-finance-investimentos-inteligencia-artificial-rebalanceamento-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-07T14:00:00-03:00",
-    "sources": [
-      "Banco Central do Brasil (Bacen)",
-      "Open Finance Brasil",
-      "Anbima",
-      "B3",
-      "InfoMoney",
-      "Valor Investe"
-    ],
-    "title": "O Fim das Carteiras Espalhadas? Como o Open Finance e a IA Autônoma Redefinem a Gestão de Investimentos no Brasil"
-  },
-  {
-    "id": 454,
-    "slug": "friendshoring-verde-cadeias-globais-suprimentos-investimento-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-07T18:00:00-03:00",
-    "sources": [
-      "Banco Interamericano de Desenvolvimento (BID)",
-      "Financial Times",
-      "Bloomberg",
-      "Confederação Nacional da Indústria (CNI)",
-      "MDIC",
-      "Pipeline Valor"
-    ],
-    "title": "A Rota do 'Friendshoring' Verde: Como a Reconfiguração das Cadeias Globais de Suprimentos Destrava Bilhões para o Brasil"
-  },
-  {
-    "id": 457,
-    "slug": "skinimalism-clinico-rotina-antissinais-ativos-multifuncionais-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-08T12:30:00-03:00",
-    "sources": [
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "American Academy of Dermatology (AAD)",
-      "Journal of Investigative Dermatology",
-      "British Association of Dermatologists (BAD)"
-    ],
-    "title": "Skinimalism Clínico: Como Construir uma Rotina Antissinais Potente com Apenas 3 Ativos Multifuncionais"
-  },
-  {
-    "id": 460,
-    "slug": "arquitetura-biofilica-madeira-engenheirada-clt-construcao-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-08T14:00:00-03:00",
-    "sources": [
-      "Forest Stewardship Council (FSC)",
-      "Harvard T.H. Chan School of Public Health",
-      "World Green Building Council (WorldGBC)",
-      "Associação Brasileira da Construção Industrializada em Madeira (ABCIM)"
-    ],
-    "title": "O Fim do Concreto Puro? Como a Madeira Engenheirada e a Arquitetura Biofílica Redefinem os Edifícios no Brasil"
-  },
-  {
-    "id": 463,
-    "slug": "lodges-altitude-vinicolas-mantiqueira-serra-catarinense-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-08T18:00:00-03:00",
-    "sources": [
-      "Empresa de Pesquisa Agropecuária de Minas Gerais (EPAMIG)",
-      "Decanter Magazine",
-      "Skift Hospitality Insights",
-      "Associação Brasileira de Ecoturismo e Turismo de Aventura (ABETA)"
-    ],
-    "title": "A Rota dos Lodges de Altitude: Como as Vinícolas Boutique e o Turismo de Silêncio Redefinem o Luxo no Brasil"
-  },
-  {
-    "id": 466,
-    "slug": "glp-1-oral-semaglutida-pilula-prevencao-sarcopenia-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-09T09:30:00-03:00",
-    "sources": [
-      "New England Journal of Medicine (NEJM)",
-      "Sociedade Brasileira de Endocrinologia e Metabologia (SBEM)",
-      "Food and Drug Administration (FDA)",
-      "American Diabetes Association (ADA)"
-    ],
-    "title": "Além do Ozempic Injetável: A Chegada dos GLP-1 Orais e a Batalha Médica Contra a Sarcopenia no Brasil"
-  },
-  {
-    "id": 469,
-    "slug": "micro-aposentadorias-pausas-sabaticas-planejamento-carreira-brasil",
-    "category": "Tendências",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-09T14:00:00-03:00",
-    "sources": [
-      "Fast Company Brasil",
-      "Gallup Workplace",
-      "Harvard Business Review",
-      "Consumidor Moderno"
-    ],
-    "title": "O Fim da Espera dos 65 Anos: Como as Micro-Aposentadorias e Sabáticos Recorrentes Transformam Carreiras no Brasil",
-    "consolidatedInto": "micro-aposentadorias-pausas-sabaticas-geracao-z-millennials-carreira"
-  },
-  {
     "id": 472,
     "slug": "desintoxicacao-dopaminergica-dumbphone-finais-de-semana-brasil",
-    "category": "Comportamento",
+    "category": "Vida Conectada",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2210,7 +273,7 @@
   {
     "id": 475,
     "slug": "small-language-models-slm-npu-ia-offline-empresas-brasil",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2222,23 +285,9 @@
     "title": "A Corrida dos 'Small Language Models' (SLMs) e Chips NPU: Por Que a IA On-Device e Offline Virou a Prioridade Corporativa no Brasil"
   },
   {
-    "id": 478,
-    "slug": "cartoes-ultra-premium-isencao-anuidade-salas-vip-milhas-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Banco Central do Brasil (BCB)",
-      "Associação Brasileira das Empresas de Cartões de Crédito e Serviços (ABECS)",
-      "Fintech Nexus Insights",
-      "Bloomberg Línea Brasil"
-    ],
-    "title": "A Revolução dos Cartões Ultra Premium: Estratégias Reais para Isentar Anuidade Black e Acessar Salas VIP Ilimitadas"
-  },
-  {
     "id": 481,
     "slug": "bootstrapping-startups-rentabilidade-sem-venture-capital-brasil",
-    "category": "Mercado & Negócios",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2250,36 +299,9 @@
     "title": "A Onda do 'Bootstrapping Turbinado': Como Startups Brasileiras Faturam Milhões com Lucratividade Real Sem Diluição de Venture Capital"
   },
   {
-    "id": 484,
-    "slug": "pdrn-dna-salmao-biorregeneracao-celular-estetica-pele-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-12-03T09:30:00-03:00",
-    "sources": [
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "BeautyMatter",
-      "Agência Nacional de Vigilância Sanitária (Anvisa)"
-    ],
-    "title": "O Fenômeno do PDRN: Por Que o DNA de Salmão Substitui Preenchimentos Artificiais"
-  },
-  {
-    "id": 487,
-    "slug": "litio-verde-hidrogenio-renovavel-insumos-criticos-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Exame ESG",
-      "Bloomberg Green",
-      "Agência Nacional de Mineração (ANM)",
-      "BNDES"
-    ],
-    "title": "O Vale do Lítio Verde e o Hidrogênio: Como o Brasil Lidera a Nova Economia Limpa"
-  },
-  {
     "id": 490,
     "slug": "guia-stopover-inteligente-duas-cidades-uma-passagem-aerea",
-    "category": "Estilo de Vida & Viagens",
+    "category": "Vida Conectada",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2290,38 +312,9 @@
     "title": "O Guia do Stopover Inteligente: Como Conhecer Dois Países com Uma Passagem"
   },
   {
-    "id": 493,
-    "slug": "engenharia-sono-profundo-protocolo-circadiano-suplementacao-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-12T09:30:00-03:00",
-    "sources": [
-      "Associação Brasileira do Sono (ABS)",
-      "FoundMyFitness (Dra. Rhonda Patrick)",
-      "National Institutes of Health (NIH)",
-      "VivaBem UOL"
-    ],
-    "title": "O Fim da Névoa Mental: Como a Engenharia do Sono Profundo Redefine a Produtividade no Brasil"
-  },
-  {
-    "id": 496,
-    "slug": "loud-budgeting-tendencia-consumo-limites-financeiros-brasil",
-    "category": "Tendências",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-12T14:00:00-03:00",
-    "sources": [
-      "Consumidor Moderno",
-      "WGSN Insider",
-      "TrendWatching",
-      "Serasa Experian"
-    ],
-    "title": "A Ascensão do 'Loud Budgeting': Por Que Dizer Não a Gastos Virou Símbolo de Status e Maturidade",
-    "consolidatedInto": "loud-budgeting-transparencia-financeira-consumo-jovem-brasil"
-  },
-  {
     "id": 499,
     "slug": "terceiros-lugares-third-places-cafes-oficinas-convivio-brasil",
-    "category": "Comportamento",
+    "category": "Vida Conectada",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2333,74 +326,9 @@
     "title": "O Renascimento dos 'Terceiros Lugares': Por Que Cafés Analógicos e Oficinas Manuais Viraram Refúgio Contra a Solidão Digital"
   },
   {
-    "id": 502,
-    "slug": "world-models-ia-espacial-3d-simulacao-arquitetura-varejo-brasil",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "MIT Technology Review Brasil",
-      "Stratechery",
-      "The Information"
-    ],
-    "title": "World Models e IA Espacial: Como a Simulação 3D Revoluciona Empresas no Brasil"
-  },
-  {
-    "id": 505,
-    "slug": "carteira-antifragil-dividendos-fiis-fiagro-renda-passiva-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-13T14:00:00-03:00",
-    "sources": [
-      "Bora Investir (B3)",
-      "InfoMoney",
-      "Suno Notícias"
-    ],
-    "title": "A Carteira Antifrágil de Dividendos: Como Viver de Renda com FIIs e Fiagros"
-  },
-  {
-    "id": 508,
-    "slug": "data-centers-verdes-clusters-ia-energia-limpa-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Bloomberg",
-      "Financial Times",
-      "Pipeline Valor"
-    ],
-    "title": "Data Centers Verdes e IA: A Corrida Bilionária pela Energia Limpa do Brasil"
-  },
-  {
-    "id": 511,
-    "slug": "neurocosmeticos-psicodermatologia-conexao-cerebro-pele-cortisol-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-14T09:30:00-03:00",
-    "sources": [
-      "British Journal of Dermatology",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "BeautyMatter"
-    ],
-    "title": "Neurocosméticos e Psicodermatologia: Como a Conexão Cérebro-Pele Combate o Envelhecimento por Cortisol no Brasil"
-  },
-  {
-    "id": 514,
-    "slug": "lei-combustivel-futuro-saf-brasil-hub-querosene-sustentavel-aviacao",
-    "category": "Sustentabilidade",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Ministério de Minas e Energia (MME)",
-      "CleanTechnica",
-      "Bloomberg Green"
-    ],
-    "title": "A Lei do Combustível do Futuro e o SAF: Como o Brasil se Torna o Hub Global do Querosene Sustentável"
-  },
-  {
     "id": 517,
     "slug": "destination-dupes-destinos-espelho-turismo-massa-economia-viagens",
-    "category": "Estilo de Vida & Viagens",
+    "category": "Vida Conectada",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-14T18:00:00-03:00",
     "sources": [
@@ -2411,48 +339,9 @@
     "title": "Destination Dupes: Como Fugir do Turismo de Massa e Economizar até 60% em Roteiros de Charme"
   },
   {
-    "id": 520,
-    "slug": "biomarcadores-metilacao-dna-relogio-epigenetico-idade-biologica-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Nature Aging",
-      "Sociedade Brasileira de Geriatria e Gerontologia (SBGG)",
-      "Cell Metabolism"
-    ],
-    "title": "Relógios Epigenéticos e Metilação do DNA: Como a Idade Biológica Entra na Rotina Clínica no Brasil"
-  },
-  {
-    "id": 523,
-    "slug": "slow-living-urbano-economia-do-silencio-desconexao-brasil",
-    "category": "Tendências",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-15T14:00:00-03:00",
-    "sources": [
-      "WGSN Consumer Trends",
-      "The Shift (B9)",
-      "Euromonitor International"
-    ],
-    "title": "Slow Living Urbano e a Economia do Silêncio: Como Espaços sem Telas Conquistam Capitais no Brasil"
-  },
-  {
-    "id": 526,
-    "slug": "fadiga-algoritmos-curadoria-humana-newsletters-clubes-analogicos-brasil",
-    "category": "Comportamento",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "The Atlantic Culture",
-      "GWI (GlobalWebIndex)",
-      "Meio & Mensagem"
-    ],
-    "title": "A Fadiga dos Algoritmos e o Renascimento da Curadoria Humana: Por Que Valorizamos o Olhar Pessoal"
-  },
-  {
     "id": 529,
     "slug": "modelos-fundacionais-soberanos-ia-portugues-centros-pesquisa-brasil",
-    "category": "Inovação & IA",
+    "category": "IA na Prática",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2463,49 +352,9 @@
     "title": "A Batalha dos Modelos Soberanos: Como o Brasil Constrói IAs Nativas em Português"
   },
   {
-    "id": 532,
-    "slug": "arbitragem-milhas-tabelas-fixas-voos-primeira-classe-brasil",
-    "category": "Finanças Pessoais",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-16T14:00:00-03:00",
-    "sources": [
-      "The Points Guy (TPG) Analytics",
-      "Bora Investir (B3)",
-      "Upgraded Points"
-    ],
-    "title": "A Arbitragem de Milhas Internacionais: Como Viajar em Primeira Classe Pagando Menos"
-  },
-  {
-    "id": 535,
-    "slug": "fusao-aquisicao-ma-empresas-familiares-reforma-tributaria-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-16T18:00:00-03:00",
-    "sources": [
-      "Pipeline Valor",
-      "Fundação Dom Cabral (FDC)",
-      "JOTA Negócios & Tributário"
-    ],
-    "title": "A Nova Dança do M&A Silencioso: Como a Reforma Tributária Acelera Fusões no Brasil"
-  },
-  {
-    "id": 538,
-    "slug": "peptideos-cobre-ghk-cu-ectoina-barreira-cutanea-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-17T09:30:00-03:00",
-    "sources": [
-      "British Journal of Dermatology",
-      "American Academy of Dermatology (AAD)",
-      "Cosmetics & Toiletries",
-      "Marie Claire Beleza"
-    ],
-    "title": "Menos Retinol, Mais Barreira: Como os Peptídeos de Cobre e a Ectoína Redefinem o Skincare no Brasil"
-  },
-  {
     "id": 541,
     "slug": "baterias-sodio-ion-armazenamento-bess-energia-solar-brasil",
-    "category": "Sustentabilidade",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2517,37 +366,9 @@
     "title": "Adeus à Dependência do Lítio? A Chegada das Baterias de Sódio e o Boom do Armazenamento Solar no Brasil"
   },
   {
-    "id": 544,
-    "slug": "astroturismo-noctourism-parques-ceu-escuro-hotelaria-estelar-brasil",
-    "category": "Estilo de Vida & Viagens",
-    "focus": "Nacional & Global (50/50)",
-    "publishedAt": "2026-11-17T18:00:00-03:00",
-    "sources": [
-      "DarkSky International",
-      "Embratur",
-      "ABETA",
-      "National Geographic Travel"
-    ],
-    "title": "A Arte de Olhar para Cima: Por Que o Astroturismo e a Hotelaria Noturna São o Novo Luxo no Brasil"
-  },
-  {
-    "id": 547,
-    "slug": "lipoproteina-a-lpa-apob-infarto-precoce-consenso-cardiologia-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Sociedade Brasileira de Cardiologia (SBC)",
-      "G1 Saúde & Bem-Estar (Globo)",
-      "Folha de S.Paulo (Equilíbrio & Saúde)",
-      "JAMA Network Open"
-    ],
-    "title": "Além do Colesterol Tradicional: O Novo Consenso da SBC sobre Lipoproteína(a) e ApoB para Evitar Infartos Precoces"
-  },
-  {
     "id": 550,
     "slug": "evtol-carros-voadores-eve-embraer-vertiportos-anac-brasil",
-    "category": "Tendências",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2561,7 +382,7 @@
   {
     "id": 553,
     "slug": "lei-proibicao-celulares-escolas-recreio-socializacao-alunos-brasil",
-    "category": "Comportamento",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2575,7 +396,7 @@
   {
     "id": 556,
     "slug": "biometria-facial-deepfake-voz-fraude-bancos-zero-trust-brasil",
-    "category": "Inovação & IA",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2590,7 +411,7 @@
   {
     "id": 559,
     "slug": "teto-rotativo-cartao-credito-portabilidade-dividas-familias-brasil",
-    "category": "Finanças Pessoais",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2603,39 +424,9 @@
     "title": "O Fim da Bola de Neve? O Impacto do Teto de 100% no Rotativo do Cartão e a Nova Portabilidade de Dívidas no Bolso dos Brasileiros"
   },
   {
-    "id": 562,
-    "slug": "retail-media-commerce-media-varejo-publicidade-mercado-livre-brasil",
-    "category": "Mercado & Negócios",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Mercado Ads / Mercado Livre",
-      "Meio & Mensagem",
-      "Valor Econômico",
-      "Kantar Ibope Media (AdInsights)",
-      "Revista PEGN"
-    ],
-    "title": "Além do Banner Tradicional: O Boom do 'Commerce Media' e Como os Grandes Varejistas Faturam Bilhões com Publicidade"
-  },
-  {
-    "id": 565,
-    "slug": "tricologia-clinica-saude-couro-cabeludo-beleza-capilar-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-20T09:30:00-03:00",
-    "sources": [
-      "ABIHPEC",
-      "Sociedade Brasileira de Dermatologia (SBD)",
-      "Sociedade Brasileira do Cabelo (SBC)",
-      "G1 Beleza",
-      "Euromonitor International"
-    ],
-    "title": "A Era da Tricologia Clínica: Por Que o Couro Cabeludo Virou a Nova Fronteira da Beleza e da Ciência Capilar no Brasil"
-  },
-  {
     "id": 568,
     "slug": "onibus-eletricos-capitais-eletrificacao-transporte-publico-wri-brasil",
-    "category": "Sustentabilidade",
+    "category": "Tecnologia & Dia a Dia",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2650,7 +441,7 @@
   {
     "id": 571,
     "slug": "etias-ees-biometria-europa-regras-viagem-brasileiros-passaporte",
-    "category": "Estilo de Vida & Viagens",
+    "category": "Vida Conectada",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2663,23 +454,9 @@
     "title": "Adeus ao Carimbo no Passaporte: Como o EES Biométrico e a Chegada do ETIAS de 20 Euros Mudam a Viagem dos Brasileiros à Europa"
   },
   {
-    "id": 574,
-    "slug": "resistencia-antimicrobiana-superbacterias-vigilancia-fiocruz-anvisa-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-12-03T09:30:00-03:00",
-    "sources": [
-      "Ministério da Saúde (PAN-BR)",
-      "Anvisa (PNPCIRAS 2026–2030)",
-      "Fiocruz",
-      "Organização Mundial da Saúde (OMS / GLASS)"
-    ],
-    "title": "34 Mil Mortes por Ano: Como o Brasil Combate as Superbactérias"
-  },
-  {
     "id": 577,
     "slug": "busca-sem-friccao-zero-click-commerce-ia-visual-brasil",
-    "category": "Tendências",
+    "category": "IA na Prática",
     "focus": "Global com impacto no Brasil (50/50)",
     "publishedAt": "2026-11-21T14:00:00-03:00",
     "sources": [
@@ -2693,7 +470,7 @@
   {
     "id": 580,
     "slug": "carrinhos-menores-cautela-pragmatica-consumo-familias-brasil",
-    "category": "Comportamento",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2705,23 +482,9 @@
     "title": "70% dos Lares em Alerta: Como a Cautela Pragmática Redesenhou as Compras no Brasil"
   },
   {
-    "id": 583,
-    "slug": "ia-agentica-governanca-dados-seguranca-corporativa-lgpd-brasil",
-    "category": "Inovação & IA",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-22T09:30:00-03:00",
-    "sources": [
-      "ANPD",
-      "VentureBeat (AI Beat)",
-      "MIT Technology Review Brasil",
-      "Wired Magazine"
-    ],
-    "title": "Quando os Agentes Têm Acesso Total: A Nova Regra de Governança de IA e LGPD no Brasil"
-  },
-  {
     "id": 586,
     "slug": "superendividamento-golpes-digitais-direitos-consumidor-serasa-idec-brasil",
-    "category": "Finanças Pessoais",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-22T14:00:00-03:00",
     "sources": [
@@ -2733,51 +496,9 @@
     "title": "80% Endividados e R$ 10 Mil por Golpe: Como Proteger seu Bolso no Brasil"
   },
   {
-    "id": 589,
-    "slug": "reindustrializacao-nearshoring-industria-brasileira-cadeias-globais",
-    "category": "Mercado & Negócios",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "CNI",
-      "Fiesp",
-      "ABDI / Nova Indústria Brasil",
-      "Valor Econômico"
-    ],
-    "title": "R$ 755 Bilhões na Fábrica: Onde o Brasil Ganha Espaço na Reindustrialização e no Nearshoring"
-  },
-  {
-    "id": 592,
-    "slug": "beleza-biodiversidade-ativos-amazonia-industria-cosmeticos-brasil",
-    "category": "Estética & Beleza",
-    "focus": "Nacional (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "ABIHPEC",
-      "Anvisa",
-      "G1 Beleza & Universa",
-      "Euromonitor International"
-    ],
-    "title": "R$ 200 Bilhões em Bioativos: Como a Biodiversidade Brasileira Conquista a Beleza Global"
-  },
-  {
-    "id": 595,
-    "slug": "economia-circular-embalagens-logistica-reversa-industria-brasil",
-    "category": "Sustentabilidade",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "Fundação Ellen MacArthur",
-      "CicloVivo & Conexão Planeta",
-      "Folha de S.Paulo — Ambiente",
-      "ESG Today"
-    ],
-    "title": "22% de Plástico Reciclado: Como o Decreto 12.688 Muda as Embalagens no Brasil"
-  },
-  {
     "id": 598,
     "slug": "rotas-aereas-regionais-direitos-passageiro-anac-viagens-brasil",
-    "category": "Estilo de Vida & Viagens",
+    "category": "Vida Conectada",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2789,23 +510,9 @@
     "title": "99,6 Milhões de Passageiros: A Expansão das Rotas Regionais e Seus Direitos no Brasil"
   },
   {
-    "id": 601,
-    "slug": "saude-unica-one-health-clima-extremo-medicina-preventiva-brasil",
-    "category": "Saúde & Bem-estar",
-    "focus": "Global com impacto no Brasil (50/50)",
-    "publishedAt": "2026-11-30T11:15:00-03:00",
-    "sources": [
-      "The Lancet Countdown",
-      "Fundação Oswaldo Cruz (Fiocruz)",
-      "Folha de S.Paulo — Equilíbrio & Saúde",
-      "Estadão Saúde"
-    ],
-    "title": "Calor Extremo Quadruplica Riscos: Como a Saúde Única Redesenha a Prevenção no Brasil"
-  },
-  {
     "id": 604,
     "slug": "economia-prateada-consumo-60-mais-novos-mercados-brasil",
-    "category": "Tendências",
+    "category": "Carreira & Negócios",
     "focus": "Nacional (50/50)",
     "publishedAt": "2026-11-30T11:15:00-03:00",
     "sources": [
@@ -2816,5 +523,40 @@
       "Época Negócios"
     ],
     "title": "R$ 2 Trilhões em Consumo: Por Que o Público 60+ Lidera Mercados no Brasil"
+  },
+  {
+    "id": 605,
+    "slug": "como-usar-ia-gratuita-dia-a-dia-trabalho-estudos-pdf-planilhas",
+    "category": "IA na Prática",
+    "focus": "Nacional",
+    "publishedAt": "2026-12-14T19:00:00-03:00",
+    "sources": [
+      "Google NotebookLM Help",
+      "Google Gemini Privacy Hub"
+    ]
+  },
+  {
+    "id": 606,
+    "slug": "como-proteger-whatsapp-evitar-golpes-pix-guia-pratico",
+    "category": "Tecnologia & Dia a Dia",
+    "focus": "Nacional",
+    "publishedAt": "2026-12-14T19:05:00-03:00",
+    "sources": [
+      "WhatsApp FAQ",
+      "Banco Central do Brasil (MED/Pix)",
+      "Celular Seguro MJSP"
+    ]
+  },
+  {
+    "id": 607,
+    "slug": "guia-pratico-mei-organizar-caixa-emitir-nota-fiscal-cnpj",
+    "category": "Carreira & Negócios",
+    "focus": "Nacional",
+    "publishedAt": "2026-12-14T19:10:00-03:00",
+    "sources": [
+      "Portal do Empreendedor (Gov.br)",
+      "Emissor Nacional NFS-e",
+      "Sebrae"
+    ]
   }
 ]

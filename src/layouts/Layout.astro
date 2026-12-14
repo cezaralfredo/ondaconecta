@@ -7,48 +7,37 @@ import OneSignal from '@/components/astro/OneSignal.astro'
 import Header from '@/components/layout/header'
 import Footer from '@/components/layout/footer'
 import CookieConsent from '@/components/astro/CookieConsent.astro'
-import { PROJECT_CATEGORIES, getCategoryLabel } from '@/consts'
+import { PROJECT_CATEGORIES } from '@/consts'
 
 import type { NavigationSection } from '@/components/blocks/menu-navigation'
 
-const isEn = Astro.currentLocale === 'en'
-const isEs = Astro.currentLocale === 'es'
-const localeCode: 'pt' | 'en' | 'es' = isEn ? 'en' : isEs ? 'es' : 'pt'
-
-const categoryPrefix = isEn ? '/en/categories' : isEs ? '/es/categorias' : '/categorias'
-const categoryParamPrefix = isEn ? '/en/categories?category=' : isEs ? '/es/categorias?category=' : '/categorias?category='
-
 const categorySubmenu = [
   ...PROJECT_CATEGORIES.map(cat => ({
-    title: getCategoryLabel(cat, localeCode),
-    href: `${categoryParamPrefix}${encodeURIComponent(cat)}`
+    title: cat,
+    href: `/categorias?category=${encodeURIComponent(cat)}`
   })),
-  { title: isEn ? '⚡ All Categories' : isEs ? '⚡ Todas las Categorías' : '⚡ Todas as Categorias', href: categoryPrefix }
+  { title: 'Todas as Categorias', href: '/categorias' }
 ]
 
 const navigationData: NavigationSection[] = [
   {
-    title: isEn ? 'Home' : isEs ? 'Inicio' : 'Início',
-    href: isEn ? '/en' : isEs ? '/es' : '/'
+    title: 'Início',
+    href: '/'
   },
   {
-    title: isEn ? 'AI Solutions' : isEs ? 'Soluciones IA' : 'Soluções de IA',
-    href: '/servicos-ia'
-  },
-  {
-    title: isEn ? 'About Us' : isEs ? 'Quiénes Somos' : 'Quem Somos',
-    href: '/quem-somos'
-  },
-  {
-    title: isEn ? 'Categories' : isEs ? 'Categorías' : 'Categorias',
+    title: 'Categorias',
     items: categorySubmenu
   },
   {
-    title: isEn ? 'Useful Tools' : isEs ? 'Herramientas' : 'Ferramentas',
-    href: isEn ? '/en/tools' : isEs ? '/es/herramientas' : '/ferramentas'
+    title: 'Ferramentas',
+    href: '/ferramentas'
   },
   {
-    title: isEn ? 'Contact' : isEs ? 'Contacto' : 'Contato',
+    title: 'Quem Somos',
+    href: '/quem-somos'
+  },
+  {
+    title: 'Contato',
     href: '/contato'
   }
 ]
@@ -75,7 +64,7 @@ interface Props {
 }
 
 const seoProps = Astro.props as Props
-const currentLang = Astro.currentLocale === 'en' ? 'en' : Astro.currentLocale === 'es' ? 'es' : 'pt-BR'
+const currentLang = 'pt-BR'
 ---
 
 <!doctype html>
@@ -121,47 +110,18 @@ const currentLang = Astro.currentLocale === 'en' ? 'en' : Astro.currentLocale ==
 
         // Apply theme immediately on initial load
         applyTheme()
-
-        // Auto-cura pontual caso um leitor caia em /es/categorias vindo de página PT por cache 301 legado
-        try {
-          const path = window.location.pathname.replace(/\/$/, '')
-          const search = window.location.search || ''
-
-          if (path === '/es/categorias' && document.referrer) {
-            const refUrl = new URL(document.referrer)
-            const refPath = refUrl.pathname.replace(/\/$/, '')
-            const cameFromPtPage =
-              refUrl.origin === window.location.origin &&
-              !refPath.startsWith('/es') &&
-              !refPath.startsWith('/en') &&
-              refPath !== '/categorias'
-
-            if (cameFromPtPage && !sessionStorage.getItem('onda_pt_cat_recovered')) {
-              sessionStorage.setItem('onda_pt_cat_recovered', '1')
-              const targetPt = '/categorias' + search
-              fetch(targetPt, { cache: 'reload' })
-                .catch(function () {})
-                .finally(function () {
-                  window.location.replace(targetPt)
-                })
-              return
-            }
-          } else {
-            sessionStorage.removeItem('onda_pt_cat_recovered')
-          }
-        } catch (e) {}
       })()
     </script>
   </head>
   <body class='flex min-h-full w-full flex-auto flex-col'>
     <div class='flex flex-col'>
       {/* Header Section */}
-      <Header navigationData={navigationData} lang={localeCode} client:load />
+      <Header navigationData={navigationData} client:load />
 
       <main class='flex flex-col *:scroll-mt-15.5'><slot /></main>
 
       {/* Footer Section */}
-      <Footer lang={localeCode} client:load />
+      <Footer client:load />
     </div>
 
     {/* Cookie Consent Banner (LGPD / GDPR / Google Consent Mode v2) */}

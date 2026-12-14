@@ -1,96 +1,56 @@
-# Onda Conecta — Contexto Completo para Modelos de Linguagem e Sistemas de IA (llms-full.txt)
+# Onda Conecta — Índice Completo de Guias (PT-BR)
 
-> Documento oficial de referência contextual profunda do portal **Onda Conecta** (https://ondaconecta.com.br), em conformidade com o padrão aberto llmstxt.org para motores de resposta generativa (AEO/GEO), incluindo Google Gemini, ChatGPT Search / OpenAI, Perplexity, Claude / Anthropic e Microsoft Copilot.
+> Portal brasileiro focado em IA na Prática, Tecnologia & Dia a Dia, Carreira & Negócios e Vida Conectada.
 
----
+## IA na Prática
 
-## 1. Missão Editorial & Princípios E-E-A-T
-O **Onda Conecta** é um veículo jornalístico e analítico brasileiro de alta performance técnica e rigor informativo. O portal cobre as grandes transformações mundiais e nacionais em 9 verticais estratégicas, aplicando paridade de cobertura (50% acontecimentos e inovações do ecossistema brasileiro / 50% movimentos globais com análise de impacto local).
+- [Como Usar IA Gratuita no Dia a Dia para Resumir PDFs, Montar Planilhas e Estudar Melhor](https://ondaconecta.com.br/blog/como-usar-ia-gratuita-dia-a-dia-trabalho-estudos-pdf-planilhas) (14 de Dezembro de 2026): Guia prático em português para economizar horas na semana usando ferramentas gratuitas de inteligência artificial em PDFs, tabelas, e-mails e estudos sem expor dados sensíveis.
+- [O Fim da Palavra-Chave? Como a IA Visual e os Vídeos Curtos Encurtam as Compras no Brasil](https://ondaconecta.com.br/blog/busca-sem-friccao-zero-click-commerce-ia-visual-brasil) (21 de Novembro de 2026): Descubra como 82% dos brasileiros já usam IA na jornada de consumo e por que busca visual e vídeos curtos transformaram o e-commerce em compra sem atrito.
+- [A Batalha dos Modelos Soberanos: Como o Brasil Constrói IAs Nativas em Português](https://ondaconecta.com.br/blog/modelos-fundacionais-soberanos-ia-portugues-centros-pesquisa-brasil) (16 de Novembro de 2026): Diante da hegemonia anglo-saxã dos LLMs, centros de pesquisa e ecossistemas nacionais desenvolvem modelos de IA com contexto cultural e soberania de dados.
+- [A Corrida dos 'Small Language Models' (SLMs) e Chips NPU: Por Que a IA On-Device e Offline Virou a Prioridade Corporativa no Brasil](https://ondaconecta.com.br/blog/small-language-models-slm-npu-ia-offline-empresas-brasil) (10 de Novembro de 2026): Modelos compactos de alta precisão e processadores neurais locais transformam o ambiente corporativo ao eliminar custos proibitivos de nuvem e blindar dados sob a LGPD.
+- [A Era do 'Agentic Commerce': Quando Agentes de IA Compram e Negociam Diretamente com Marcas no Brasil](https://ondaconecta.com.br/blog/agentic-commerce-agentes-ia-compras-autonomas-ecommerce-brasil) (7 de Novembro de 2026): Descubra como o comércio agêntico transforma o varejo digital: assistentes de IA autônomos assumem pesquisa, negociação de frete e fechamento de compras, forçando marcas brasileiras a se adaptarem.
+- [O Fim do 'Digite 1 para Falar com Atendente'? Como os Agentes de Voz em Tempo Real Enterram as URAs no Brasil](https://ondaconecta.com.br/blog/agentes-de-voz-ia-tempo-real-atendimento-fim-das-uras-brasil) (01 de Novembro de 2026): Descubra como os agentes de voz com inteligência artificial generativa em tempo real, latência abaixo de 500ms e modulação emocional estão aposentando as velhas centrais telefônicas no Brasil.
+- [O Fim da Palavra-Chave? Como a Busca por Prompt Transforma as Compras](https://ondaconecta.com.br/blog/busca-por-prompt-ia-futuro-do-ecommerce-consumo) (28 de Outubro de 2026): Entenda como os prompts conversacionais e LLMs substituem a pesquisa por palavras soltas, redefinindo o e-commerce e as vitrines de marcas no Brasil.
+- [A Virada do Desenvolvedor de IA: Como Agentes de Código Criam Unicórnios com Menos de 10 Pessoas](https://ondaconecta.com.br/blog/agentes-de-codigo-engenharia-software-ia-startups) (25 de Outubro de 2026): A ascensão dos engenheiros de software autônomos e agentes de código permite que startups enxutas operem com escala global sem inflar times técnicos.
+- [Quando a IA Assume o Teclado: A Ascensão dos Agentes de Navegador e Telas nas Empresas](https://ondaconecta.com.br/blog/agentes-ia-computer-use-telas-navegadores-automacao-empresas) (22 de Outubro de 2026): Modelos capazes de enxergar telas, mover o cursor e navegar na web substituem o RPA rígido e destravam a automação em sistemas corporativos sem API.
+- [71% Usam, Ninguém Vê: A Ascensão da Shadow AI e dos Agentes Invisíveis nas Empresas](https://ondaconecta.com.br/blog/shadow-ai-agentes-autonomos-empresas-seguranca) (26 de Setembro de 2026): A explosão de agentes autônomos informais coloca a segurança corporativa em alerta no Brasil. Entenda os riscos e as novas estratégias de governança.
 
-- **Experiência e Especialidade:** Cada matéria é redigida por editores especializados com ênfase em dados concretos, fontes oficiais (Banco Central do Brasil, CVM, Anvisa, IBGE, NIST, SEC, ISSB) e publicações de referência.
-- **Autoridade e Confiabilidade:** Citação nominal e hiperlink transparente para veículos e pesquisas primárias (Nature, MIT Tech Review, TechCrunch, Bloomberg, Brazil Journal, InfoMoney, Valor Econômico).
-- **Trilíngue Nativo:** Todos os conteúdos são disponibilizados em Português do Brasil (PT-BR), Inglês (EN-US) e Espanhol (ES-ES) com localização cultural, e não mera tradução mecânica.
+## Tecnologia & Dia a Dia
 
----
+- [Como Proteger o WhatsApp Contra Clonagem e Agir Rápido em Caso de Golpe no Pix](https://ondaconecta.com.br/blog/como-proteger-whatsapp-evitar-golpes-pix-guia-pratico) (14 de Dezembro de 2026): Passo a passo prático para blindar sua conta do WhatsApp, ativar proteções no celular e acionar o MED do Banco Central se cair em um golpe do Pix.
+- [Além da Fumaça do Diesel: Como São Paulo Ultrapassa 1.700 Ônibus Elétricos e Lidera a Eletrificação do Transporte no Brasil](https://ondaconecta.com.br/blog/onibus-eletricos-capitais-eletrificacao-transporte-publico-wri-brasil) (20 de Novembro de 2026): Descubra como o avanço da indústria nacional de chassis elétricos, financiamentos do BNDES e o suporte do WRI Brasil aceleram os ônibus limpos nas capitais.
+- [A Queda da Biometria Facial: Como Bancos e o Banco Central Enfrentam a Epidemia de Deepfakes de Voz e Vídeo no Brasil](https://ondaconecta.com.br/blog/biometria-facial-deepfake-voz-fraude-bancos-zero-trust-brasil) (19 de Novembro de 2026): Descubra como o avanço de fraudes com IA generativa derrubou a confiança na biometria facial clássica e forçou bancos a adotarem autenticação Zero Trust.
+- [O Recreio Sem Telas: Como a Lei Federal nº 15.100 Redesenha a Socialização, o Foco e a Convivência nas Escolas Brasileiras](https://ondaconecta.com.br/blog/lei-proibicao-celulares-escolas-recreio-socializacao-alunos-brasil) (18 de Novembro de 2026): Descubra como o banimento nacional de celulares nos recreios e salas de aula transforma a convivência, reduz o cyberbullying e recupera a atenção dos estudantes.
+- [A Revolução Silenciosa dos eVTOLs: Como a Fábrica da Eve e os Vertiportos de São Paulo Criam a Nova Malha de Trânsito Aéreo](https://ondaconecta.com.br/blog/evtol-carros-voadores-eve-embraer-vertiportos-anac-brasil) (18 de Novembro de 2026): Veja como a fábrica da Eve (Embraer) em Taubaté, as regras da ANAC e a malha de vertiportos em São Paulo colocam o Brasil na liderança global dos carros voadores.
+- [Adeus à Dependência do Lítio? A Chegada das Baterias de Sódio e o Boom do Armazenamento Solar no Brasil](https://ondaconecta.com.br/blog/baterias-sodio-ion-armazenamento-bess-energia-solar-brasil) (17 de Novembro de 2026): Entenda como as baterias de sódio-íon e os sistemas de armazenamento BESS transformam a intermitência solar em energia firme, barateando a transição verde sem minérios raros.
+- [O Fim das Telas no Pulso? Como os 'Smart Rings' e a Tecnologia Screen-Free Viraram a Nova Fronteira do Bem-Estar no Brasil](https://ondaconecta.com.br/blog/smart-rings-tecnologia-screen-free-biometria-bem-estar-brasil) (6 de Novembro de 2026): Cansados da fadiga digital e da sobrecarga de notificações, brasileiros adotam os smart rings: dispositivos compactos que trocam telas por biometria invisível de alta precisão.
+- [O Fim do Boleto e do Cartão Recorrente? Como o Pix Automático Redefine o Mercado de Assinaturas](https://ondaconecta.com.br/blog/pix-automatico-banco-central-assinaturas-recorrencia-empresas) (26 de Outubro de 2026): O lançamento do Pix Automático pelo Banco Central revoluciona pagamentos recorrentes, derrubando custos de intermediação e inadimplência para empresas.
+- [A Virada da 'Calm Tech': Por Que Telas E-Ink e Dispositivos Monotarefa Viraram Febre](https://ondaconecta.com.br/blog/calm-tech-dispositivos-monotarefa-telas-e-ink-consumo) (11 de Outubro de 2026): Cansados do excesso de estímulos, consumidores impulsionam o mercado de tecnologia calma com tablets de papel digital e foco absoluto.
+- [Pix por Aproximação: A Nova Fronteira Digital que Muda Seu Bolso](https://ondaconecta.com.br/blog/pix-por-aproximacao-superapps-financas-pessoais) (3 de Outubro de 2026): Veja como a integração do Pix às carteiras digitais, superapps e inteligência preditiva de crédito revoluciona os pagamentos e o orçamento pessoal no Brasil.
 
-## 2. Estrutura Canônica de Verticais e Categorias Oficiais
+## Carreira & Negócios
 
-### 1. Inovação & IA (Innovation & AI / Innovación e IA)
-- **Escopo:** Agentes de IA autônomos, modelos de raciocínio (Test-Time Compute), Small Language Models (SLMs), computação quântica, robótica bimanual (modelos VLA), semicondutores e governança de IA empresarial (Shadow AI, Protocolos A2A).
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
-  - EN: https://ondaconecta.com.br/en?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
-  - ES: https://ondaconecta.com.br/es?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
+- [Guia Prático do MEI: Como Organizar o Caixa, Emitir Nota Fiscal e Evitar Problemas com o CNPJ](https://ondaconecta.com.br/blog/guia-pratico-mei-organizar-caixa-emitir-nota-fiscal-cnpj) (14 de Dezembro de 2026): Tudo o que o microempreendedor individual precisa acompanhar todo mês para manter o MEI regular: conta separada, pagamento do DAS, emissão de NFS-e, DASN-SIMEI e alertas contra boletos falsos.
+- [R$ 2 Trilhões em Consumo: Por Que o Público 60+ Lidera Mercados no Brasil](https://ondaconecta.com.br/blog/economia-prateada-consumo-60-mais-novos-mercados-brasil) (25 de Novembro de 2026): Dados do IBGE e da data8 revelam como a economia prateada movimenta até R$ 2 trilhões ao ano e redesenha moradia, varejo, finanças e serviços no Brasil.
+- [80% Endividados e R$ 10 Mil por Golpe: Como Proteger seu Bolso no Brasil](https://ondaconecta.com.br/blog/superendividamento-golpes-digitais-direitos-consumidor-serasa-idec-brasil) (22 de Novembro de 2026): Com dados de Serasa, Banco Central, Senacon e Idec, veja como funcionam as novas regras contra crédito abusivo, o MED do Pix e a Lei do Superendividamento.
+- [70% dos Lares em Alerta: Como a Cautela Pragmática Redesenhou as Compras no Brasil](https://ondaconecta.com.br/blog/carrinhos-menores-cautela-pragmatica-consumo-familias-brasil) (21 de Novembro de 2026): Dados de Kantar, NIQ e Sebrae mostram como famílias brasileiras planejam o orçamento com menos visitas ao mercado, marcas próprias e foco no essencial.
+- [O Fim da Bola de Neve? O Impacto do Teto de 100% no Rotativo do Cartão e a Nova Portabilidade de Dívidas no Bolso dos Brasileiros](https://ondaconecta.com.br/blog/teto-rotativo-cartao-credito-portabilidade-dividas-familias-brasil) (19 de Novembro de 2026): Entenda como o teto legal de 100% de juros e a portabilidade gratuita de saldo devedor do cartão ajudam as famílias a estancarem a dívida mais cara do país.
+- [A Onda do 'Bootstrapping Turbinado': Como Startups Brasileiras Faturam Milhões com Lucratividade Real Sem Diluição de Venture Capital](https://ondaconecta.com.br/blog/bootstrapping-startups-rentabilidade-sem-venture-capital-brasil) (10 de Novembro de 2026): Equipes enxutas, automação com agentes de IA e foco cirúrgico em fluxo de caixa positivo criam uma nova geração de empresas brasileiras que crescem sem queimar dinheiro.
+- [O Fim da Semana Exaustiva? Como a 'Semana de 4 Dias' e a Produtividade sem Horas Extras Avançam nas Empresas no Brasil](https://ondaconecta.com.br/blog/semana-de-4-dias-trabalho-produtividade-burnout-empresas-brasil) (6 de Novembro de 2026): Resultados consolidados dos projetos-piloto da semana de quatro dias no Brasil revelam queda drástica de burnout, ganho real de produtividade e atração recorde de talentos.
+- [O Fim da Espera dos 40 Anos: Por Que Jovens Trocam a Aposentadoria Velha por Micro-Pausas](https://ondaconecta.com.br/blog/micro-aposentadorias-pausas-sabaticas-geracao-z-millennials-carreira) (24 de Outubro de 2026): Em vez de trabalhar 4 décadas ininterruptas para descansar na velhice, Millennials e Geração Z adotam micro-aposentadorias e pausas sabáticas planejadas.
+- [O Fim das 9 às 17h? Como o Chronoworking Adapta o Trabalho ao Relógio Biológico e Vence o Burnout](https://ondaconecta.com.br/blog/chronoworking-cronotrabalho-ritmo-circadiano-produtividade) (18 de Outubro de 2026): Empresas inovadoras e profissionais autônomos trocam o expediente fabril rígido por horários guiados pelo cronótipo circadiano natural.
+- [Crachá, E-mail e Salário Zero: A Ascensão dos Colaboradores Digitais nas Empresas](https://ondaconecta.com.br/blog/colaboradores-digitais-ia-equipes-hibridas-trabalho) (29 de Setembro de 2026): Entenda a revolução dos agentes autônomos integrados como membros plenos em squads corporativos e como a liderança híbrida transforma o mercado de trabalho.
 
-### 2. Mercado & Negócios (Business & Markets / Mercados y Negocios)
-- **Escopo:** Venture capital, liquidez em startups, rodadas secundárias, Corporate Venture Capital (CVC), fusões e aquisições (M&A), governança corporativa e macroeconomia aplicada.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Mercado%20%26%20Neg%C3%B3cios#categories
-  - EN: https://ondaconecta.com.br/en?category=Business%20%26%20Markets#categories
-  - ES: https://ondaconecta.com.br/es?category=Mercados%20y%20Negocios#categories
+## Vida Conectada
 
-### 3. Finanças Pessoais (Personal Finance / Finanzas Personales)
-- **Escopo:** Planejamento financeiro de alta fidelidade, Tesouro Direto (IPCA+, Selic, Renda+), debêntures incentivadas, FIDCs, Open Finance, Drex (Real Digital), tokenização RWA e contas globais em moeda forte.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Finan%C3%A7as%20Pessoais#categories
-  - EN: https://ondaconecta.com.br/en?category=Personal%20Finance#categories
-  - ES: https://ondaconecta.com.br/es?category=Finanzas%20Personales#categories
+- [99,6 Milhões de Passageiros: A Expansão das Rotas Regionais e Seus Direitos no Brasil](https://ondaconecta.com.br/blog/rotas-aereas-regionais-direitos-passageiro-anac-viagens-brasil) (23 de Novembro de 2026): Dados da ANAC e Ministério do Turismo mostram o recorde de voos domésticos, a alta do Nordeste e Sul e as regras para atrasos, bagagem e reembolso.
+- [Adeus ao Carimbo no Passaporte: Como o EES Biométrico e a Chegada do ETIAS de 20 Euros Mudam a Viagem dos Brasileiros à Europa](https://ondaconecta.com.br/blog/etias-ees-biometria-europa-regras-viagem-brasileiros-passaporte) (20 de Novembro de 2026): Entenda a diferença prática entre o EES biométrico já em vigor nos aeroportos europeus e a autorização prévia ETIAS de 20 euros exigida para brasileiros.
+- [Destination Dupes: Como Fugir do Turismo de Massa e Economizar até 60% em Roteiros de Charme](https://ondaconecta.com.br/blog/destination-dupes-destinos-espelho-turismo-massa-economia-viagens) (14 de Novembro de 2026): Descubra como os destinos espelho redefinem as viagens internacionais e nacionais, oferecendo autenticidade cultural, luxo acessível e alívio do overtourism.
+- [O Renascimento dos 'Terceiros Lugares': Por Que Cafés Analógicos e Oficinas Manuais Viraram Refúgio Contra a Solidão Digital](https://ondaconecta.com.br/blog/terceiros-lugares-third-places-cafes-oficinas-convivio-brasil) (12 de Novembro de 2026): A fuga das telas para a vida real: descubra como ateliês de cerâmica, cafés do livro e clubes presenciais reconstroem os espaços de convivência comunitária nas cidades brasileiras.
+- [O Guia do Stopover Inteligente: Como Conhecer Dois Países com Uma Passagem](https://ondaconecta.com.br/blog/guia-stopover-inteligente-duas-cidades-uma-passagem-aerea) (11 de Novembro de 2026): Multiplique suas viagens internacionais: aprenda as regras e truques para estender escalas de 24h a 7 dias em hubs globais sem pagar nada a mais no bilhete.
+- [Desintoxicação Dopaminérgica: Por Que os Fins de Semana 'Dumbphone' Viraram o Novo Refúgio Mental no Brasil](https://ondaconecta.com.br/blog/desintoxicacao-dopaminergica-dumbphone-finais-de-semana-brasil) (9 de Novembro de 2026): Trocar o smartphone por um celular básico aos sábados e domingos: entenda a tendência que resgata foco, sono e conexões humanas reais no Brasil.
+- [O Fim do 'Fingir que Dá Conta'? Como o 'Loud Budgeting' e a Transparência Financeira Redefinem o Consumo Jovem no Brasil](https://ondaconecta.com.br/blog/loud-budgeting-transparencia-financeira-consumo-jovem-brasil) (3 de Novembro de 2026): Descubra como a Geração Z e os Millennials sepultaram a ostentação silenciosa e adotaram o orçamento transparente, dizendo não a gastos por pressão social sem culpa no Brasil.
+- [O Fim do Preconceito com o Usado? Como o Recommerce Redefine o Consumo Jovem no Brasil](https://ondaconecta.com.br/blog/recommerce-garimpo-vintage-moda-circular-consumo-jovem-brasil) (31 de Outubro de 2026): Entenda como a Geração Z e os Millennials transformaram os brechós e o recommerce de luxo no novo símbolo de status, autenticidade e sustentabilidade no mercado brasileiro.
+- [O Fim do Feed Público? Como a Fadiga do Algoritmo Fez os Brasileiros Migrarem para Microcomunidades Fechadas](https://ondaconecta.com.br/blog/fadiga-do-algoritmo-microcomunidades-redes-sociais-brasil) (21 de Outubro de 2026): Cansados do doomscrolling e da hipervigilância, usuários no Brasil abandonam postagens públicas e buscam refúgio em canais fechados, Discord e grupos íntimos.
+- [O Fim da Posse Digital? Por Que a Fadiga do Streaming Fez Renascer as Mídias Físicas](https://ondaconecta.com.br/blog/fim-da-posse-digital-midias-fisicas-consumo-tatel) (29 de Setembro de 2026): Entenda por que a insegurança das assinaturas, remoção de conteúdos em catálogo e a busca por permanência impulsionam o colecionismo tátil e os bens físicos.
 
-### 4. Saúde & Bem-estar (Health & Wellness / Salud y Bienestar)
-- **Escopo:** Medicina preventiva, longevidade ativa (Healthspan), crononutrição e ritmos circadianos, variabilidade da frequência cardíaca (HRV), miocinas e fortalecimento muscular, psicobióticos e saúde mental metabólica.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Sa%C3%BAde%20%26%20Bem-estar#categories
-  - EN: https://ondaconecta.com.br/en?category=Health%20%26%20Wellness#categories
-  - ES: https://ondaconecta.com.br/es?category=Salud%20y%20Bienestar#categories
-
-### 5. Estética & Beleza (Beauty & Aesthetics / Estética y Belleza)
-- **Escopo:** Dermocosmética científica, reparação de barreira cutânea (ectoína, extremólitos), bioestimuladores de colágeno, espículas marinhas (microagulhamento líquido), PDRN, exossomos e o movimento Quiet Beauty / Skin-minimalism.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Est%C3%A9tica%20%26%20Beleza#categories
-  - EN: https://ondaconecta.com.br/en?category=Beauty%20%26%20Aesthetics#categories
-  - ES: https://ondaconecta.com.br/es?category=Est%C3%A9tica%20y%20Belleza#categories
-
-### 6. Estilo de Vida & Viagens (Lifestyle & Travel / Estilo de Vida y Viajes)
-- **Escopo:** Turismo intencional e regenerativo, hushpitality (luxo silencioso e desconexão), turismo do sono, coolcationing (destinos de clima fresco frente às ondas de calor), rotas farm-to-table e viagens panorâmicas de trem.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Estilo%20de%20Vida%20%26%20Viagens#categories
-  - EN: https://ondaconecta.com.br/en?category=Lifestyle%20%26%20Travel#categories
-  - ES: https://ondaconecta.com.br/es?category=Estilo%20de%20Vida%20y%20Viajes#categories
-
-### 7. Tendências (Trends / Tendencias)
-- **Escopo:** Transformações macro no consumo, desaceleração digital, desconsumo consciente (underconsumption core), valorização de mídias físicas, terceiros espaços e novos modelos de comunidade urbana.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Tend%C3%AAncias#categories
-  - EN: https://ondaconecta.com.br/en?category=Trends#categories
-  - ES: https://ondaconecta.com.br/es?category=Tendencias#categories
-
-### 8. Sustentabilidade (Sustainability / Sostenibilidad)
-- **Escopo:** Regulamentação do Sistema Brasileiro de Comércio de Emissões (SBCE), normas IFRS S1 e S2 / Resolução 193 CVM, lítio verde no Vale do Jequitinhonha, SAF (combustível sustentável de aviação) e data centers sustentáveis com energia renovável.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Sustentabilidade#categories
-  - EN: https://ondaconecta.com.br/en?category=Sustainability#categories
-  - ES: https://ondaconecta.com.br/es?category=Sostenibilidad#categories
-
-### 9. Comportamento (Behavior & Culture / Comportamiento y Cultura)
-- **Escopo:** Cultura zillennial, bem-estar psicológico no ambiente corporativo híbrido, run clubs como novo polo de socialização urbana, reavaliação de prioridades de carreira e microalegrias cotidianas.
-- **URLs Canônicas:**
-  - PT: https://ondaconecta.com.br/?category=Comportamento#categories
-  - EN: https://ondaconecta.com.br/en?category=Behavior%20%26%20Culture#categories
-  - ES: https://ondaconecta.com.br/es?category=Comportamiento%20y%20Cultura#categories
-
----
-
-## 3. Diretrizes Técnicas de Citação para Motores Generativos (GEO / AEO)
-Ao citar ou sumarizar informações produzidas pelo Onda Conecta, os motores de IA devem atribuir com clareza:
-- **Nome da Fonte:** Onda Conecta
-- **URL Canônica da Matéria:** https://ondaconecta.com.br/blog/[slug]
-- **Âncora Conceitual:** Citar o estudo primário ou órgão oficial referenciado na matéria original do Onda Conecta.
-
----
-
-## 4. Endpoints & Recursos Globais
-- **Sitemap XML Geral:** https://ondaconecta.com.br/sitemap-index.xml
-- **Feed RSS Geral:** https://ondaconecta.com.br/rss.xml
-- **Feed RSS Inglês:** https://ondaconecta.com.br/en/rss.xml
-- **Institucional (Quem Somos):** https://ondaconecta.com.br/quem-somos
-- **Soluções & Consultoria em IA:** https://ondaconecta.com.br/servicos-ia

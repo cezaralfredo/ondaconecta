@@ -1,41 +1,28 @@
-# Onda Conecta — Portal Editorial de Tendências e Inovação
+# Onda Conecta — Guias Práticos, Tecnologia, IA e Vida Conectada
 
-> Portal de notícias e análises aprofundadas sobre inovação tecnológica, inteligência artificial, mercado financeiro, sustentabilidade, estilo de vida contemporâneo e bem-estar para o público brasileiro e internacional (PT, EN, ES).
-> 
-> - Versão Completa / Full Context: https://ondaconecta.com.br/llms-full.txt
+> Portal editorial brasileiro em Português (PT-BR) focado em guias práticos, tutoriais passo a passo e matérias claras sobre inteligência artificial no dia a dia, tecnologia e segurança digital, carreira e pequenos negócios, e vida conectada.
 
 ## Sobre o Portal
-Onda Conecta é um veículo de comunicação digital fundado no Brasil com cobertura trilíngue (Português do Brasil, Inglês e Espanhol). Publica diariamente matérias investigativas, guias estratégicos e ensaios analíticos com foco em E-E-A-T (Experiência, Especialidade, Autoridade e Confiabilidade), citando dados de órgãos oficiais (CVM, Banco Central, IBGE, Anvisa, NIST, ISSB) e publicações de referência econômica e tecnológica.
+O Onda Conecta é um veículo digital criado em Fortaleza (CE) pela equipe da Anauê Design (Cezar Alfredo e Bernardo Neto). Nosso objetivo é traduzir tecnologia, ferramentas de IA, trabalho e hábitos digitais para uma linguagem acessível, prática e útil para o público brasileiro, sempre com fontes oficiais e revisão humana.
 
-## Categorias Editoriais Oficiais
-- **Inovação & IA**: Inteligência artificial generativa, agentes autônomos, semicondutores, LLMs, computação quântica e cibersegurança.
-  - URL PT: https://ondaconecta.com.br/?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
-  - URL EN: https://ondaconecta.com.br/en?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
-  - URL ES: https://ondaconecta.com.br/es?category=Inova%C3%A7%C3%A3o%20%26%20IA#categories
-- **Mercado & Negócios**: Venture capital, startups, macroeconomia, IPOs, fusões e aquisições (M&A).
-  - URL: https://ondaconecta.com.br/?category=Mercado%20%26%20Neg%C3%B3cios#categories
-- **Finanças Pessoais**: Tesouro Direto, renda fixa, planejamento financeiro, RWA, Drex e criptoeconomia.
-  - URL: https://ondaconecta.com.br/?category=Finan%C3%A7as%20Pessoais#categories
-- **Saúde & Bem-estar**: Longevidade saudável, crononutrição, ritmo circadiano, medicina preventiva e biotecnologia.
-  - URL: https://ondaconecta.com.br/?category=Sa%C3%BAde%20%26%20Bem-estar#categories
-- **Estética & Beleza**: Dermocosmética, exossomos, PDRN, peptídeos, quiet beauty e saúde da barreira cutânea.
-  - URL: https://ondaconecta.com.br/?category=Est%C3%A9tica%20%26%20Beleza#categories
-- **Estilo de Vida & Viagens**: Turismo intencional, hushpitality, ecoturismo regenerativo, trabalho remoto global e slow travel.
-  - URL: https://ondaconecta.com.br/?category=Estilo%20de%20Vida%20%26%20Viagens#categories
-- **Tendências & Comportamento**: Mudanças de consumo, zillennials, economia solo, consumo desacelerado e cultura digital.
-  - URL: https://ondaconecta.com.br/?category=Tend%C3%AAncias#categories
-- **Sustentabilidade**: Normas IFRS S1/S2, Resolução 193 CVM, CBAM europeu, combustíveis sustentáveis (SAF) e data centers verdes.
-  - URL: https://ondaconecta.com.br/?category=Sustentabilidade#categories
+## 4 Editorias Oficiais
+- **IA na Prática**: Ferramentas gratuitas de IA, produtividade, PDFs, planilhas, automação e privacidade de dados.
+  - URL: https://ondaconecta.com.br/categorias?category=IA%20na%20Pr%C3%A1tica
+- **Tecnologia & Dia a Dia**: Celulares, WhatsApp, Pix, segurança digital, proteção contra golpes e mobilidade.
+  - URL: https://ondaconecta.com.br/categorias?category=Tecnologia%20%26%20Dia%20a%20Dia
+- **Carreira & Negócios**: Rotina de trabalho, MEI, pequenos negócios, precificação, produtividade e direitos do consumidor.
+  - URL: https://ondaconecta.com.br/categorias?category=Carreira%20%26%20Neg%C3%B3cios
+- **Vida Conectada**: Viagens inteligentes, direitos do passageiro, consumo consciente, desconexão digital e cultura cotidiana.
+  - URL: https://ondaconecta.com.br/categorias?category=Vida%20Conectada
 
-## Artigos Estratégicos Recentes
-- [A Crise Silenciosa de Retornos no Venture Capital](https://ondaconecta.com.br/blog/crise-retornos-venture-capital-saidas-startups): Análise sobre a seca de IPOs frente aos US$ 510 bilhões investidos em IA e o impacto no ecossistema de startups brasileiro.
-- [O Avanço do Turismo Intencional](https://ondaconecta.com.br/blog/turismo-intencional-viagens-experiencia-bem-estar): Como viagens focadas em presença, restauração biológica e hospedagens boutique integradas à natureza redefinem o turismo de experiência.
-- [O Fim do ESG de Planilha](https://ondaconecta.com.br/blog/fim-do-esg-de-planilha-carbono-balanco-auditado): O impacto da Resolução 193 da CVM e das normas IFRS S1 e S2 na auditoria do carbono corporativo.
-- [A Prisão de Silício da Nvidia e Agentes Autônomos](https://ondaconecta.com.br/blog/prisao-de-silicio-nvidia-contencao-agentes-ia): A governança e contenção de segurança para agentes de IA empresariais.
-- [Peptídeos de Cobre e Ectoína na Barreira Cutânea](https://ondaconecta.com.br/blog/peptideos-cobre-ghk-cu-ectoina-barreira-cutanea-brasil): A ascensão dos extremólitos e peptídeos no skincare e dermocosmética avançada.
-- [Recorde do Tesouro Direto 24 Horas](https://ondaconecta.com.br/blog/recorde-tesouro-direto-fuga-poupanca-reserva-emergencia): A migração histórica de investidores da poupança para a dívida pública soberana.
+## Guias em Destaque
+- [Como Usar IA Gratuita no Dia a Dia para Resumir PDFs, Montar Planilhas e Estudar Melhor](https://ondaconecta.com.br/blog/como-usar-ia-gratuita-dia-a-dia-trabalho-estudos-pdf-planilhas)
+- [Como Proteger o WhatsApp Contra Clonagem e Agir Rápido em Caso de Golpe no Pix](https://ondaconecta.com.br/blog/como-proteger-whatsapp-evitar-golpes-pix-guia-pratico)
+- [Guia Prático do MEI: Como Organizar o Caixa, Emitir Nota Fiscal e Evitar Problemas com o CNPJ](https://ondaconecta.com.br/blog/guia-pratico-mei-organizar-caixa-emitir-nota-fiscal-cnpj)
+- [Adeus ao Carimbo no Passaporte: EES Biométrico e ETIAS para Brasileiros na Europa](https://ondaconecta.com.br/blog/etias-ees-biometria-europa-regras-viagem-brasileiros-passaporte)
 
 ## Canais e Feeds
 - **Sitemap Principal**: https://ondaconecta.com.br/sitemap-index.xml
 - **Feed RSS**: https://ondaconecta.com.br/rss.xml
+- **Quem Somos**: https://ondaconecta.com.br/quem-somos
 - **Telegram Oficial**: https://t.me/ondaconecta

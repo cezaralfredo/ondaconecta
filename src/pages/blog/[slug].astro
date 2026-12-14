@@ -41,15 +41,11 @@ const { Content, headings } = await render(entry)
 const allPosts = await getCollection('blog')
 const publishedPosts = allPosts
 
-// Get related posts (same category and same language)
-const currentLang = entry.data.lang || 'pt'
+// Get related posts (same category)
+const currentLang = 'pt'
 const relatedPosts = getRelatedPosts(publishedPosts, entry.id, entry.data.category, 6, currentLang)
 
-// Identify translations of this article
-const baseSlug = entry.data.translationOf || entry.id.replace(/-(en|es)$/, '')
-const ptVersion = publishedPosts.find(p => p.id === baseSlug)
-const enVersion = publishedPosts.find(p => p.id === `${baseSlug}-en` || (p.data.translationOf === baseSlug && p.data.lang === 'en'))
-const esVersion = publishedPosts.find(p => p.id === `${baseSlug}-es` || (p.data.translationOf === baseSlug && p.data.lang === 'es'))
+const baseSlug = entry.id.replace(/-(en|es)$/, '')
 
 // Map relatedPosts to BlogPost type for the Blog component
 const formattedRelatedPosts = relatedPosts.map(post => ({
@@ -73,6 +69,17 @@ const { previous: previousPost, next: nextPost } = getPostNavigation(publishedPo
 // Calculate read time if not provided
 const readTime = entry.data.readTime || calculateReadTime(entry.body)
 const editorialAuthor = resolveEditorialAuthor(entry.data.author, entry.data.category)
+
+const authorBio =
+  editorialAuthor.name === 'Bernardo Neto'
+    ? 'Especialista em tecnologia, arquiteturas digitais e ferramentas de inteligência artificial aplicadas à rotina. Sócio da Anauê Design em Fortaleza.'
+    : 'Estrategista digital, empreendedor e editor do Onda Conecta. Escreve sobre carreira, negócios enxutos, consumo consciente e vida conectada.'
+const authorInitials = editorialAuthor.name
+  .split(/\s+/)
+  .map(part => part[0])
+  .slice(0, 2)
+  .join('')
+  .toUpperCase()
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://ondaconecta.com.br'
 const postUrl = new URL(Astro.url.pathname, Astro.site).toString()
@@ -194,12 +201,6 @@ const schema = {
   publishedTime={isoPublishedDate}
   author={editorialAuthor.name}
   schema={schema}
-  alternateLinks={{
-    pt: `/blog/${baseSlug}`,
-    en: enVersion ? `/en/blog/${baseSlug}` : undefined,
-    es: esVersion ? `/es/blog/${baseSlug}` : undefined,
-    default: `/blog/${baseSlug}`
-  }}
 >
   <div class='flex flex-col'>
     <section class='py-8 sm:pt-16 sm:pb-24'>
@@ -255,54 +256,6 @@ const schema = {
                   <span class='text-muted-foreground text-sm'>Data</span>
                   <span class='text-foreground text-sm font-medium'>{entry.data.pubDate}</span>
                 </div>
-                {
-                  (ptVersion || enVersion || esVersion) && (
-                    <div class='flex flex-col gap-1.5'>
-                      <span class='text-muted-foreground text-sm'>Idiomas disponíveis</span>
-                      <div class='flex items-center gap-1.5 pt-0.5'>
-                        {ptVersion && (
-                          <a
-                            href={`/blog/${baseSlug}`}
-                            class={`rounded-md px-2 py-0.5 text-xs font-semibold transition-colors ${
-                              currentLang === 'pt'
-                                ? 'bg-primary text-primary-foreground'
-                                : 'bg-muted hover:bg-muted/80 text-muted-foreground'
-                            }`}
-                            title='Ler em Português'
-                          >
-                            🇧🇷 PT
-                          </a>
-                        )}
-                        {enVersion && (
-                          <a
-                            href={`/en/blog/${baseSlug}`}
-                            class={`rounded-md px-2 py-0.5 text-xs font-semibold transition-colors ${
-                              currentLang === 'en'
-                                ? 'bg-primary text-primary-foreground'
-                                : 'bg-muted hover:bg-muted/80 text-muted-foreground'
-                            }`}
-                            title='Read in English'
-                          >
-                            🇺🇸 EN
-                          </a>
-                        )}
-                        {esVersion && (
-                          <a
-                            href={`/es/blog/${baseSlug}`}
-                            class={`rounded-md px-2 py-0.5 text-xs font-semibold transition-colors ${
-                              currentLang === 'es'
-                                ? 'bg-primary text-primary-foreground'
-                                : 'bg-muted hover:bg-muted/80 text-muted-foreground'
-                            }`}
-                            title='Leer en Español'
-                          >
-                            🇪🇸 ES
-                          </a>
-                        )}
-                      </div>
-                    </div>
-                  )
-                }
               </div>
             </div>
 
@@ -329,18 +282,19 @@ const schema = {
               <Content components={{ ReadAlso, WhatsAppBanner, TelegramBanner }} />
               <ArticleDisclaimer category={entry.data.category} lang='pt' />
 
-              <!-- Caixa de Garantia Editorial & Autoria E-E-A-T -->
+              <!-- Biografia do Autor -->
               <div class='not-prose my-8 rounded-2xl border bg-muted/20 p-5 sm:p-6 flex flex-col sm:flex-row items-center sm:items-start gap-4 shadow-sm'>
-                <div class='h-12 w-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary font-bold text-lg shrink-0'>
-                  OC
+                <div class='h-12 w-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary font-bold text-base shrink-0'>
+                  {authorInitials}
                 </div>
                 <div class='space-y-1 text-center sm:text-left'>
                   <div class='flex flex-wrap items-center justify-center sm:justify-start gap-2'>
-                    <h4 class='text-sm sm:text-base font-bold text-foreground'>Redação Onda Conecta</h4>
-                    <span class='text-[10px] font-semibold uppercase tracking-wider rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-2 py-0.5 border border-emerald-500/20'>Supervisão Humana</span>
+                    <h4 class='text-sm sm:text-base font-bold text-foreground'>{editorialAuthor.name}</h4>
+                    <span class='text-xs font-medium text-primary'>{editorialAuthor.jobTitle}</span>
                   </div>
                   <p class='text-xs sm:text-sm text-muted-foreground leading-relaxed'>
-                    Reportagem apurada e auditada pelo conselho editorial liderado por Cezar Alfredo e Bernardo Neto. Nossas matérias seguem rigorosas <a href='/quem-somos#diretrizes-editoriais' class='text-primary hover:underline font-medium'>diretrizes de checagem de fontes primárias e transparência E-E-A-T</a>.
+                    {authorBio}{' '}
+                    <a href='/quem-somos' class='text-primary hover:underline font-medium'>Conheça nossa equipe editorial</a>.
                   </p>
                 </div>
               </div>

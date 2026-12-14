@@ -1,1207 +1,144 @@
 {
-  "updatedAt": "2026-11-25T09:05:00-03:00",
-  "description": "Fila estratégica de pautas prioritárias de alta conversão e audiência popular para o Onda Conecta, alimentadas por radares de vanguarda e inteligência de dados.",
+  "updatedAt": "2026-12-14T19:30:00-03:00",
+  "description": "Fila editorial de guias práticos em PT-BR para as 4 editorias do Onda Conecta (cadência sustentável: 2 a 3 publicações/semana).",
   "categories": {
-    "Inovação & IA": [
+    "IA na Prática": [
       {
-        "id": "QUEUE-IA-01",
-        "topic": "World Models e IA Espacial 3D: Como a Geração de Mundos Físicos Revoluciona a Arquitetura, Games e o Varejo no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Stratechery",
-          "The Information",
-          "MIT Technology Review",
-          "The Brief"
-        ],
-        "conversionAngle": "Adoção de simulações físicas e gêmeos digitais por escritórios de engenharia, arquitetura e estúdios criativos nacionais.",
+        "id": "QUEUE-IAP-01",
+        "topic": "Como Criar Apresentações Profissionais Mais Rápido com Ferramentas Gratuitas de IA",
+        "suggestedSlug": "como-criar-apresentacoes-profissionais-ferramentas-gratuitas-ia",
         "targetKeywords": [
-          "world models",
-          "ia espacial",
-          "simulação 3d",
-          "gêmeos digitais",
-          "inteligência artificial brasil"
+          "criar slides com ia gratis",
+          "apresentacao powerpoint ia",
+          "ferramentas ia apresentacoes"
         ],
-        "suggestedSlug": "world-models-ia-espacial-3d-simulacao-arquitetura-varejo-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-IA-02",
-        "topic": "A Corrida dos 'Small Language Models' (SLMs) e Chips NPU: Por Que a IA On-Device e Offline Virou a Prioridade Corporativa",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "TLDR AI",
-          "TechDrop",
-          "Distrito Insights",
-          "Canaltech"
-        ],
-        "conversionAngle": "Privacidade corporativa, conformidade com LGPD e redução de custos de nuvem rodando modelos compactos em notebooks e servidores locais.",
+        "id": "QUEUE-IAP-02",
+        "topic": "Como Usar IA para Organizar Estudos, Revisar Matérias e Criar Flashcards no Celular",
+        "suggestedSlug": "como-usar-ia-organizar-estudos-revisar-materias-flashcards",
         "targetKeywords": [
-          "slm",
-          "small language models",
-          "npu",
-          "ia offline",
-          "ia on-device brasil"
+          "ia para estudar gratis",
+          "criar flashcards com ia",
+          "resumir materia concurso ia"
         ],
-        "suggestedSlug": "small-language-models-slm-npu-ia-offline-empresas-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-IA-04",
-        "topic": "A Batalha dos Modelos Fundacionais Soberanos: Como Centros Brasileiros Criam IAs em Português para Blindar a Cultura e Dados Nacionais",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "C4AI (USP/IBM/FAPESP)",
-          "CeIA (UFG/EMBRAPII)",
-          "MCTI",
-          "Sociedade Brasileira de Computação (SBC)"
-        ],
-        "conversionAngle": "O avanço de modelos pré-treinados no português nativo brasileiro que superam o viés cultural anglo-saxão e protegem a propriedade intelectual de empresas nacionais.",
+        "id": "QUEUE-IAP-03",
+        "topic": "Prompt na Prática: 12 Modelos Simples para Melhorar Textos, E-mails e Planilhas",
+        "suggestedSlug": "modelos-de-prompt-praticos-emails-textos-planilhas",
         "targetKeywords": [
-          "ia soberana brasil",
-          "c4ai usp",
-          "modelos em portugues",
-          "pln brasil",
-          "inteligencia artificial nacional"
+          "exemplos de prompt portugues",
+          "como escrever prompt ia",
+          "prompt para planilhas e emails"
         ],
-        "suggestedSlug": "modelos-fundacionais-soberanos-ia-portugues-centros-pesquisa-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-IA-03",
-        "topic": "A Queda da Biometria Facial e a Nova Muralha Zero Trust: Como Bancos e o Banco Central Enfrentam a Epidemia de Deepfakes de Voz e Vídeo no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Febraban Tech & Banco Central",
-          "G1 Tecnologia & Anatel",
-          "Wired Magazine (AI & Security)",
-          "MIT Technology Review Brasil",
-          "Núcleo Jornalismo"
-        ],
-        "conversionAngle": "A crise da autenticação digital clássica: criminosos usam clones de voz e deepfakes de prova de vida para burlar bancos, forçando o setor financeiro a adotar telemetria comportamental e biometria Zero Trust.",
-        "targetKeywords": [
-          "deepfake voz fraude brasil",
-          "biometria facial golpe bancos",
-          "febraban seguranca ia",
-          "zero trust banco central",
-          "clonagem de voz seguranca"
-        ],
-        "suggestedSlug": "biometria-facial-deepfake-voz-fraude-bancos-zero-trust-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-IA-05",
-        "topic": "IA Agêntica nas Empresas e Governança de Dados Auditável: O Que Muda na Segurança Corporativa e na LGPD no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "VentureBeat (AI Beat)",
-          "Wired Magazine (AI & Security)",
-          "MIT Technology Review Brasil",
-          "Núcleo Jornalismo",
-          "C4AI (USP / IBM / FAPESP)"
-        ],
-        "conversionAngle": "Com agentes autônomos acessando sistemas internos, rastreabilidade de dados e auditoria algorítmica viram exigência crítica nas empresas.",
-        "targetKeywords": [
-          "ia agentica governanca dados",
-          "seguranca ia corporativa lgpd",
-          "auditoria algoritmos brasil",
-          "mlops empresas"
-        ],
-        "suggestedSlug": "ia-agentica-governanca-dados-seguranca-corporativa-lgpd-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-IA-06",
-        "topic": "R$ 3 Bilhões em IA nos Bancos e na B3: Como Agentes Inteligentes Já Operam Crédito, Bolsa e Prevenção a Fraudes no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "G1 Tecnologia (Globo)",
-          "Canaltech & TecMundo",
-          "Época Negócios Tech",
-          "Febraban Tech",
-          "Núcleo Jornalismo"
-        ],
-        "conversionAngle": "Os bastidores da maior onda de automação do sistema financeiro nacional: análise de risco em tempo real e atendimento hiperpersonalizado.",
-        "targetKeywords": [
-          "ia bancos brasil febraban",
-          "b3 agentes inteligencia artificial",
-          "prevencao fraudes ia financas",
-          "inovacao sistema financeiro"
-        ],
-        "suggestedSlug": "bancos-b3-bilhoes-ia-credito-prevencao-fraudes-brasil",
         "status": "pending"
       }
     ],
-    "Mercado & Negócios": [
+    "Tecnologia & Dia a Dia": [
       {
-        "id": "QUEUE-MN-01",
-        "topic": "A Onda do 'Bootstrapping Turbinado': Como Startups Brasileiras Faturam Milhões Sem Diluição de Venture Capital",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "DealflowBR",
-          "The Brief",
-          "Endeavor Brasil",
-          "Brazil Journal"
-        ],
-        "conversionAngle": "Empreendedores trocam o modelo de hipercrescimento com queima de caixa por lucratividade imediata apoiada em agentes de IA e eficiência enxuta.",
+        "id": "QUEUE-TDD-01",
+        "topic": "Conta Gov.br Prata e Ouro: Como Aumentar o Nível de Segurança e Proteger seus Documentos",
+        "suggestedSlug": "conta-gov-br-prata-ouro-como-aumentar-seguranca-documentos",
         "targetKeywords": [
-          "bootstrapping brasil",
-          "startups rentáveis",
-          "venture capital alternativo",
-          "lucro real startups"
+          "como aumentar nivel conta gov br",
+          "gov br prata ouro",
+          "seguranca conta gov br"
         ],
-        "suggestedSlug": "bootstrapping-startups-rentabilidade-sem-venture-capital-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-MN-02",
-        "topic": "Data Centers Verdes e Crédito de Carbono Corporativo: A Batalha dos Gigantes Globais de Nuvem pela Energia Limpa do Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Bloomberg",
-          "Financial Times",
-          "Pipeline Valor",
-          "PitchBook News"
-        ],
-        "conversionAngle": "Fundos soberanos e hyperscalers (Microsoft, AWS, Google) aportam dezenas de bilhões de reais para erguer clusters computacionais no Brasil.",
+        "id": "QUEUE-TDD-02",
+        "topic": "Celular Lento e Sem Memória: 8 Passos Seguros para Liberar Espaço no Android e iPhone Sem Apagar Fotos",
+        "suggestedSlug": "celular-lento-sem-memoria-como-liberar-espaco-android-iphone",
         "targetKeywords": [
-          "data centers verdes brasil",
-          "infraestrutura computacional",
-          "energia limpa ia",
-          "investimento estrangeiro"
+          "liberar espaco celular sem apagar fotos",
+          "celular lento o que fazer",
+          "limpar memoria whatsapp android iphone"
         ],
-        "suggestedSlug": "data-centers-verdes-clusters-ia-energia-limpa-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-MN-04",
-        "topic": "A Nova Dança do M&A Silencioso: Como a Reforma Tributária e o CADE Aceleram a Consolidação de Empresas Médias e Familiares no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Fundação Dom Cabral (FDC)",
-          "JOTA Negócios & Tributário",
-          "Brazil Journal",
-          "Pipeline Valor"
-        ],
-        "conversionAngle": "Análise profunda de mercado: como a simplificação do IVA duplo e novas regras de planejamento sucessório estão gerando uma corrida sem precedentes por fusões e aquisições de médias empresas no interior do país.",
+        "id": "QUEUE-TDD-03",
+        "topic": "Autenticação em Dois Fatores e Chaves de Acesso (Passkeys): Como Abandonar Senhas Fracas nas Contas Principais",
+        "suggestedSlug": "chaves-de-acesso-passkeys-autenticacao-dois-fatores-guia",
         "targetKeywords": [
-          "fusões e aquisições brasil",
-          "ma empresas familiares",
-          "fundacao dom cabral m&a",
-          "reforma tributaria cade",
-          "consolidacao setor privado"
+          "o que e passkey como usar",
+          "autenticacao dois fatores celular",
+          "proteger email e banco senha"
         ],
-        "suggestedSlug": "fusao-aquisicao-ma-empresas-familiares-reforma-tributaria-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-MN-03",
-        "topic": "Além do Banner Tradicional: O Boom do Commerce Media e Como os Grandes Varejistas Brasileiros Faturam Bilhões Virando Veículos de Publicidade",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Mercado Ads / Mercado Livre",
-          "Meio & Mensagem (Estratégia & Mídia)",
-          "Valor Econômico & Revista PEGN",
-          "Kantar Ibope Media (AdInsights)",
-          "Exame Negócios & CNI"
-        ],
-        "conversionAngle": "A maior corrida por receitas de alta margem no varejo nacional: marketplaces como Mercado Livre, Magalu e redes de farmácia transformam dados reais de compra na nova mídia que desafia o duopólio de Google e Meta.",
-        "targetKeywords": [
-          "retail media brasil",
-          "commerce media mercado livre",
-          "mercado ads publicidade varejo",
-          "kantar ibope adinsights",
-          "monetizacao ecommerce publicidade"
-        ],
-        "suggestedSlug": "retail-media-commerce-media-varejo-publicidade-mercado-livre-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-MN-05",
-        "topic": "Reindustrialização e Nearshoring na América Latina: Onde a Indústria Brasileira Ganha Espaço nas Cadeias Globais",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "CNI & Fiesp",
-          "Valor Econômico (Empresas & Setores)",
-          "Bloomberg Línea & Financial Times Brasil",
-          "BCG Henderson Institute",
-          "Exame Negócios & ESG"
-        ],
-        "conversionAngle": "A reorganização das cadeias produtivas mundiais abre janela estratégica para manufatura verde, agroindústria e tecnologia no Brasil.",
-        "targetKeywords": [
-          "nearshoring brasil america latina",
-          "reindustrializacao cni fiesp",
-          "cadeias globais suprimentos",
-          "competitividade industrial brasil"
-        ],
-        "suggestedSlug": "reindustrializacao-nearshoring-industria-brasileira-cadeias-globais",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-MN-06",
-        "topic": "Franquias Enxutas e Microfranquias Digitais: Os Setores Mais Resilientes para Empreender no Brasil Segundo ABF e Sebrae",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Revista PEGN (Globo)",
-          "Associação Brasileira de Franchising (ABF)",
-          "Agência Sebrae de Notícias",
-          "Exame Negócios",
-          "Endeavor Brasil"
-        ],
-        "conversionAngle": "Modelos de baixo investimento inicial, operação home-based e retorno acelerado ganham tração entre novos empreendedores no país.",
-        "targetKeywords": [
-          "franquias enxutas microfranquias brasil",
-          "abf setores resilientes franchising",
-          "sebrae pequenos negocios 2026",
-          "pegn empreendedorismo"
-        ],
-        "suggestedSlug": "franquias-enxutas-microfranquias-setores-resilientes-abf-sebrae-brasil",
         "status": "pending"
       }
     ],
-    "Finanças Pessoais": [
+    "Carreira & Negócios": [
       {
-        "id": "QUEUE-FP-01",
-        "topic": "A Carteira Antifrágil de Dividendos: Como Viver de Renda com Fundos Imobiliários e Fiagros Isentos de IR em 2026",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Bora Investir (B3)",
-          "InfoMoney",
-          "Finsiders Brasil",
-          "Suno Notícias"
-        ],
-        "conversionAngle": "Altíssima conversão: o sonho do leitor de gerar fluxo de caixa mensal isento na conta bancária para cobrir o custo de vida fixo.",
+        "id": "QUEUE-CN-01",
+        "topic": "Currículo e LinkedIn em 2027: O Que Realmente Faz Diferença para Passar Pelas Triagens Automáticas (ATS)",
+        "suggestedSlug": "curriculo-linkedin-como-passar-triagem-automatica-ats",
         "targetKeywords": [
-          "viver de renda",
-          "fundos imobiliarios fiis",
-          "dividendos mensais",
-          "fiagro isento ir"
+          "curriculo sistema ats",
+          "como melhorar perfil linkedin",
+          "dicas curriculo atualizado"
         ],
-        "suggestedSlug": "carteira-antifragil-dividendos-fiis-fiagro-renda-passiva-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-FP-02",
-        "topic": "A Revolução dos Cartões Ultra Premium: Estratégias Reais para Isentar Anuidade de Cartões Black e Desbloquear Salas VIP Ilimitadas",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "FlipMilhas",
-          "Cartão e Milhas",
-          "Melhores Destinos",
-          "Fintech Nexus"
-        ],
-        "conversionAngle": "Forte atração comercial e cliques em comparativos: como acumular até 4 pontos por dólar e viajar de executiva gastando no padrão de vida habitual.",
+        "id": "QUEUE-CN-02",
+        "topic": "Compra Online Atrasada ou com Defeito: Como Usar o Direito de Arrependimento e o Consumidor.gov.br",
+        "suggestedSlug": "compra-online-atrasada-defeito-direito-arrependimento-consumidor-gov",
         "targetKeywords": [
-          "cartoes black isencao",
-          "salas vip ilimitadas",
-          "visa infinite privilege",
-          "milhas aereas"
+          "direito de arrependimento 7 dias",
+          "como reclamar no consumidor gov br",
+          "compra internet nao entregue direitos"
         ],
-        "suggestedSlug": "cartoes-ultra-premium-isencao-anuidade-salas-vip-milhas-brasil",
-        "status": "published"
+        "status": "pending"
       },
       {
-        "id": "QUEUE-FP-04",
-        "topic": "A Arbitragem de Milhas Internacionais: Estratégias Avançadas para Voar em Primeira Classe Pagando Menos que a Tarifa Econômica",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "The Points Guy (TPG) Analytics",
-          "Upgraded Points",
-          "FlipMilhas",
-          "Fintech Nexus"
-        ],
-        "conversionAngle": "Guia prático para viajantes frequentes: como explorar tabelas fixas de companhias aéreas internacionais parceiras de bancos brasileiros e maximizar o valor real de cada milha.",
+        "id": "QUEUE-CN-03",
+        "topic": "WhatsApp Business para Pequenos Negócios: Como Configurar Catálogo, Etiquetas e Respostas Rápidas",
+        "suggestedSlug": "whatsapp-business-pequenos-negocios-catalogo-etiquetas-respostas",
         "targetKeywords": [
-          "arbitragem de milhas",
-          "tabelas fixas companhias aereas",
-          "primeira classe com milhas",
-          "the points guy brasil",
-          "passagens baratas executiva"
+          "como configurar whatsapp business",
+          "respostas rapidas whatsapp business",
+          "catalogo produtos whatsapp"
         ],
-        "suggestedSlug": "arbitragem-milhas-tabelas-fixas-voos-primeira-classe-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-FP-03",
-        "topic": "O Fim da Bola de Neve? O Impacto do Teto de 100% no Rotativo do Cartão e a Nova Portabilidade de Dívidas no Bolso dos Brasileiros",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Banco Central do Brasil (BCB) & CMN",
-          "G1 Economia & Folha Finanças",
-          "Idec (Defesa do Consumidor)",
-          "Serasa Experian / SPC Brasil",
-          "Anbima (Raio-X do Investidor)"
-        ],
-        "conversionAngle": "O guia prático para estancar a dívida mais cara do país: como funciona o teto que impede juros de superarem 100% do saldo devedor e a regra da portabilidade gratuita de faturas entre instituições financeiras.",
-        "targetKeywords": [
-          "teto juros rotativo cartao",
-          "limite 100 por cento divida cartao",
-          "portabilidade divida cartao credito",
-          "banco central desenrola familias",
-          "renegociacao juros abusivos serasa"
-        ],
-        "suggestedSlug": "teto-rotativo-cartao-credito-portabilidade-dividas-familias-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-FP-05",
-        "topic": "Superendividamento e Golpes Financeiros Digitais: O Guia Prático de Direitos do Consumidor com Serasa, Senacon e Idec",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "G1 Economia & Dicas de Economia",
-          "Serasa Experian / SPC Brasil",
-          "Senacon / Procons & Reclame Aqui Insights",
-          "Idec",
-          "Nexo Finanças"
-        ],
-        "conversionAngle": "Como contestar cobranças indevidas, usar a Lei do Superendividamento e blindar contas contra fraudes digitais no dia a dia.",
-        "targetKeywords": [
-          "lei superendividamento brasil",
-          "golpes financeiros digitais direitos",
-          "idec senacon bancos",
-          "renegociacao dividas serasa"
-        ],
-        "suggestedSlug": "superendividamento-golpes-digitais-direitos-consumidor-serasa-idec-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-FP-06",
-        "topic": "Nova Faixa de Isenção do IR e Inflação de Serviços: Como Rebalancear o Orçamento Doméstico e a Reserva em 2026",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Folha de S.Paulo (Mercado & Finanças Pessoais)",
-          "Anbima (Raio-X do Investidor)",
-          "FGV IBRE",
-          "Estadão E-Investidor",
-          "Vanguard Center for Investor Research"
-        ],
-        "conversionAngle": "Como transformar alívio tributário em poupança real e proteger o poder de compra diante da persistência da inflação de serviços.",
-        "targetKeywords": [
-          "isencao imposto de renda 2026",
-          "orcamento domestico inflacao servicos",
-          "fgv ibre poder de compra",
-          "anbima reserva emergencia"
-        ],
-        "suggestedSlug": "isencao-ir-inflacao-servicos-rebalancear-orcamento-reserva-brasil",
         "status": "pending"
       }
     ],
-    "Saúde & Bem-estar": [
+    "Vida Conectada": [
       {
-        "id": "QUEUE-SB-01",
-        "topic": "Além do Ozempic: A Chegada dos GLP-1 Orais e a Batalha Nutricional Contra a Sarcopenia e Perda de Músculo no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "STAT News",
-          "Endpoints News",
-          "Dr. Peter Attia (The Drive)",
-          "Portal Drauzio Varella"
-        ],
-        "conversionAngle": "Pauta de maior volume de busca no país: a evolução dos análogos de GLP-1 para comprimidos diários e os protocolos para preservar tônus muscular e metabolismo.",
+        "id": "QUEUE-VC-01",
+        "topic": "Como Organizar Assinaturas de Streaming e Aplicativos para Cortar Gastos Esquecidos na Fatura",
+        "suggestedSlug": "como-organizar-assinaturas-streaming-apps-cortar-gastos-fatura",
         "targetKeywords": [
-          "glp 1 oral",
-          "semaglutida comprimido",
-          "sarcopenia emagrecimento",
-          "preservacao muscular ozempic"
+          "controlar assinaturas streaming",
+          "cancelar cobrancas esquecidas cartao",
+          "economizar com streamings"
         ],
-        "suggestedSlug": "glp-1-oral-semaglutida-pilula-prevencao-sarcopenia-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SB-02",
-        "topic": "A Engenharia do Sono Profundo: O Protocolo Circadiano de Suplementação de Precisão e Higiene Luminosa para Zerar a Névoa Mental",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "FoundMyFitness (Dra. Rhonda Patrick)",
-          "Longevity.Technology",
-          "VivaBem (UOL)"
-        ],
-        "conversionAngle": "Resolução de dor crônica: como profissionais eliminam insônia e fadiga cognitiva usando apigenina, magnésio treonato e bloqueio de luz azul.",
-        "targetKeywords": [
-          "sono profundo rem",
-          "higiene circadiana",
-          "suplementacao sono",
-          "nevoa mental"
-        ],
-        "suggestedSlug": "engenharia-sono-profundo-protocolo-circadiano-suplementacao-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SB-03",
-        "topic": "Relógios Epigenéticos e Metilação do DNA: Como a Idade Biológica Entra na Rotina Clínica no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Nature Aging",
-          "SBGG",
-          "Cell Metabolism"
-        ],
-        "conversionAngle": "A migração da longevidade molecular para a prática clínica preventiva no Brasil.",
-        "targetKeywords": [
-          "relogio epigenetico",
-          "metilacao do dna",
-          "idade biologica brasil",
-          "dunedinpace longevidade"
-        ],
-        "suggestedSlug": "biomarcadores-metilacao-dna-relogio-epigenetico-idade-biologica-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SB-04",
-        "topic": "Além do Colesterol Tradicional: O Novo Consenso da Sociedade Brasileira de Cardiologia sobre Lipoproteína(a) e ApoB para Evitar Infartos Precoces",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Sociedade Brasileira de Cardiologia (SBC)",
-          "G1 Saúde & Bem-Estar (Globo)",
-          "Folha de S.Paulo (Equilíbrio & Saúde)",
-          "BBC News Brasil (Saúde & Ciência)",
-          "SOCESP"
-        ],
-        "conversionAngle": "A mudança de paradigma na cardiologia preventiva brasileira: a nova recomendação de dosar a Lp(a) pelo menos uma vez na vida para mapear o risco genético oculto que independe de dieta ou exercício.",
-        "targetKeywords": [
-          "lipoproteina a lp a brasil",
-          "apob colesterol infarto",
-          "diretriz sociedade brasileira cardiologia",
-          "infarto precoce genetica",
-          "prevencao cardiovascular sbc"
-        ],
-        "suggestedSlug": "lipoproteina-a-lpa-apob-infarto-precoce-consenso-cardiologia-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SB-05",
-        "topic": "Resistência Antimicrobiana e Superbactérias no Brasil: O Novo Plano Integrado de Vigilância da Fiocruz, Anvisa e Hospitais de Ponta",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Fiocruz",
-          "Anvisa",
-          "Hospital Israelita Albert Einstein",
-          "G1 Saúde & Bem-Estar (Globo)",
-          "BBC News Brasil (Saúde & Ciência)"
-        ],
-        "conversionAngle": "Por que infecções comuns estão ficando mais difíceis de tratar e como protocolos de controle hospitalar e uso racional de antibióticos protegem o paciente.",
-        "targetKeywords": [
-          "resistencia antimicrobiana brasil",
-          "superbacterias vigilancia fiocruz",
-          "uso racional antibioticos anvisa",
-          "controle infeccoes hospitalares"
-        ],
-        "suggestedSlug": "resistencia-antimicrobiana-superbacterias-vigilancia-fiocruz-anvisa-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SB-06",
-        "topic": "Saúde Única (One Health) e Clima Extremo: Como Ondas de Calor e Mudanças Ambientais Redesenham a Medicina Preventiva no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "The Lancet",
-          "Fiocruz",
-          "Folha de S.Paulo (Equilíbrio & Saúde)",
-          "Veja Saúde",
-          "Estadão Saúde & Bem-Estar"
-        ],
-        "conversionAngle": "O impacto direto do estresse térmico e das alterações ambientais sobre doenças cardiovasculares, respiratórias e surtos urbanos no país.",
-        "targetKeywords": [
-          "saude unica one health brasil",
-          "ondas de calor saude cardiovascular",
-          "medicina preventiva clima extremo",
-          "fiocruz saude ambiental"
-        ],
-        "suggestedSlug": "saude-unica-one-health-clima-extremo-medicina-preventiva-brasil",
-        "status": "published"
-      }
-    ],
-    "Estética & Beleza": [
-      {
-        "id": "QUEUE-EB-01",
-        "topic": "O Fenômeno do PDRN e DNA de Salmão: Por Que a Biorregeneração Celular Substitui os Preenchimentos Artificiais no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "BeautyMatter",
-          "Spate NYC",
-          "Noor Skin",
-          "Vogue Brasil Beleza"
-        ],
-        "conversionAngle": "Maior tendência estética de 2026: regeneração extrema da barreira cutânea e estímulo natural de colágeno sem inchar ou desfigurar o rosto.",
-        "targetKeywords": [
-          "pdrn brasil",
-          "dna de salmao pele",
-          "biorregeneracao cutanea",
-          "skinbooster celular"
-        ],
-        "suggestedSlug": "pdrn-dna-salmao-biorregeneracao-celular-estetica-pele-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-02",
-        "topic": "Skinimalism Clínico (Cleanical Beauty): Como Criar uma Rotina Antissinais Potente com Apenas 3 Ativos Multifuncionais",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Bits to Brands",
-          "Global Wellness Summit",
-          "Marie Claire Beleza"
-        ],
-        "conversionAngle": "Fim do desperdício com rotinas de 10 passos: como peptídeos biomiméticos, niacinamida pura e retinoides microencapsulados entregam eficácia clínica superior.",
-        "targetKeywords": [
-          "skinimalism clinico",
-          "cleanical beauty",
-          "rotina facial minimalista",
-          "ativos multifuncionais"
-        ],
-        "suggestedSlug": "skinimalism-clinico-rotina-antissinais-ativos-multifuncionais-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-03",
-        "topic": "Neurocosméticos e Psicodermatologia: Como a Conexão Cérebro-Pele Combate o Envelhecimento por Cortisol no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Sociedade Brasileira de Dermatologia (SBD)",
-          "BeautyMatter",
-          "Spate NYC",
-          "JEADV (Journal of European Academy of Dermatology)",
-          "Vogue Brasil Beleza"
-        ],
-        "conversionAngle": "A nova fronteira da beleza funcional: como o estresse crônico urbano degrada o colágeno e por que ativos adaptógenos, neuropeptídeos tópicos e canabinoides não psicoativos lideram as formulações de ponta.",
-        "targetKeywords": [
-          "neurocosmeticos brasil",
-          "psicodermatologia",
-          "envelhecimento por cortisol",
-          "estresse na pele",
-          "neuropeptideos cutaneos"
-        ],
-        "suggestedSlug": "neurocosmeticos-psicodermatologia-conexao-cerebro-pele-cortisol-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-04",
-        "topic": "Peptídeos de Cobre (GHK-Cu) e Ectoína: O Novo Padrão Ouro da Barreira Cutânea Sem Efeitos Colaterais no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "British Journal of Dermatology",
-          "American Academy of Dermatology (AAD)",
-          "Cosmetics & Toiletries",
-          "Marie Claire Beleza",
-          "Noor Skin"
-        ],
-        "conversionAngle": "O cansaço da irritação e descamação do retinol em climas tropicais faz crescer a prescrição de ectoína e peptídeos biomiméticos de cobre para regeneração celular diurna profunda.",
-        "targetKeywords": [
-          "peptideos de cobre pele",
-          "ghk cu brasil",
-          "ectoina dermocosmeticos",
-          "reparacao barreira cutanea",
-          "alternativa ao retinol"
-        ],
-        "suggestedSlug": "peptideos-cobre-ghk-cu-ectoina-barreira-cutanea-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-05",
-        "topic": "A Era da Tricologia Clínica: Por Que o Couro Cabeludo Virou a Nova Fronteira da Beleza e da Ciência Capilar no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "ABIHPEC",
-          "Sociedade Brasileira de Dermatologia (SBD)",
-          "Sociedade Brasileira do Cabelo (SBC)",
-          "G1 Beleza",
-          "Euromonitor International"
-        ],
-        "conversionAngle": "O Brasil como 3º maior mercado global de beleza (R$ 200 bilhões) migrando para a skinification do couro cabeludo, tricoscopia e prevenção clínica da queda capilar.",
-        "targetKeywords": [
-          "tricologia clinica brasil",
-          "saude do couro cabeludo scalp care",
-          "queda capilar alopecia sbd",
-          "abihpec mercado capilar",
-          "skinification of hair"
-        ],
-        "suggestedSlug": "tricologia-clinica-saude-couro-cabeludo-beleza-capilar-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-06",
-        "topic": "Beleza da Biodiversidade Brasileira: Como Ativos da Amazônia e da Mata Atlântica Conquistam a Indústria Global de Cosméticos",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "ABIHPEC",
-          "Anvisa",
-          "G1 Beleza & Universa (UOL)",
-          "Harper's Bazaar Brasil",
-          "Euromonitor International"
-        ],
-        "conversionAngle": "A valorização científica de bioativos nativos rastreados transforma o Brasil de fornecedor de matéria-prima em criador de marcas globais.",
-        "targetKeywords": [
-          "biodiversidade cosmeticos brasil",
-          "abihpec bioativos amazonia",
-          "clean beauty brasileira",
-          "exportacao beleza natural"
-        ],
-        "suggestedSlug": "beleza-biodiversidade-ativos-amazonia-industria-cosmeticos-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EB-07",
-        "topic": "Beleza Masculina e Nutricosméticos: Os Dois Segmentos Que Mais Crescem nas Farmácias e Clínicas do Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Euromonitor International (Beauty & Fashion)",
-          "Mintel Beauty & Personal Care",
-          "Steal The Look & Ela (O Globo)",
-          "Journal of Cosmetic Dermatology",
-          "Sociedade Brasileira de Dermatologia (SBD)"
-        ],
-        "conversionAngle": "Mudança cultural e eficácia clínica: homens adotam rotinas de skincare e suplementos orais para colágeno e barreira cutânea.",
-        "targetKeywords": [
-          "beleza masculina skincare brasil",
-          "nutricosmeticos colageno eficacia",
-          "euromonitor beleza masculina",
-          "tendencias dermocosmeticos"
-        ],
-        "suggestedSlug": "beleza-masculina-nutricosmeticos-crescimento-farmacias-clinicas-brasil",
         "status": "pending"
-      }
-    ],
-    "Estilo de Vida & Viagens": [
-      {
-        "id": "QUEUE-EV-01",
-        "topic": "O Guia Definitivo do 'Stopover' Inteligente: Como Conhecer Dois Destinos Globais Pagando Apenas Uma Passagem Aérea",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Skift Daily Briefing",
-          "Melhores Destinos",
-          "Afar Magazine"
-        ],
-        "conversionAngle": "Dica prática de altíssima conversão de viagens: programas de conexão gratuita de companhias na Europa, Oriente Médio e América do Norte.",
-        "targetKeywords": [
-          "stopover inteligente",
-          "duas cidades uma passagem",
-          "dicas viagem internacional",
-          "economia passagens"
-        ],
-        "suggestedSlug": "guia-stopover-inteligente-duas-cidades-uma-passagem-aerea",
-        "status": "published"
       },
       {
-        "id": "QUEUE-EV-02",
-        "topic": "A Rota dos Lodges de Altitude no Brasil: Vinícolas Boutiques e Retiros Sustentáveis na Mantiqueira e Serra Catarinense",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Luxury Travel Intelligence",
-          "Robb Report",
-          "Casa Vogue Brasil",
-          "Viagem e Turismo"
-        ],
-        "conversionAngle": "Ecoturismo de luxo acessível e viagens de bem-estar: destinos que combinam gastronomia de terroir, arquitetura biofílica e silêncio.",
+        "id": "QUEUE-VC-02",
+        "topic": "Bagagem de Mão e Atraso de Voo no Brasil: Guia Rápido das Regras da ANAC Antes de Embarcar",
+        "suggestedSlug": "bagagem-de-mao-atraso-voo-brasil-regras-anac-guia-rapido",
         "targetKeywords": [
-          "lodges de altitude brasil",
-          "vinicolas mantiqueira",
-          "serra catarinense luxo",
-          "turismo experiencia"
+          "regras anac atraso voo assistencia",
+          "peso medidas bagagem de mao",
+          "direitos passageiro voo cancelado"
         ],
-        "suggestedSlug": "lodges-altitude-vinicolas-mantiqueira-serra-catarinense-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EV-03",
-        "topic": "O Fenômeno dos \"Destination Dupes\" (Destinos Espelho): Como Fugir do Turismo de Massa e Economizar até 60% em Roteiros de Luxo",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Skift (Daily Trends)",
-          "Condé Nast Traveler",
-          "Melhores Destinos",
-          "Afar Magazine",
-          "Luxury Travel Intelligence (LTI)"
-        ],
-        "conversionAngle": "A reação contra o overtourism e taxas turísticas abusivas na Europa e Américas: como viajantes experientes substituem pontos saturados por cidades-irmãs autênticas com conforto superior e menor custo.",
-        "targetKeywords": [
-          "destination dupes",
-          "destinos espelho",
-          "turismo sem multidoes",
-          "alternativas a veneza e amalfi",
-          "viagens inteligentes 2026"
-        ],
-        "suggestedSlug": "destination-dupes-destinos-espelho-turismo-massa-economia-viagens",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EV-04",
-        "topic": "Astroturismo e \"Noctourism\": A Corrida Pelos Parques de Céu Escuro e a Nova Hotelaria Estelar no Brasil",
-        "focus": "Nacional & Global (50/50)",
-        "radarSources": [
-          "DarkSky International",
-          "Embratur",
-          "ABETA (Associação Brasileira de Ecoturismo)",
-          "National Geographic Travel",
-          "Robb Report"
-        ],
-        "conversionAngle": "A fuga da poluição luminosa das metrópoles transforma a observação celeste no novo luxo do ecoturismo: o pioneirismo do Parque Estadual do Desengano e glampings estelares na Chapada e no sertão nordestino.",
-        "targetKeywords": [
-          "astroturismo brasil",
-          "dark sky park",
-          "turismo noturno noctourism",
-          "parque estadual do desengano",
-          "glamping estelar"
-        ],
-        "suggestedSlug": "astroturismo-noctourism-parques-ceu-escuro-hotelaria-estelar-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EV-05",
-        "topic": "Adeus ao Carimbo no Passaporte: Como o EES Biométrico e a Chegada do ETIAS de 20 Euros Mudam a Viagem dos Brasileiros à Europa",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "G1 Turismo e Viagem",
-          "Viagem e Turismo (Abril)",
-          "Folha de S.Paulo Turismo",
-          "União Europeia (ETIAS / EES Oficial)",
-          "Melhores Destinos"
-        ],
-        "conversionAngle": "Guia prático e urgente para quem planeja viajar ao Espaço Schengen: entenda a diferença entre o EES já ativo nas fronteiras e a autorização eletrônica ETIAS de 20 euros.",
-        "targetKeywords": [
-          "etias europa brasileiros 2026",
-          "ees biometria passaporte europa",
-          "autorizacao viagem espaco schengen",
-          "taxa 20 euros etias",
-          "regras entrada europa brasileiros"
-        ],
-        "suggestedSlug": "etias-ees-biometria-europa-regras-viagem-brasileiros-passaporte",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EV-06",
-        "topic": "Rotas Aéreas Regionais e Direitos do Passageiro: Para Onde os Brasileiros Estão Viajando e Como Evitar Armadilhas nos Voos",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "G1 Turismo e Viagem",
-          "ANAC & Ministério do Turismo",
-          "Kayak Trends & Skyscanner Travel Insights",
-          "Folha de S.Paulo (Turismo)",
-          "Melhores Destinos"
-        ],
-        "conversionAngle": "Com alta nas buscas por destinos domésticos fora do eixo óbvio, conheça os corredores em expansão e as regras de remarcação e reembolso.",
-        "targetKeywords": [
-          "rotas aereas regionais brasil",
-          "direitos passageiro aereo anac",
-          "kayak trends destinos brasileiros",
-          "viagens nacionais 2026"
-        ],
-        "suggestedSlug": "rotas-aereas-regionais-direitos-passageiro-anac-viagens-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-EV-07",
-        "topic": "O Fenômeno Glowmads e o Turismo Gastronômico: Como Farmácias Locais, Spas e Sabores Regionais Redefinem Roteiros de Viagem",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Airbnb Newsroom & Booking.com Travel Predictions",
-          "Paladar (Estadão) & Prazeres da Mesa",
-          "Time Out (Global & Brasil)",
-          "Casa e Jardim (Globo)",
-          "Condé Nast Traveler"
-        ],
-        "conversionAngle": "Viajantes trocam pontos turísticos padronizados por rituais locais de bem-estar, compras em farmácias autênticas e gastronomia afetiva.",
-        "targetKeywords": [
-          "glowmads turismo beleza",
-          "turismo gastronomico brasil",
-          "booking travel predictions 2026",
-          "experiencias culturais viagem"
-        ],
-        "suggestedSlug": "glowmads-turismo-gastronomico-bem-estar-roteiros-viagem-brasil",
         "status": "pending"
-      }
-    ],
-    "Tendências": [
-      {
-        "id": "QUEUE-TE-01",
-        "topic": "A Ascensão do 'Loud Budgeting': Por Que Falar Abertamente Sobre Limites Financeiros Virou Símbolo de Maturidade e Status",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "VOX Insights Weekly",
-          "WGSN Insider",
-          "TrendWatching",
-          "Consumidor Moderno"
-        ],
-        "conversionAngle": "Mudança radical de consumo: a Geração Z e Millennials enterram a ostentação por aparência e celebram a disciplina financeira aberta nas redes sociais.",
-        "targetKeywords": [
-          "loud budgeting brasil",
-          "tendencias de consumo",
-          "fim da ostentacao",
-          "disciplina financeira jovem"
-        ],
-        "suggestedSlug": "loud-budgeting-tendencia-consumo-limites-financeiros-brasil",
-        "status": "published"
       },
       {
-        "id": "QUEUE-TE-02",
-        "topic": "Micro-Aposentadorias e Sabáticos Recorrentes: A Nova Filosofia de Carreira Que Substitui a Espera Pelos 65 Anos",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Fast Company Brasil",
-          "Meio & Mensagem",
-          "Canvas8"
-        ],
-        "conversionAngle": "Identificação profunda do leitor profissional: como planejar pausas remuneradas de 3 a 6 meses a cada ciclo de 5 anos de carreira corporativa.",
+        "id": "QUEUE-VC-03",
+        "topic": "Notificações Sob Controle: Como Configurar Modos de Foco no Celular para Trabalhar e Descansar Melhor",
+        "suggestedSlug": "como-configurar-modo-foco-notificacoes-celular-produtividade",
         "targetKeywords": [
-          "micro aposentadorias",
-          "ano sabatico planejamento",
-          "carreira flexivel",
-          "futuro do trabalho"
+          "configurar modo foco android iphone",
+          "reduzir notificacoes celular",
+          "bem estar digital celular"
         ],
-        "suggestedSlug": "micro-aposentadorias-pausas-sabaticas-planejamento-carreira-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-TE-03",
-        "topic": "Slow Living Urbano e a Economia do Silêncio: Como Espaços sem Telas Conquistam Capitais no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "WGSN Consumer Trends",
-          "The Shift (B9)",
-          "Euromonitor International"
-        ],
-        "conversionAngle": "A monetização da tranquilidade acústica e da desconexão em centros urbanos.",
-        "targetKeywords": [
-          "slow living urbano",
-          "economia do silencio brasil",
-          "cafes sem telas",
-          "desintoxicacao digital sao paulo"
-        ],
-        "suggestedSlug": "slow-living-urbano-economia-do-silencio-desconexao-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-TE-04",
-        "topic": "A Revolução Silenciosa dos eVTOLs: Como a Fábrica da Eve e os Vertiportos de São Paulo Criam a Nova Malha de Trânsito Aéreo",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "ANAC (Agência Nacional de Aviação Civil)",
-          "Eve Air Mobility / Embraer",
-          "Época Negócios & Exame",
-          "Wired & Gizmodo Brasil",
-          "Valor Econômico"
-        ],
-        "conversionAngle": "O Brasil na vanguarda da mobilidade aérea urbana global: o avanço da fábrica em Taubaté para 480 aeronaves/ano, o sandbox de vertiportos em SP e as regras de certificação da ANAC.",
-        "targetKeywords": [
-          "evtol brasil embraer eve",
-          "carros voadores taubate anac",
-          "vertiportos sao paulo mobilidade aerea",
-          "transito aereo urbano eve",
-          "futuro da aviacao brasil"
-        ],
-        "suggestedSlug": "evtol-carros-voadores-eve-embraer-vertiportos-anac-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-TE-05",
-        "topic": "Busca Sem Fricção e Zero-Click Commerce: Como a IA Visual e os Vídeos Curtos Encurtaram o Funil de Compras no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Google Trends & Think with Google Brasil",
-          "Wired & Gizmodo Brasil",
-          "Fast Company Brasil",
-          "Época Negócios",
-          "StartSe"
-        ],
-        "conversionAngle": "O fim da jornada linear de compra: consumidores brasileiros descobrem, validam avaliações por vídeo e concluem transações no mesmo fluxo.",
-        "targetKeywords": [
-          "zero click commerce brasil",
-          "think with google jornada compra",
-          "busca visual ia varejo",
-          "tendencias ecommerce 2026"
-        ],
-        "suggestedSlug": "busca-sem-friccao-zero-click-commerce-ia-visual-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-TE-06",
-        "topic": "Economia Prateada e Consumo 60+: Por Que o Público Sênior Lidera os Novos Mercados de Moradia, Serviços e Varejo no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "IBGE",
-          "Época Negócios & Exame Tendências",
-          "Meio & Mensagem",
-          "Consumidor Moderno",
-          "WGSN Insider"
-        ],
-        "conversionAngle": "A virada demográfica brasileira: como o crescimento da população acima de 60 anos cria oportunidades em saúde ativa, lazer e tecnologia acessível.",
-        "targetKeywords": [
-          "economia prateada brasil",
-          "consumo 60 mais ibge",
-          "mercado senior tendencias",
-          "envelhecimento ativo varejo"
-        ],
-        "suggestedSlug": "economia-prateada-consumo-60-mais-novos-mercados-brasil",
-        "status": "published"
-      }
-    ],
-    "Comportamento": [
-      {
-        "id": "QUEUE-CO-01",
-        "topic": "O Renascimento dos 'Terceiros Lugares' (Third Places): Por Que Cafés Analógicos e Clubes Manuais Viraram Refúgio Contra a Solidão Digital",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "VOX Insights",
-          "GWI (GlobalWebIndex)",
-          "The Shift (B9)",
-          "Folha Cotidiano"
-        ],
-        "conversionAngle": "Comportamento urbano: a fuga da tela para ateliês de cerâmica, marcenaria, cafés do livro e clubes de corrida presenciais.",
-        "targetKeywords": [
-          "terceiros lugares",
-          "third places brasil",
-          "solidao digital",
-          "encontros presenciais urbanos"
-        ],
-        "suggestedSlug": "terceiros-lugares-third-places-cafes-oficinas-convivio-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-CO-02",
-        "topic": "A Era da Desintoxicação Dopaminérgica: O Movimento Pelos Finais de Semana 'Dumbphone' e Monotarefa no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "The Atlantic Culture",
-          "Pew Research",
-          "Consumidor Moderno"
-        ],
-        "conversionAngle": "Saúde mental e comportamento: como jovens e profissionais estão trocando smartphones por celulares básicos aos fins de semana para recuperar foco e presença.",
-        "targetKeywords": [
-          "desintoxicacao dopaminergica",
-          "dumbphone brasil",
-          "monotarefa foco",
-          "desconexao digital"
-        ],
-        "suggestedSlug": "desintoxicacao-dopaminergica-dumbphone-finais-de-semana-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-CO-03",
-        "topic": "A Fadiga dos Algoritmos e o Renascimento da Curadoria Humana: Por Que Valorizamos o Olhar Pessoal",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "The Atlantic Culture",
-          "GWI",
-          "Meio & Mensagem"
-        ],
-        "conversionAngle": "A rejeição do conteúdo sintético de IA em favor do discernimento e da voz autoral.",
-        "targetKeywords": [
-          "fadiga dos algoritmos",
-          "curadoria humana",
-          "newsletters autorais brasil",
-          "clubes analogicos"
-        ],
-        "suggestedSlug": "fadiga-algoritmos-curadoria-humana-newsletters-clubes-analogicos-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-CO-04",
-        "topic": "O Recreio Sem Telas: Como a Lei Federal nº 15.100 Redesenha a Socialização, o Foco e a Convivência nas Escolas Brasileiras",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Ministério da Educação (MEC) & Agência Senado",
-          "UOL Notícias & VivaBem",
-          "Nexo Jornal / Piauí",
-          "Folha Cotidiano & Tab UOL",
-          "Le Monde Diplomatique Brasil"
-        ],
-        "conversionAngle": "A transformação da convivência infanto-juvenil no país: o impacto prático do banimento nacional de celulares nos intervalos, a volta das brincadeiras analógicas e o ganho comprovado de atenção em 92% das escolas.",
-        "targetKeywords": [
-          "lei 15100 celulares escolas brasil",
-          "proibicao celular recreio alunos",
-          "socializacao sem telas escolas mec",
-          "comportamento jovens recreio analogico",
-          "saude mental estudantes brasil"
-        ],
-        "suggestedSlug": "lei-proibicao-celulares-escolas-recreio-socializacao-alunos-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-CO-05",
-        "topic": "Carrinhos Menores e Mais Idas às Compras: Como a Cautela Pragmática Redesenhou a Rotina de Consumo das Famílias Brasileiras",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Censo IBGE & PNAD Contínua",
-          "Consumidor Moderno & Datafolha",
-          "UOL Notícias & VivaBem Comportamento",
-          "IPEA & FGV Social",
-          "Nexo Jornal"
-        ],
-        "conversionAngle": "Radiografia prática do novo orçamento doméstico: menos itens por compra, maior frequência de reposição e rejeição a supérfluos.",
-        "targetKeywords": [
-          "comportamento consumidor brasil 2026",
-          "cautela pragmatica compras",
-          "orcamento familiar ibge",
-          "habitos consumo supermercado"
-        ],
-        "suggestedSlug": "carrinhos-menores-cautela-pragmatica-consumo-familias-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-CO-06",
-        "topic": "Amizade na Vida Adulta e Micro-Comunidades: A Resposta Prática ao Isolamento Urbano nas Metrópoles Brasileiras",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "The Atlantic & Vox (Culture & Society)",
-          "Tab UOL",
-          "GWI (GlobalWebIndex)",
-          "Pew Research",
-          "Folha Cotidiano"
-        ],
-        "conversionAngle": "Como clubes de bairro, grupos de hobbies manuais e encontros recorrentes estão reconstruindo vínculos presenciais fora das telas.",
-        "targetKeywords": [
-          "amizade vida adulta solidao",
-          "micro comunidades urbanas brasil",
-          "convivio presencial metropoles",
-          "isolamento digital comportamento"
-        ],
-        "suggestedSlug": "amizade-vida-adulta-micro-comunidades-isolamento-urbano-brasil",
-        "status": "pending"
-      }
-    ],
-    "Sustentabilidade": [
-      {
-        "id": "QUEUE-SU-01",
-        "topic": "O Vale do Lítio Verde e o Hidrogênio Renovável: Como o Brasil Lidera os Insumos Críticos da Nova Economia Global",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "Capital Reset",
-          "Exame ESG",
-          "Bloomberg Green",
-          "CleanTechnica"
-        ],
-        "conversionAngle": "Geopolítica verde: mineração sustentável com reaproveitamento hídrico e os projetos de exportação de amônia verde no Nordeste.",
-        "targetKeywords": [
-          "litio verde jequitinhonha",
-          "hidrogenio verde brasil",
-          "transicao energetica esg",
-          "mineracao sustentavel"
-        ],
-        "suggestedSlug": "litio-verde-hidrogenio-renovavel-insumos-criticos-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-02",
-        "topic": "Arquitetura Biofílica e Madeira Engenheirada (CLT): Por Que os Novos Edifícios Sustentáveis Brasileiros Abandonam o Concreto Puro",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "ESG Today",
-          "Reuters Sustainable Business",
-          "Casa Vogue Brasil",
-          "Página 22"
-        ],
-        "conversionAngle": "Inovação na construção civil: prédios erguidos com madeira de reflorestamento rastreada que sequestram carbono e oferecem isolamento térmico natural.",
-        "targetKeywords": [
-          "madeira engenheirada clt",
-          "arquitetura biofilica brasil",
-          "construcao descarbonizada",
-          "edificios sustentaveis"
-        ],
-        "suggestedSlug": "arquitetura-biofilica-madeira-engenheirada-clt-construcao-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-03",
-        "topic": "A Lei do Combustível do Futuro e o SAF: Como o Brasil se Torna o Hub Global do Querosene Sustentável de Aviação",
-        "focus": "Nacional & Global (50/50)",
-        "radarSources": [
-          "Agência Nacional do Petróleo (ANP)",
-          "IATA (International Air Transport Association)",
-          "Ministério de Minas e Energia (MME)",
-          "Bloomberg Green",
-          "Capital Reset"
-        ],
-        "conversionAngle": "A obrigatoriedade de SAF a partir de 2027 com o programa ProBioQAV e o modelo Book & Claim (CS-SAF): como o agro nacional e biorrefinarias atraem mais de R$ 25 bilhões para descarbonizar a aviação.",
-        "targetKeywords": [
-          "combustivel do futuro brasil",
-          "saf querosene sustentavel",
-          "probioqav",
-          "descarbonizacao aviacao",
-          "book and claim cs saf"
-        ],
-        "suggestedSlug": "lei-combustivel-futuro-saf-brasil-hub-querosene-sustentavel-aviacao",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-04",
-        "topic": "Baterias de Sódio-Íon (Sodium-Ion) e Armazenamento Estacionário BESS: A Revolução Sem Minérios Raros que Barateia a Energia Solar no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "BloombergNEF (BNEF)",
-          "CleanTechnica",
-          "EPE (Empresa de Pesquisa Energética)",
-          "Reuters Sustainable Business",
-          "Exame ESG"
-        ],
-        "conversionAngle": "Superação dos gargalos do lítio com células à base de sal: como os sistemas de armazenamento em baterias (BESS) viabilizam a estabilidade das usinas solares e eólicas no Nordeste sem dependência de cadeias asiáticas críticas.",
-        "targetKeywords": [
-          "baterias de sodio ion brasil",
-          "armazenamento de energia bess",
-          "baterias sodium ion",
-          "transicao energetica solar",
-          "bloombergnef brasil"
-        ],
-        "suggestedSlug": "baterias-sodio-ion-armazenamento-bess-energia-solar-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-05",
-        "topic": "Além da Fumaça do Diesel: Como São Paulo Ultrapassa 1.700 Ônibus Elétricos e Lidera a Eletrificação do Transporte Público no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "WRI Brasil",
-          "ABVE (Associação Brasileira de Veículos Elétricos)",
-          "BNDES / Novo PAC",
-          "G1 Meio Ambiente & CNN Brasil",
-          "Diário do Transporte"
-        ],
-        "conversionAngle": "A revolução silenciosa nos corredores urbanos: fabricação nacional de chassis elétricos (80-90% do mercado) e planos de transição para frotas limpas em SP, Curitiba, Salvador e Rio.",
-        "targetKeywords": [
-          "onibus eletricos sao paulo frota",
-          "eletrificacao transporte publico brasil",
-          "wri brasil mobilidade limpa",
-          "bndes financiamento onibus eletrico",
-          "descarbonizacao urbana capitais"
-        ],
-        "suggestedSlug": "onibus-eletricos-capitais-eletrificacao-transporte-publico-wri-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-06",
-        "topic": "Economia Circular de Embalagens e Fim dos Descartáveis: As Novas Metas Industriais Que Já Mudam as Prateleiras no Brasil",
-        "focus": "Global com impacto no Brasil (50/50)",
-        "radarSources": [
-          "Ellen MacArthur Foundation",
-          "Conexão Planeta & CicloVivo",
-          "Instituto Ethos & Pacto Global da ONU",
-          "Folha de S.Paulo (Ambiente & Clima)",
-          "ESG Today"
-        ],
-        "conversionAngle": "Redesign de embalagens, refis inteligentes e logística reversa deixam de ser marketing verde para virar padrão obrigatório de mercado.",
-        "targetKeywords": [
-          "economia circular embalagens brasil",
-          "ellen macarthur foundation plastico",
-          "logistica reversa industria",
-          "consumo consciente descartaveis"
-        ],
-        "suggestedSlug": "economia-circular-embalagens-logistica-reversa-industria-brasil",
-        "status": "published"
-      },
-      {
-        "id": "QUEUE-SU-07",
-        "topic": "Monitoramento por Satélite e Agro Regenerativo: Como MapBiomas e Embrapa Transformam a Rastreabilidade Climática no Brasil",
-        "focus": "Nacional (50/50)",
-        "radarSources": [
-          "MapBiomas & Observatório do Clima",
-          "Embrapa Meio Ambiente",
-          "BBC News Brasil (Meio Ambiente & Ciência)",
-          "G1 Meio Ambiente",
-          "Yale Environment 360"
-        ],
-        "conversionAngle": "Geotecnologia de alta precisão e bioinsumos no campo comprovam captura de carbono e abrem portas para exportações premium.",
-        "targetKeywords": [
-          "mapbiomas rastreabilidade climatica",
-          "agro regenerativo embrapa bioinsumos",
-          "carbono solo agricultura brasil",
-          "monitoramento ambiental satelite"
-        ],
-        "suggestedSlug": "monitoramento-satelite-agro-regenerativo-mapbiomas-embrapa-brasil",
         "status": "pending"
       }
     ]

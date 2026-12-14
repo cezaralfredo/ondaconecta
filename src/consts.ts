@@ -1,29 +1,27 @@
 // Site Configuration
 // Centralized configuration for site metadata, SEO, and branding
 
-export const SITE_TITLE = 'Onda Conecta | Tendências, Notícias e Inovação'
+export const SITE_TITLE = 'Onda Conecta | IA na Prática, Tecnologia, Carreira e Vida Conectada'
 export const SITE_DESCRIPTION =
-  'Onda Conecta: Seu portal de novidades, inteligência de mercado, tendências e inovações que moldam o futuro. Conteúdo ágil, estruturado e aprofundado.'
+  'Guias práticos, tutoriais e notícias diretas ao ponto sobre inteligência artificial, tecnologia no dia a dia, carreira, pequenos negócios e vida conectada no Brasil.'
 
 export const GITHUB_URL = 'https://github.com/cezaralfredo/ondaconecta'
 export const SITE_URL = 'https://ondaconecta.com.br'
 
 export const SITE_METADATA = {
   title: {
-    default: 'Onda Conecta | Tendências, Notícias e Inovação'
+    default: 'Onda Conecta | IA na Prática, Tecnologia, Carreira e Vida Conectada'
   },
   description:
-    'Onda Conecta: Seu portal de novidades, inteligência de mercado, tendências e inovações que moldam o futuro. Conteúdo ágil, estruturado e aprofundado.',
+    'Guias práticos, tutoriais e notícias diretas ao ponto sobre inteligência artificial, tecnologia no dia a dia, carreira, pequenos negócios e vida conectada no Brasil.',
   keywords: [
-    'notícias',
-    'tendências',
-    'inovação',
-    'tecnologia',
-    'inteligência artificial',
-    'mercado',
-    'sustentabilidade',
-    'negócios',
-    'futuro',
+    'inteligência artificial na prática',
+    'tecnologia no dia a dia',
+    'segurança digital',
+    'carreira e negócios',
+    'produtividade',
+    'vida conectada',
+    'guias práticos',
     'onda conecta'
   ],
   authors: [{ name: 'Redação Onda Conecta', url: SITE_URL }],
@@ -51,15 +49,15 @@ export const SITE_METADATA = {
     type: 'website',
     locale: 'pt_BR',
     siteName: 'Onda Conecta',
-    title: 'Onda Conecta | Tendências, Notícias e Inovação',
+    title: 'Onda Conecta | IA na Prática, Tecnologia, Carreira e Vida Conectada',
     description:
-      'Acompanhe as últimas novidades, grandes tendências e análises de mercado que estão transformando o cenário atual.',
+      'Guias práticos, tutoriais e matérias claras sobre inteligência artificial, tecnologia, carreira, negócios e comportamento digital no Brasil.',
     images: [
       {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Onda Conecta - Portal de Notícias e Tendências',
+        alt: 'Onda Conecta - IA na Prática, Tecnologia, Carreira e Vida Conectada',
         type: 'image/png'
       }
     ]
@@ -68,9 +66,9 @@ export const SITE_METADATA = {
     card: 'summary_large_image',
     site: '@ondaconecta',
     creator: '@ondaconecta',
-    title: 'Onda Conecta | Tendências, Notícias e Inovação',
+    title: 'Onda Conecta | IA na Prática, Tecnologia, Carreira e Vida Conectada',
     description:
-      'Acompanhe as últimas novidades, grandes tendências e análises de mercado que estão transformando o cenário atual.',
+      'Guias práticos, tutoriais e matérias claras sobre inteligência artificial, tecnologia, carreira, negócios e comportamento digital no Brasil.',
     images: ['/images/og-image.png']
   },
   verification: {
@@ -145,102 +143,52 @@ export const COMPANY_INFO = {
   sameAs: Object.values(SOCIAL_LINKS)
 }
 
-// Categorias oficiais padronizadas do portal Onda Conecta
+// Categorias oficiais padronizadas do portal Onda Conecta (4 editorias práticas em PT-BR)
 export const PROJECT_CATEGORIES = [
-  'Inovação & IA',
-  'Mercado & Negócios',
-  'Finanças Pessoais',
-  'Saúde & Bem-estar',
-  'Estética & Beleza',
-  'Estilo de Vida & Viagens',
-  'Tendências',
-  'Sustentabilidade',
-  'Comportamento'
+  'IA na Prática',
+  'Tecnologia & Dia a Dia',
+  'Carreira & Negócios',
+  'Vida Conectada'
 ] as const
 
 export type ProjectCategory = (typeof PROJECT_CATEGORIES)[number]
 
 const CATEGORY_ALIAS_MAP: Record<string, ProjectCategory> = {
-  'Inovação & IA': 'Inovação & IA',
-  'Innovation & AI': 'Inovação & IA',
-  'Innovación e IA': 'Inovação & IA',
-  'Mercado & Negócios': 'Mercado & Negócios',
-  'Market & Business': 'Mercado & Negócios',
-  'Business & Markets': 'Mercado & Negócios',
-  'Mercado y Negocios': 'Mercado & Negócios',
-  'Mercados y Negocios': 'Mercado & Negócios',
-  'Finanças Pessoais': 'Finanças Pessoais',
-  'Personal Finance': 'Finanças Pessoais',
-  'Finanzas Personales': 'Finanças Pessoais',
-  'Saúde & Bem-estar': 'Saúde & Bem-estar',
-  'Health & Wellness': 'Saúde & Bem-estar',
-  'Salud y Bienestar': 'Saúde & Bem-estar',
-  'Estética & Beleza': 'Estética & Beleza',
-  'Beauty & Aesthetics': 'Estética & Beleza',
-  'Estética y Belleza': 'Estética & Beleza',
-  'Estética & Belleza': 'Estética & Beleza',
-  'Belleza y Estética': 'Estética & Beleza',
-  'Estilo de Vida & Viagens': 'Estilo de Vida & Viagens',
-  'Lifestyle & Travel': 'Estilo de Vida & Viagens',
-  'Estilo de Vida y Viajes': 'Estilo de Vida & Viagens',
-  'Tendências': 'Tendências',
-  'Trends': 'Tendências',
-  'Tendencias': 'Tendências',
-  'Sustentabilidade': 'Sustentabilidade',
-  'Sustainability': 'Sustentabilidade',
-  'Sostenibilidad': 'Sustentabilidade',
-  'Comportamento': 'Comportamento',
-  'Behavior & Culture': 'Comportamento',
-  'Comportamiento': 'Comportamento',
-  'Comportamiento y Cultura': 'Comportamento'
+  'IA na Prática': 'IA na Prática',
+  'Inovação & IA': 'IA na Prática',
+  'Innovation & AI': 'IA na Prática',
+  'Innovación e IA': 'IA na Prática',
+  'Tecnologia & Dia a Dia': 'Tecnologia & Dia a Dia',
+  'Tecnologia': 'Tecnologia & Dia a Dia',
+  'Sustentabilidade': 'Tecnologia & Dia a Dia',
+  'Carreira & Negócios': 'Carreira & Negócios',
+  'Mercado & Negócios': 'Carreira & Negócios',
+  'Market & Business': 'Carreira & Negócios',
+  'Finanças Pessoais': 'Carreira & Negócios',
+  'Vida Conectada': 'Vida Conectada',
+  'Estilo de Vida & Viagens': 'Vida Conectada',
+  'Comportamento': 'Vida Conectada',
+  'Tendências': 'Vida Conectada'
 }
 
-export const CATEGORY_LABELS: Record<'pt' | 'en' | 'es', Record<ProjectCategory, string>> = {
+export const CATEGORY_LABELS: Record<'pt', Record<ProjectCategory, string>> = {
   pt: {
-    'Inovação & IA': 'Inovação & IA',
-    'Mercado & Negócios': 'Mercado & Negócios',
-    'Finanças Pessoais': 'Finanças Pessoais',
-    'Saúde & Bem-estar': 'Saúde & Bem-estar',
-    'Estética & Beleza': 'Estética & Beleza',
-    'Estilo de Vida & Viagens': 'Estilo de Vida & Viagens',
-    'Tendências': 'Tendências',
-    'Sustentabilidade': 'Sustentabilidade',
-    'Comportamento': 'Comportamento'
-  },
-  en: {
-    'Inovação & IA': 'Innovation & AI',
-    'Mercado & Negócios': 'Market & Business',
-    'Finanças Pessoais': 'Personal Finance',
-    'Saúde & Bem-estar': 'Health & Wellness',
-    'Estética & Beleza': 'Beauty & Aesthetics',
-    'Estilo de Vida & Viagens': 'Lifestyle & Travel',
-    'Tendências': 'Trends',
-    'Sustentabilidade': 'Sustainability',
-    'Comportamento': 'Behavior & Culture'
-  },
-  es: {
-    'Inovação & IA': 'Innovación e IA',
-    'Mercado & Negócios': 'Mercados y Negocios',
-    'Finanças Pessoais': 'Finanzas Personales',
-    'Saúde & Bem-estar': 'Salud y Bienestar',
-    'Estética & Beleza': 'Estética y Belleza',
-    'Estilo de Vida & Viagens': 'Estilo de Vida y Viajes',
-    'Tendências': 'Tendencias',
-    'Sustentabilidade': 'Sostenibilidad',
-    'Comportamento': 'Comportamiento'
+    'IA na Prática': 'IA na Prática',
+    'Tecnologia & Dia a Dia': 'Tecnologia & Dia a Dia',
+    'Carreira & Negócios': 'Carreira & Negócios',
+    'Vida Conectada': 'Vida Conectada'
   }
 }
 
 export function normalizeCategory(rawCategory: string | undefined): ProjectCategory {
-  if (!rawCategory) return 'Tendências'
+  if (!rawCategory) return 'Tecnologia & Dia a Dia'
   const trimmed = rawCategory.trim()
-  return CATEGORY_ALIAS_MAP[trimmed] || 'Tendências'
+  return CATEGORY_ALIAS_MAP[trimmed] || 'Tecnologia & Dia a Dia'
 }
 
-export function getCategoryLabel(rawCategory: string | undefined, lang: string = 'pt'): string {
+export function getCategoryLabel(rawCategory: string | undefined, _lang: string = 'pt'): string {
   const canonical = normalizeCategory(rawCategory)
-  const localeKey = lang === 'en' ? 'en' : lang === 'es' ? 'es' : 'pt'
-  return CATEGORY_LABELS[localeKey][canonical] || canonical
+  return CATEGORY_LABELS.pt[canonical] || canonical
 }
 
 

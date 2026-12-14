@@ -4,7 +4,6 @@ import { useEffect, useLayoutEffect, useState } from 'react'
 import { MenuIcon } from 'lucide-react'
 
 import ThemeToggle from '@/components/layout/theme-toggle'
-import LanguageSwitcher from '@/components/layout/language-switcher'
 
 import { Button } from '@/components/ui/button'
 
@@ -18,14 +17,12 @@ import Logo from '@/components/logo'
 
 type HeaderProps = {
   navigationData: NavigationSection[]
-  lang?: 'pt' | 'en' | 'es'
   className?: string
 }
 
-const Header = ({ navigationData, lang = 'pt', className }: HeaderProps) => {
+const Header = ({ navigationData, className }: HeaderProps) => {
   const [isScrolled, setIsScrolled] = useState(false)
   const [activeSection, setActiveSection] = useState('home')
-  const [currentLang, setCurrentLang] = useState<'pt' | 'en' | 'es'>(lang)
 
   useEffect(() => {
     const handleScroll = () => {
@@ -80,11 +77,7 @@ const Header = ({ navigationData, lang = 'pt', className }: HeaderProps) => {
   useLayoutEffect(() => {
     const syncRouteState = () => {
       const path = window.location.pathname
-      if (path.startsWith('/en')) setCurrentLang('en')
-      else if (path.startsWith('/es')) setCurrentLang('es')
-      else setCurrentLang('pt')
-
-      if (path === '/' || path === '/en' || path === '/es') {
+      if (path === '/') {
         setActiveSection('home')
       } else {
         setActiveSection('')
@@ -100,8 +93,6 @@ const Header = ({ navigationData, lang = 'pt', className }: HeaderProps) => {
     }
   }, [])
 
-  const homeHref = currentLang === 'en' ? '/en' : currentLang === 'es' ? '/es' : '/'
-
   return (
     <header
       className={cn(
@@ -114,7 +105,7 @@ const Header = ({ navigationData, lang = 'pt', className }: HeaderProps) => {
     >
       <div className='mx-auto flex h-full max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8'>
         {/* Logo */}
-        <a href={homeHref} className='flex items-center'>
+        <a href='/' className='flex items-center'>
           <Logo />
         </a>
 
@@ -123,7 +114,6 @@ const Header = ({ navigationData, lang = 'pt', className }: HeaderProps) => {
 
         {/* Actions */}
         <div className='flex items-center gap-2 sm:gap-3'>
-          <LanguageSwitcher initialLang={currentLang} />
           <ThemeToggle />
 
           {/* Navigation for small screens */}

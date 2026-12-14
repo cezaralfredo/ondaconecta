@@ -25,20 +25,13 @@ export default defineConfig({
   trailingSlash: 'never',
   i18n: {
     defaultLocale: 'pt',
-    locales: ['pt', 'en', 'es'],
+    locales: ['pt'],
     routing: {
       prefixDefaultLocale: false
     }
   },
-  redirects: {
-    '/us': '/en',
-    '/us/categories': '/en/categories',
-    '/us/tools': '/en/tools',
-    '/us/blog/[slug]': '/en/blog/[slug]',
-    '/inteligencia-artificial': '/servicos-ia',
-    '/solucoes-ia': '/servicos-ia',
-    '/categories': '/en/categories'
-  },
+  // Redirecionamentos 301 HTTP reais são gerenciados no Edge via public/_redirects (Cloudflare Workers Static Assets)
+  redirects: {},
   integrations: [
     react(),
     mdx(),
@@ -57,13 +50,18 @@ export default defineConfig({
           '/privacy',
           '/terms',
           '/categories',
+          '/tools',
+          '/herramientas',
+          '/en',
+          '/es',
+          '/us',
           '/inteligencia-artificial',
           '/solucoes-ia'
         ]
         const cleanPath = new URL(page).pathname.replace(/\/$/, '')
         if (redirectPages.includes(cleanPath)) return false
 
-        // Exemplo: se já existe /en/blog/meu-post, exclui /en/blog/meu-post-en/
+        if (cleanPath.startsWith('/en/') || cleanPath.startsWith('/es/') || cleanPath.startsWith('/us/')) return false
         if (page.match(/\/blog\/[a-z0-9-]+-(en|es)\/?$/)) return false
 
         return true
@@ -79,33 +77,14 @@ export default defineConfig({
 
         const path = parsed.pathname
 
-        // Homepage e páginas de idioma raiz - highest priority
-        if (path === '' || path === '/' || path === '/en' || path === '/es') {
+        // Homepage - highest priority
+        if (path === '' || path === '/') {
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'daily'
           item.priority = 1.0
           item.lastmod = new Date()
-          item.links = [
-            { lang: 'pt-BR', url: 'https://ondaconecta.com.br/' },
-            { lang: 'en', url: 'https://ondaconecta.com.br/en' },
-            { lang: 'es', url: 'https://ondaconecta.com.br/es' },
-            { lang: 'x-default', url: 'https://ondaconecta.com.br/' }
-          ]
         }
-        // Blog listing pages - high priority
-        else if (path === '/blog' || path === '/en/blog' || path === '/es/blog') {
-          // @ts-expect-error - Valid sitemap changefreq value
-          item.changefreq = 'daily'
-          item.priority = 0.9
-          item.lastmod = new Date()
-          item.links = [
-            { lang: 'pt-BR', url: 'https://ondaconecta.com.br/blog' },
-            { lang: 'en', url: 'https://ondaconecta.com.br/en/blog' },
-            { lang: 'es', url: 'https://ondaconecta.com.br/es/blog' },
-            { lang: 'x-default', url: 'https://ondaconecta.com.br/blog' }
-          ]
-        }
-        // Artigos individuais do blog - sincroniza data precisa de modificação e associações multilíngues
+        // Artigos individuais do blog - sincroniza data precisa de modificação
         else if (path.includes('/blog/')) {
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'weekly'
@@ -113,53 +92,34 @@ export default defineConfig({
 
           const m = path.match(/\/blog\/([a-z0-9-]+)/)
           if (m) {
-            const baseSlug = m[1].replace(/-(en|es)$/, '')
+            const baseSlug = m[1]
             if (slugToDate[baseSlug]) {
               item.lastmod = new Date(slugToDate[baseSlug])
             } else {
               item.lastmod = new Date()
             }
-
-            item.links = [
-              { lang: 'pt-BR', url: `https://ondaconecta.com.br/blog/${baseSlug}` },
-              { lang: 'en', url: `https://ondaconecta.com.br/en/blog/${baseSlug}` },
-              { lang: 'es', url: `https://ondaconecta.com.br/es/blog/${baseSlug}` },
-              { lang: 'x-default', url: `https://ondaconecta.com.br/blog/${baseSlug}` }
-            ]
           }
         }
-        // Categorias multilíngues canônicas (/categorias, /en/categories, /es/categorias)
-        else if (path === '/categorias' || path === '/en/categories' || path === '/es/categorias') {
+        // Página de categorias canônica (/categorias)
+        else if (path === '/categorias') {
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'daily'
           item.priority = 0.8
           item.lastmod = new Date()
-          item.links = [
-            { lang: 'pt-BR', url: 'https://ondaconecta.com.br/categorias' },
-            { lang: 'en', url: 'https://ondaconecta.com.br/en/categories' },
-            { lang: 'es', url: 'https://ondaconecta.com.br/es/categorias' },
-            { lang: 'x-default', url: 'https://ondaconecta.com.br/categorias' }
-          ]
         }
-        // Ferramentas multilíngues canônicas (/ferramentas, /en/tools, /es/herramientas)
-        else if (path === '/ferramentas' || path === '/en/tools' || path === '/es/herramientas') {
+        // Página de ferramentas (/ferramentas)
+        else if (path === '/ferramentas') {
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'weekly'
           item.priority = 0.7
-          item.lastmod = new Date('2026-11-10T08:00:00-03:00')
-          item.links = [
-            { lang: 'pt-BR', url: 'https://ondaconecta.com.br/ferramentas' },
-            { lang: 'en', url: 'https://ondaconecta.com.br/en/tools' },
-            { lang: 'es', url: 'https://ondaconecta.com.br/es/herramientas' },
-            { lang: 'x-default', url: 'https://ondaconecta.com.br/ferramentas' }
-          ]
+          item.lastmod = new Date('2026-12-14T19:00:00-03:00')
         }
         // Demais páginas institucionais canônicas (Quem Somos, Contato, etc.)
         else {
           // @ts-expect-error - Valid sitemap changefreq value
           item.changefreq = 'weekly'
           item.priority = 0.6
-          item.lastmod = new Date('2026-12-03T09:00:00-03:00')
+          item.lastmod = new Date('2026-12-14T19:00:00-03:00')
         }
 
         return item
