@@ -558,5 +558,18 @@
       "Emissor Nacional NFS-e",
       "Sebrae"
     ]
+  },
+  {
+    "id": 608,
+    "slug": "bagagem-de-mao-atraso-voo-brasil-regras-anac-guia-rapido",
+    "category": "Vida Conectada",
+    "type": "onda-quente",
+    "focus": "Nacional",
+    "publishedAt": "2026-12-14T20:16:00-03:00",
+    "sources": [
+      "ANAC Portal de Passageiros",
+      "ANAC Passageiro",
+      "Consumidor.gov.br"
+    ]
   }
 ]
