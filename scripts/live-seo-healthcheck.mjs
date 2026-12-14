@@ -88,10 +88,18 @@ async function main() {
   const sample = await fetchStatus(`${BASE}/blog/como-proteger-whatsapp-evitar-golpes-pix-guia-pratico`, 'follow')
   if (sample.status !== 200) {
     errors.push(`Sample article returned ${sample.status}`)
-  } else if (/Fontes Consultadas[\s\S]*FAQPage|FAQPage[\s\S]*Fontes Consultadas/i.test(sample.body)) {
-    errors.push('Live FAQPage JSON-LD contains Fontes heading')
   } else {
-    console.log('OK Live pillar article 200 & clean FAQPage JSON-LD')
+    let faqDirty = false
+    for (const m of sample.body.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+      if (m[1].includes('FAQPage') && /Fontes & Referências|Fontes Consultadas/i.test(m[1])) {
+        faqDirty = true
+      }
+    }
+    if (faqDirty) {
+      errors.push('Live FAQPage JSON-LD contains Fontes heading')
+    } else {
+      console.log('OK Live pillar article 200 & clean FAQPage JSON-LD')
+    }
   }
 
   if (errors.length > 0) {
