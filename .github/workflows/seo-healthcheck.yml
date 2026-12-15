@@ -33,4 +33,5 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
-        run: node scripts/notify-status.mjs --error "Alerta crítico: O monitor live-seo-healthcheck.mjs detectou uma falha nas rotas ou no SEO ao vivo em https://ondaconecta.com.br."
+        run: |
+          node scripts/notify-status.mjs --error "Alerta critico - O monitor live-seo-healthcheck.mjs detectou uma falha nas rotas ou no SEO ao vivo em https://ondaconecta.com.br."
