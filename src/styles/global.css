@@ -298,13 +298,19 @@
     @apply border-border my-8;
   }
   table {
-    @apply my-6 w-full border-collapse;
+    @apply border-border my-8 block w-full max-w-full overflow-x-auto rounded-xl border border-collapse text-sm sm:text-base;
+  }
+  thead {
+    @apply bg-muted/70;
   }
   th {
-    @apply border-border bg-muted border px-4 py-2 text-left font-semibold;
+    @apply border-border text-foreground border-b px-4 py-3 text-left font-semibold whitespace-nowrap;
   }
   td {
-    @apply border-border border px-4 py-2;
+    @apply border-border text-muted-foreground border-t px-4 py-3 align-top leading-relaxed;
+  }
+  tbody tr:nth-child(even) {
+    @apply bg-muted/20;
   }
   img {
     @apply my-6 rounded-lg;

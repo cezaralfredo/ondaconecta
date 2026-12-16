@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import sitemap from '@astrojs/sitemap'
 import mdx from '@astrojs/mdx'
 import react from '@astrojs/react'
+import remarkGfm from 'remark-gfm'
 import fs from 'node:fs'
 
 // Carrega o histórico de publicações para sincronizar as datas exatas de última modificação (lastmod) no sitemap
@@ -34,7 +35,9 @@ export default defineConfig({
   redirects: {},
   integrations: [
     react(),
-    mdx(),
+    mdx({
+      remarkPlugins: [remarkGfm]
+    }),
     sitemap({
       filter: page => {
         // Exclui áreas restritas e páginas de erro 404
@@ -142,6 +145,7 @@ export default defineConfig({
     }
   },
   markdown: {
+    remarkPlugins: [remarkGfm],
     shikiConfig: {
       theme: 'github-dark',
       wrap: true

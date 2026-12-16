@@ -192,6 +192,35 @@ function auditMdxAndHistory() {
       errors.push(`[${file}] Contains visible SEO jargon "E-E-A-T" in article body`)
     }
 
+    // Validate Markdown GFM tables (blank lines around table + consistent column count)
+    const bodyLines = body.split(/\r?\n/)
+    for (let i = 0; i < bodyLines.length; i++) {
+      if (/^\|\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(bodyLines[i])) {
+        if (i === 0 || !bodyLines[i - 1].trim().startsWith('|')) {
+          errors.push(`[${file}] Table separator at body line ${i + 1} has no header row immediately above it`)
+          continue
+        }
+        const splitCols = row => row.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').length
+        const expectedCols = splitCols(bodyLines[i - 1])
+        if (splitCols(bodyLines[i]) !== expectedCols) {
+          errors.push(`[${file}] Table separator column count mismatch at body line ${i + 1}`)
+        }
+        let j = i + 1
+        while (j < bodyLines.length && bodyLines[j].trim().startsWith('|')) {
+          if (splitCols(bodyLines[j]) !== expectedCols) {
+            errors.push(`[${file}] Table row column count mismatch at body line ${j + 1}`)
+          }
+          j++
+        }
+        if (i - 2 >= 0 && bodyLines[i - 2].trim() !== '') {
+          errors.push(`[${file}] Missing blank line before Markdown table near body line ${i}`)
+        }
+        if (j < bodyLines.length && bodyLines[j].trim() !== '') {
+          errors.push(`[${file}] Missing blank line after Markdown table near body line ${j + 1}`)
+        }
+      }
+    }
+
     // Strict quality gates for all new articles (id > 604)
     if (numericId > STRICT_NEW_ARTICLE_ID) {
       const wordCount = body.trim().split(/\s+/).filter(Boolean).length
@@ -300,13 +329,16 @@ function auditDistBuild() {
     }
   }
 
-  // 2. Check all HTML files for duplicate brand title & dirty FAQPage schema
+  // 2. Check all HTML files for duplicate brand title, unrendered Markdown tables & dirty FAQPage schema
   const htmlFiles = walkHtmlFiles(DIST_DIR)
   for (const file of htmlFiles) {
     const html = fs.readFileSync(file, 'utf8')
     const rel = path.relative(DIST_DIR, file)
     if (html.includes('| Onda Conecta | Onda Conecta')) {
       errors.push(`[dist/${rel}] Duplicated brand suffix in <title>`)
+    }
+    if (/<p>[^<]*\|\s*:?-{3,}:?\s*\|/i.test(html)) {
+      errors.push(`[dist/${rel}] Unrendered Markdown table leaked into HTML as raw <p>| ... | text`)
     }
     if (html.includes('FAQPage')) {
       const ldMatches = html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)

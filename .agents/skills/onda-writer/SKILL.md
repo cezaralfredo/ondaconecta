@@ -13,6 +13,11 @@ Esta skill escreve artigos originais **exclusivamente em Português do Brasil (P
 
 - **Escreva para pessoas reais, não para robôs:** português brasileiro direto, cordial e claro. Evite termos corporativos em inglês sem explicação.
 - **Variação de estrutura:** não use o mesmo molde engessado em todos os textos. Alterne aberturas, use listas numeradas quando houver passo a passo, tabelas quando houver comparação prática e exemplos reais do cotidiano brasileiro.
+- **Regras obrigatórias para tabelas (GFM):**
+  - Deixe **1 linha em branco antes** do cabeçalho da tabela e **1 linha em branco depois** da última linha da tabela.
+  - Mantenha exatamente o **mesmo número de colunas (`|`)** no cabeçalho, na linha separadora (`| --- | --- |`) e em todas as linhas de dados.
+  - Nunca quebre uma célula em duas linhas e nunca coloque ponto-e-vírgula/pipe (`|`) solto sem escapar (`\|`) dentro de uma célula.
+  - Mantenha entre **3 e 4 colunas** no máximo para leitura confortável no celular.
 - **Sem marcas artificiais de texto automatizado:**
   - **Nunca** use diagramas/caixas de arte ASCII (`┌───┐`, `│`, `└───┘`).
   - **Nunca** escreva jargões internos de SEO no texto visível (como `"E-E-A-T"`, `"Key Takeaways"`, `"AEO"`, `"GEO"`).
