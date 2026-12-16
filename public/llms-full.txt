@@ -4,6 +4,7 @@
 
 ## IA na Prática
 
+- [Como Criar Apresentações Profissionais Mais Rápido com Ferramentas Gratuitas de IA](https://ondaconecta.com.br/blog/como-criar-apresentacoes-profissionais-ferramentas-gratuitas-ia) (16 de Dezembro de 2026): Passo a passo prático para montar slides limpos e objetivos usando Gamma, Canva, Google Apresentações e PowerPoint Designer sem cair em modelos genéricos.
 - [Como Usar IA Gratuita no Dia a Dia para Resumir PDFs, Montar Planilhas e Estudar Melhor](https://ondaconecta.com.br/blog/como-usar-ia-gratuita-dia-a-dia-trabalho-estudos-pdf-planilhas) (14 de Dezembro de 2026): Guia prático em português para economizar horas na semana usando ferramentas gratuitas de inteligência artificial em PDFs, tabelas, e-mails e estudos sem expor dados sensíveis.
 - [O Fim da Palavra-Chave? Como a IA Visual e os Vídeos Curtos Encurtam as Compras no Brasil](https://ondaconecta.com.br/blog/busca-sem-friccao-zero-click-commerce-ia-visual-brasil) (21 de Novembro de 2026): Descubra como 82% dos brasileiros já usam IA na jornada de consumo e por que busca visual e vídeos curtos transformaram o e-commerce em compra sem atrito.
 - [A Batalha dos Modelos Soberanos: Como o Brasil Constrói IAs Nativas em Português](https://ondaconecta.com.br/blog/modelos-fundacionais-soberanos-ia-portugues-centros-pesquisa-brasil) (16 de Novembro de 2026): Diante da hegemonia anglo-saxã dos LLMs, centros de pesquisa e ecossistemas nacionais desenvolvem modelos de IA com contexto cultural e soberania de dados.

@@ -571,5 +571,20 @@
       "ANAC Passageiro",
       "Consumidor.gov.br"
     ]
+  },
+  {
+    "id": 609,
+    "slug": "como-criar-apresentacoes-profissionais-ferramentas-gratuitas-ia",
+    "title": "Como Criar Apresentações Profissionais Mais Rápido com Ferramentas Gratuitas de IA",
+    "category": "IA na Prática",
+    "type": "perene",
+    "focus": "Nacional",
+    "publishedAt": "2026-12-16T14:22:00-03:00",
+    "sources": [
+      "Google Apresentações Help",
+      "Gemini no Google Apresentações Help",
+      "Microsoft PowerPoint Designer Support",
+      "Google Gemini Privacy Hub"
+    ]
   }
 ]
